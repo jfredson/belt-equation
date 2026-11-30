@@ -2,6 +2,10 @@
 
 Every change to the tree, the definitions, or the headline numbers, with absolute dates. Newest first.
 
+## 2026-11-29
+
+- Weekly scan (scheduled task, 2026-11-29): 17 nodes read, 0 moved, 0 resolved, 0 flagged for John; record at data/scans/2026-11-29.toml. Nothing in the week bore on a step's criterion. On the Missions page, Hera's first detailed pictures of Dimorphos, shown on 2026-11-25, are marked done, and the release of its two small satellites now reads January 2027 (was early 2027), as ESA gives it. 2 discoveries in the solar system: Hera's stadium-sized crater on Dimorphos and hundreds of boulders orbiting the pair (ESA, 2026-11-25), and BepiColombo's arrival in orbit around Mercury (ESA, 2026-11-21).
+
 ## 2026-11-22
 
 - Weekly scan (scheduled task, 2026-11-22): 17 nodes read, 0 moved, 0 resolved, 0 flagged for John; record at data/scans/2026-11-22.toml. Nothing in the week bore on a step's criterion, and the missions to watch were read with no change. 2 discoveries in the solar system: eleven new bodies beyond Neptune found in TESS images (preprint, 2026-11-13), and Kuiper Belt dust pointing to an ancient store of ice rich in heavy oxygen (NASA, 2026-11-18).
