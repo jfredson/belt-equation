@@ -2,6 +2,11 @@
 
 Every change to the tree, the definitions, or the headline numbers, with absolute dates. Newest first.
 
+## 2026-12-10
+
+- Missions: Tianwen-2 took its first sample from the asteroid Kamoʻoalewa on 2026-12-05 (China's space agency, through Xinhua and CGTN); the sampling milestone is marked done, and the agency's plan to keep sampling until the spacecraft leaves in April 2027 is a new planned milestone. The arrival now reads 2026-07-01, the date the agency gives, in place of Wikipedia's 4 July, which the note keeps. The link label no longer says the agency has posted nothing since the launch. No step turns on Tianwen-2, and nothing in the tree changes.
+- News (draft, not yet published): a mission news post on Tianwen-2's first sample (docs/news/2026-12-10-tianwen-2-sample-checks.md).
+
 ## 2026-11-29
 
 - Weekly scan (scheduled task, 2026-11-29): 17 nodes read, 0 moved, 0 resolved, 0 flagged for John; record at data/scans/2026-11-29.toml. Nothing in the week bore on a step's criterion. On the Missions page, Hera's first detailed pictures of Dimorphos, shown on 2026-11-25, are marked done, and the release of its two small satellites now reads January 2027 (was early 2027), as ESA gives it. 2 discoveries in the solar system: Hera's stadium-sized crater on Dimorphos and hundreds of boulders orbiting the pair (ESA, 2026-11-25), and BepiColombo's arrival in orbit around Mercury (ESA, 2026-11-21).
