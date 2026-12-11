@@ -221,3 +221,8 @@ entries, runs and checks in the week of 2026-12-28 from `data/ledger.toml`, `dat
 `python3 scripts/export.py` OK; `python3 scripts/check_news.py` OK (6 posts); every `scripts/test_*.py`
 passes; `npm run build` in `site/` OK (106 pages); `python3 scripts/check_site.py` OK. The share card was
 regenerated and is unchanged, since the title is unchanged.
+
+
+## 2026-12-11: the display line re-sourced
+
+The caught stage's display rested only on The Daily Galaxy, because Space.com refused the automated fetch on 2026-12-10. On 2026-12-11 Space.com's article (Mike Wall, 2026-11-21) was read in the browser pane: Musk said at the TomorrowX Summit on 2026-11-18, of Ship 42, "we're going to, I think, not take any chances with the ship and just kind of leave it for public display". The post now cites Space.com, and both sentences carry Musk's "I think": "would, he thought, leave" and "is likely to be the first to fly twice".
