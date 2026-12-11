@@ -226,3 +226,8 @@ regenerated and is unchanged, since the title is unchanged.
 ## 2026-12-11: the display line re-sourced
 
 The caught stage's display rested only on The Daily Galaxy, because Space.com refused the automated fetch on 2026-12-10. On 2026-12-11 Space.com's article (Mike Wall, 2026-11-21) was read in the browser pane: Musk said at the TomorrowX Summit on 2026-11-18, of Ship 42, "we're going to, I think, not take any chances with the ship and just kind of leave it for public display". The post now cites Space.com, and both sentences carry Musk's "I think": "would, he thought, leave" and "is likely to be the first to fly twice".
+
+
+## 2026-12-11: trimmed at John's ruling
+
+Cut from about 1,900 to about 1,360 words. Removed: the three past events in the story so far, Gateway, the boosters of May and July (now "lost on all four flights"), China's two booster recoveries (now one linked sentence), the detail of Hera's pictures, the Rubin and Euclid finds, Hera's two small satellites, New Glenn's return, NASA's refuelling schedule, and AstroForge's two launch dates. No fact was changed; the Flight 16 list above still applies.
