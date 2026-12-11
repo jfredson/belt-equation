@@ -45,9 +45,16 @@ The post says so in its section "What it does to the tree". No change is propose
 
 | Candidate | Rule 1 | Rule 2 | Rule 3 | Rule 4 | Note |
 |---|---|---|---|---|---|
-| **"China's Tianwen-2 spacecraft touches down on a tiny asteroid near Earth and takes its first sample"** (in the file) | yes | China, Tianwen-2 | yes | yes | Says what happened and where, with no unexplained name but the mission's. Recommended. |
+| **"China's Tianwen-2 lands on a tiny asteroid near Earth and takes its first sample"** (in the file) | yes | China, Tianwen-2 | yes | yes | Chosen by John 2026-12-11: the drafted title with "spacecraft" dropped and "touches down" made "lands". |
+| "China's Tianwen-2 spacecraft touches down on a tiny asteroid near Earth and takes its first sample" | yes | China, Tianwen-2 | yes | yes | The first draft; accurate but long. |
 | "China becomes the third country to take a sample from an asteroid" | yes | China | yes | yes | Shorter; leads with the rank, which comes from the English press, not the agency. |
 | "Tianwen-2 samples Kamoʻoalewa, an asteroid that may be a piece of the Moon" | partly | yes | yes | yes | The asteroid's name means nothing to most readers, and "may be a piece of the Moon" is a hypothesis in a title. |
+
+## John's read, 2026-12-11
+
+- Title: the shorter one above.
+- Cut "That is the part I find most important." The point that any work at an asteroid needs machines that can land and leave under their own control stays, no longer framed as his view.
+- Kept the paragraph on what it would mean if the asteroid is a piece of the Moon.
 
 ## Facts, each against its source (all opened 2026-12-10)
 

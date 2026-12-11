@@ -1,5 +1,5 @@
 ---
-title: "China's Tianwen-2 spacecraft touches down on a tiny asteroid near Earth and takes its first sample"
+title: "China's Tianwen-2 lands on a tiny asteroid near Earth and takes its first sample"
 date: 2026-12-10
 kind: mission-news
 missions: [tianwen-2]
@@ -33,7 +33,7 @@ That makes China [the third country to collect material from an asteroid](https:
 
 Kamoʻoalewa is tiny. Tianwen-2's own close-up pictures put it at [about 20 metres wide](https://gizmodo.com/this-asteroid-may-be-a-missing-chunk-of-our-moon-and-china-just-grabbed-samples-2000849953), and China's space agency calls it [the smallest body any spacecraft has ever sampled](https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html). It also turns [about once every 28 minutes](https://www.nature.com/articles/s43247-021-00303-7). The agency says the way it spins made the landing especially hard and risky, so before trying it the team tracked the spin closely, ran the landing in simulations on the ground, and tested descents to different heights.
 
-A body that small has almost no gravity to hold a spacecraft down, and the ground under the spacecraft is turning the whole time. Tianwen-2 [flew the last stretch under its own navigation](https://www.news.cn/photo/20261205/d185107c11894294a97021c392f2e3f6/c.html), matching that turning ground by itself. That is the part I find most important. Any work at an asteroid, whether it is science, mining or building, will need machines that can come down onto a small spinning rock under their own control, do a job and leave again, and Tianwen-2 has now done that once.
+A body that small has almost no gravity to hold a spacecraft down, and the ground under the spacecraft is turning the whole time. Tianwen-2 [flew the last stretch under its own navigation](https://www.news.cn/photo/20261205/d185107c11894294a97021c392f2e3f6/c.html), matching that turning ground by itself. Any work at an asteroid, whether it is science, mining or building, will need machines that can come down onto a small spinning rock under their own control, do a job and leave again, and Tianwen-2 has now done that once.
 
 ## Why the sample matters
 
