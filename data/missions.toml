@@ -25,7 +25,7 @@
 # him to change; `why_draft = true` until he has. The mark is private: the page stopped showing it on
 # 2026-10-27 (John: a note addressed to him must never be on the public site).
 
-checked = "2026-11-29"
+checked = "2026-12-10"
 
 # ---------------------------------------------------------------- the Moon
 
@@ -393,7 +393,7 @@ sources = [
 id = "tianwen-2"
 name = "Tianwen-2"
 url = "https://en.wikipedia.org/wiki/Tianwen-2"
-url_label = "Wikipedia (China's space agency has posted nothing since the launch)"
+url_label = "Wikipedia (China's space agency gives the mission's news through the state press)"
 operator = "China"
 group = "asteroids"
 what = "China's first sample from an asteroid, then on to a comet in the main belt."
@@ -401,7 +401,7 @@ why = "One spacecraft, two very different worlds: a tiny rock that travels along
 why_draft = true
 steps = []
 step_note = "A sample of grams brought home is science, not the off-Earth mining a step would need."
-checked = "2026-11-29"
+checked = "2026-12-10"
 
 [[mission.milestone]]
 what = "Launches"
@@ -411,18 +411,30 @@ sources = [{ label = "Wikipedia, Tianwen-2", url = "https://en.wikipedia.org/wik
 
 [[mission.milestone]]
 what = "Arrives at the small asteroid Kamoʻoalewa"
-when = "2026-07-04"
+when = "2026-07-01"
 state = "done"
-note = "Wikipedia gives 7 June 2026 for the burn that brought it in, and 4 July for the arrival."
-sources = [{ label = "Wikipedia, Tianwen-2", url = "https://en.wikipedia.org/wiki/Tianwen-2" }]
+note = "China's space agency, in its report of the first sample, gives 1 July 2026 for the meeting with the asteroid. Wikipedia gives 4 July for the arrival, and 7 June for the burn that brought it in."
+sources = [
+  { label = "CGTN, Tianwen-2 collects its first asteroid samples", url = "https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html" },
+  { label = "Wikipedia, Tianwen-2", url = "https://en.wikipedia.org/wiki/Tianwen-2" },
+]
 
 [[mission.milestone]]
-what = "Studies the asteroid and collects a sample"
-from = "2026-07"
+what = "Collects its first sample from the asteroid"
+when = "2026-12-05"
+state = "done"
+note = "It came down from about 30 metres, touched the surface, took material and lifted off again, as China's space agency announced through the state press. No amount has been given."
+sources = [
+  { label = "Xinhua, Tianwen-2 carries out its first asteroid sampling (in Chinese)", url = "https://www.news.cn/photo/20261205/d185107c11894294a97021c392f2e3f6/c.html" },
+  { label = "CGTN, Tianwen-2 collects its first asteroid samples", url = "https://news.cgtn.com/news/2026-12-05/China-s-Tianwen-2-probe-collects-its-first-asteroid-samples-1SD2q20uXnO/p.html" },
+]
+
+[[mission.milestone]]
+what = "Goes on taking samples and studying the asteroid, as long as the spacecraft stays safe"
+from = "2026-12"
 to = "2027-04"
 state = "plan"
-note = "No sample had been reported by 21 October 2026."
-sources = [{ label = "Wikipedia, Tianwen-2", url = "https://en.wikipedia.org/wiki/Tianwen-2" }]
+sources = [{ label = "Xinhua, Tianwen-2 carries out its first asteroid sampling (in Chinese)", url = "https://www.news.cn/photo/20261205/d185107c11894294a97021c392f2e3f6/c.html" }]
 
 [[mission.milestone]]
 what = "Leaves the asteroid"
