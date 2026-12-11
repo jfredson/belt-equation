@@ -1,0 +1,233 @@
+# The year-end post for 2026: sources and checks
+
+The post: `site/src/content/news/2026-12-29-what-2026-did-to-my-odds-and-what-to-watch-in-2027.md`, kind
+`year-in-review` (new; see below). Drafted 2026-11-15 by Claude, asked for by John the same day: an
+end-of-year post on each of the five trackers with the year's most important findings and the events to
+watch in 2027, published in the week of 2026-12-28. It is held: merging it deploys it, and its date is
+2026-12-29, so merge only in that week.
+
+## The new kind
+
+Ruled by John on 2026-11-15, the same on all five trackers: a news kind `year-in-review`, shown as "the
+year in review". It may name no record and no mission. Two rules of its own replace the fourteen-day
+window: at most one such post in a calendar year, and every record the post names must show a dated
+change in the post's own calendar year, so it still cannot announce what the record does not show.
+Touched: `site/src/content.config.ts`, `site/src/lib/news.ts`, `scripts/check_news.py`,
+`scripts/social-image.mjs` (card label), `scripts/test_news.py` (seven tests, including the kind being
+accepted, a second post in one year refused, and a named record with no change that year refused). The
+shared tracker rules (rule 4.11 in sentient-horizons) gain the kind in a separate change.
+
+This post names no record, so the calendar-year rule has nothing to check in it today.
+
+## The site's own numbers (read 2026-11-15)
+
+- Headline A2, baseline: 0.465 percent by 2071 (`data/headline.json`, computed 2026-10-11; the home page
+  shows "0.5%"). Weakest link on the home page: "a reason to go, at 5.9%".
+- Headline history (`data/snapshots/`): 0.38 percent on 2026-09-20 (step-27, the first reviewed run;
+  `compute.py score 2026` names it the year's first reviewed run), 0.47 on 2026-09-25, 0.59 after the
+  function-over-route pass the same day, 0.465 on 2026-10-02, unchanged in the runs of 2026-10-04 and
+  2026-10-11.
+- Story page: "44 entries so far, across 9 runs of the tree". Ledger kinds: 22 structure, 17 revision,
+  3 resolution (events of 2022, 2025 and June 2026, before the tree), 2 held-steady.
+- Radar: 11 scan records, 289 step checks (export count), none moved or resolved. The post says "nearly
+  three hundred".
+- Step numbers quoted: both stages recovered, 95 percent by 2071 (step page).
+- The yearly review of 2027-01-03 and what it settles: `docs/roadmap.md` step 18; `CHANGELOG.md`
+  2026-10-03 (the Belt tier and off-Earth material by either route, held for the review);
+  `docs/proposal-computing-as-off-earth-product-2026-10-31.md` (agreed in principle 2026-11-09, lands at
+  the review, with the solar-cell gate); `data/B-biology.toml` (the year of food made on site, re-estimate
+  due by the review); `docs/methodology.md` (the score is computed each January).
+
+## Sources opened on 2026-11-15, each with what it confirmed
+
+- https://www.nasa.gov/mission/artemis-ii/ : launched April 1, 2026; splashdown April 10, 2026.
+- https://en.wikipedia.org/wiki/Artemis_II : the only crewed flight beyond low Earth orbit since Apollo 17 in 1972.
+- https://en.wikipedia.org/wiki/List_of_Starship_launches : flights 12 (May 22), 13 (July 24), 14 (September 28, first orbit) in 2026; Flight 15 from the earlier post.
+- https://www.cbsnews.com/news/spacex-catch-starship-rocket/ : "the first such recovery of a Starship from orbit"; 22 hours in space; booster's catch attempt.
+- https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/ : "refly the second stage by early next year"; "We'll attempt an on-orbit refueling early next year"; Musk: "We expect Starship to fly weekly at some point in the first half next year".
+- https://en.wikipedia.org/wiki/Starship_HLS : "An uncrewed lunar landing demonstration originally planned for 2025 has been delayed."
+- https://www.nasa.gov/mission/artemis-iii/ : objectives in low Earth orbit, launch 2027, test one or both landers.
+- https://en.wikipedia.org/wiki/Artemis_III : revised on February 27, 2026 to a crewed demonstration in low Earth orbit; launch NET June 2027.
+- https://en.wikipedia.org/wiki/Haven-1 : until January 20, 2026 scheduled for late 2026, delayed to the first quarter of 2027.
+- https://www.vastspace.com/haven-1 : "targeted to launch in 2027".
+- https://www.news4jax.com/tech/2026/08/23/china-abruptly-postpones-ambitious-change-7-lunar-mission-launch/ : AP, August 23, 2026, Chang'e 7 postponed.
+- https://en.wikipedia.org/wiki/Tianwen-2 : arrival at Kamoʻoalewa 4 July 2026; departure 24 April 2027; capsule landing 29 November 2027.
+- https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids : Hera's arrival (and the earlier post's checks).
+- https://global.jaxa.jp/press/2026/10/20261020-1_e.html : MMX launched 04:41:03 JST on October 20, 2026.
+- https://www.dlr.de/en/latest/news/2026/off-to-the-moons-of-mars-mmx-mission-and-idefix-rover-ready-for-launch : MMX reaches Mars in the second half of 2027.
+- https://science.nasa.gov/blogs/lucy/2026/10/28/nasas-lucy-reaches-trojan-asteroid-region-5-years-after-launch/ : Lucy the first spacecraft to enter the Jupiter Trojans.
+- https://science.nasa.gov/mission/lucy/ : next flyby Aug. 11, 2027 (Eurybates per the missions record).
+- https://en.wikipedia.org/wiki/ESCAPADE : Mars orbital insertion September 2027 (planned).
+- https://www.astroforge.com/deepspace-2 : the page says both "LAUNCHING 2027" and "Launching in the fourth quarter of 2026"; rendezvous with a near-Earth asteroid and imaging.
+- https://en.wikipedia.org/wiki/AstroForge : Odin launched 27 February 2025 and failed.
+- Pages for names, opened and loading: spacex.com, spacex.com/vehicles/starship, nasa.gov, esa.int, ESA's Hera and Euclid mission pages, rubinobservatory.org, mmx.jaxa.jp/en, vastspace.com, astroforge.com, science.nasa.gov/mission/escapade, Wikipedia on Gwynne Shotwell, Elon Musk, Kamoʻoalewa, Phobos, Apollo 17 (not linked in the end), 3548 Eurybates, Jupiter trojans, Chang'e 7.
+- This site's pages linked: home, About#story, Radar, the four step pages, the four earlier posts. All load.
+
+## Left out, and why
+
+- The 2026 calibration score's result. The brief says not to pre-empt the review. The post says only that
+  the review gives the first score.
+- The profit step's "about 6 percent once everything under it is counted" (the Flight 15 post): the
+  post quotes the home page's 5.9 percent for the weakest link instead, which a reader can see.
+- Hera's two small satellites in early 2027: ESA's Hera page as opened gives no 2027 date.
+- ESA's MMX page cited on the Missions page now answers 404; DLR is used instead (follow-up below).
+
+## Update of 2026-12-10
+
+Asked for in the master session of 2026-12-10, from the year-in-news report of that day
+(`timeassembler/docs/drafts/year-in-news-2026/belt-equation.md`). `origin/main` was merged into this
+branch first (the weekly readings of 2026-11-15, 2026-11-22 and 2026-11-29, the Flight 15 ledger entry,
+the wider site check and the search titles); only `CHANGELOG.md` conflicted, and main's lines were kept
+with this post's line beneath them. The post keeps its title, address and date (2026-12-29) and its main
+claim, because the record still supports it: no reading has moved or resolved a step, and the headline is
+still 0.465 percent. Its visible text grew from 1,422 to 1,894 words, inside a third more than before
+(1,896).
+
+### Re-check after Starship Flight 16 (no earlier than 2026-12-16)
+
+**The post must be checked again after Starship's Flight 16, which is set for no earlier than
+2026-12-16** (TeslaNorth, 2026-12-03, from an air-traffic planning slide; SpaceX has given no date or
+flight plan: https://teslanorth.com/2026/12/03/starship-flight-16-december-16-target). If it flies before
+2026-12-29, "Starship flew four times" (the heading of the Starship bullet) becomes five and the flight
+gets a sentence. **If it brings both stages back and SpaceX says both can fly again**, it meets
+`L-fully-reusable-heavy-launcher-recovers-both-stages`, a reading will record it, the headline is
+recomputed, and these sentences change:
+
+1. The summary: "Starship reached orbit and then caught its own upper stage coming home" and "None of it
+   moved my estimate ... and every change to that estimate since September came from rethinking my own
+   reasoning."
+2. The opening paragraph: "None of it moved my estimate of the chance that I will one day live and work
+   out past Mars." and "Every change to that number since I started The Belt Equation in September came
+   from checking and rethinking my own reasoning, not from the news." The main claim of the post, and so
+   its framing, would change, since a world event would then have moved the number.
+3. "on October 2nd it settled at 0.465 percent, where it has stayed", and the counts after it (45 entries,
+   10 runs, 39 changes on reflection, "Another three record news that ... moved nothing").
+4. "across 340 of those checks, up to the reading of November 29th, none has met a test or moved a number."
+5. In the Starship bullet: "and it has not happened yet, as I set out in the post on the catch."
+6. The closing line of the world section: "each bear on an event in the tree, but none of them met an
+   event's test."
+7. In "Coming up": "A flight that brings both halves home, with SpaceX confirming both can fly again,
+   would meet the event in the tree about the rocket coming home whole."
+
+The title ("What 2026 did to my odds ...") survives either way. Whatever Flight 16 does, recount the
+entries, runs and checks in the week of 2026-12-28 from `data/ledger.toml`, `data/snapshots/` and
+`data/scans/`, because a reading on 2026-12-06, 12-13, 12-20 or 12-27 adds 17 checks each.
+
+### The site's own numbers, recounted from `data/` on 2026-12-10
+
+- Headline A2, baseline: 0.00465 (`data/headline.json`, computed 2026-11-15, snapshot
+  `2026-11-15-scan`, last reading 2026-11-29). The weakest link at baseline is still a reason to go,
+  0.0591 (`site/src/data/tree.json`, chain M), shown as 5.9 percent. Both stages back: 0.95.
+- Ledger: 45 entries (22 structure, 17 revision, 3 resolution, 3 held-steady). Runs: 10 snapshots, as the
+  About page counts them ("45 entries so far, across 10 runs of the tree"). The three resolutions
+  occurred on 2022-04-25 (passenger over 65 to orbit), 2025-07-30 (fusion plant with a customer) and
+  2026-06-09 (first person dosed with a cell-rejuvenation treatment). The three held-steady entries:
+  Starship reaching orbit (2026-10-04), a batch of machine-made mathematics results not peer reviewed
+  (2026-10-11), and the Flight 15 catch (2026-11-15).
+- Readings: 14 scan records, 340 step checks (13 with steps; the record of 2026-10-27 has none), none
+  moved or resolved. The post had "nearly three hundred" and "44 entries" and "two" held-steady entries.
+
+### What changed in the post
+
+- Summary and opening: the turn toward a Moon base and China's sample added.
+- Numbers: 45 entries across 10 runs; three entries for news that moved nothing; 340 checks to the
+  reading of 2026-11-29. The resolved step of June 2026 is now named as an event of this year (it had
+  been grouped with "events that happened before the tree existed", which is true of when the tree was
+  built but hid that one was a 2026 event). "The site keeps" and "The site groups" became "I keep" and
+  "I group".
+- World: a new bullet on NASA's Moon base plan and SpaceX's turn to the Moon; the Starship bullet now
+  says the boosters of the first two flights were lost and Flight 14 brought neither half back, that the
+  caught upper stage is kept for display, and that China recovered its first orbital boosters; "Plans
+  slipped" gains New Glenn's grounding and explosion and the empty year for Moon landers; the small-bodies
+  bullet gains Tianwen-2's sample (and its arrival date, now 1 July from the agency, not Wikipedia's
+  4 July) and Hera's pictures of 2026-11-25. The closing line of the section is rewritten: it said none of
+  these bore on the tree apart from Starship, which was no longer true.
+- "Coming up in 2027", rebuilt: the review (now with the xAI takeover beside the computing question);
+  Hera's two small satellites in January; New Glenn's return in January; the Starship item now says the
+  caught stage is going on display, and gives NASA's October schedule for the refuelling test (early 2027)
+  and the uncrewed Moon landing (late 2027); Artemis III's window (mid-2027, May to September) in place of
+  "no earlier than June 2027"; the five Moon landers now due in 2027. Cut to make room: Musk's
+  weekly-flights aim, and the August-to-November slip of the first upper-stage catch.
+
+### New sources, opened on 2026-12-10, each with what it confirmed
+
+- Astronomy, Jack Daleo, published 2026-02-09 (https://www.astronomy.com/space-exploration/musk-in-about-face-says-spacex-shifted-focus-from-mars-to-moon/):
+  Musk on X: SpaceX has "already shifted focus" to a "self-growing city" on the Moon; Mars in parallel,
+  as early as 2031.
+- Spaceflight Now, 2026-03-25 (https://spaceflightnow.com/2026/03/25/nasa-outlines-ambitious-20-billion-plan-for-moon-base/):
+  announced Tuesday 2026-03-24; "approximately $20 billion over the next seven years"; near the south
+  pole; Gateway paused and repurposed for the surface; "crewed landings every six months"; at least one,
+  possibly two, crewed landings in 2028 (Artemis IV and V). The post says "as early as 2028".
+- Universe Today (https://www.universetoday.com/articles/elon-musk-lays-out-a-new-vision-of-ai-satellites-as-spacex-acquires-xai):
+  SpaceX acquired xAI; orbital data centres; an FCC request for up to a million satellites. The page gives
+  its date only through its links (2026-02-02), so the post says "in February".
+- TechCrunch, 2026-05-22 (https://techcrunch.com/2026/05/22/spacex-launches-starship-v3-for-the-first-time-but-loses-booster-on-return/):
+  first Starship flight since October 2025; the booster failed to relight and was lost in the Gulf.
+- TechCrunch, 2026-07-24 (https://techcrunch.com/2026/07/24/spacex-launches-new-v3-starlink-satellites-but-suffers-another-booster-failure):
+  Flight 13; the booster could not fire all its landing engines and exploded on hitting the water.
+- Flight 14 brought neither stage back: this site's own ledger entry of 2026-10-04 ("neither stage was
+  caught"); the post links Wikipedia's list of launches there, as before.
+- The Daily Galaxy, Kouceila Rekik, 2026-11-23 (https://dailygalaxy.com/2026/11/starship-spacexs-caught-chopsticks-retired/):
+  Musk on X, 2026-11-15, "Ship 42 could probably be reflown with a few weeks of refurbishment"; at the
+  TomorrowX Summit, 2026-11-18, "not take any chances with the ship and just kind of leave it for public
+  display". No place for the display is announced. This is a secondary source: Space.com's report refused
+  the fetch (403), and Musk's post was not opened.
+- Astronomy, published 2026-07-27 (https://www.astronomy.com/space-exploration/china-catches-its-first-reusable-booster/):
+  2026-07-10, a Long March 10B first stage caught by a net on the ship Linghangzhe in the South China Sea,
+  "China's first successful recovery of an orbital-class booster".
+- Spaceflight Now, 2026-08-19 (https://spaceflightnow.com/2026/08/19/landspace-becomes-first-commercial-chinese-company-to-land-an-orbital-class-booster/):
+  LandSpace's ZhuQue-3, second flight, landed in Minqin County, Gansu; first Chinese commercial company to
+  land an orbital-class booster.
+- OPB carrying NPR, 2026-05-29 (https://www.opb.org/article/2026/05/29/blue-origin-rocket-explodes-on-the-launch-pad-during-an-engine-firing-test/):
+  New Glenn exploded during an engine-firing test on 2026-05-28 at Cape Canaveral; no one hurt; grounded
+  in April after an engine failure left a satellite in the wrong orbit, on its third flight.
+- Universe Magazine, 2026-11-06 (https://universemagazine.com/en/blue-origin-postpones-the-new-glenn-launch-until-january-2027/):
+  New Glenn's next launch postponed until January 2027; Blue Moon Mark 1 to the first quarter of 2027.
+- Wikipedia, 2026 in spaceflight (https://en.wikipedia.org/wiki/2026_in_spaceflight): no spacecraft landed
+  on the Moon in 2026; five uncrewed landers expected in 2026 (Blue Moon Pathfinder Mission 1, IM-3, Blue
+  Ghost Mission 2, Griffin Mission One, Chang'e 7) "were eventually delayed into 2027".
+- Wikipedia, Artemis III (https://en.wikipedia.org/wiki/Artemis_III): "Planned for mid-2027"; at the
+  October 2026 briefing, "a window between May and September 2027"; the infobox still says NET June 2027.
+- Wikipedia, Starship HLS (https://en.wikipedia.org/wiki/Starship_HLS): NASA's October 2026 schedule puts
+  the propellant transfer demonstration in early 2027 and the uncrewed landing in late 2027.
+- ESA, 2026-11-25 (https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact):
+  the struck face "the size of a sports stadium" across the asteroid's full width; Dimorphos "tumbling
+  wildly"; hundreds of orbiting boulders; Hera to about 13 km in December; in January 2027 two
+  shoebox-sized satellites, Juventas (radar inside an asteroid for the first time, eventually a landing)
+  and Milani. It also gives Didymos as about 730 m; the published Hera post of 2026-11-14 says about
+  780 m, from ESA's release of 2026-11-11. That is a question for the published post, not this one.
+- Tianwen-2's sample: Xinhua, CGTN and EarthSky, read for the Tianwen-2 post of 2026-12-10 (branch
+  `claude/tianwen-2-sample-2026-12-10`, checks in `docs/news/2026-12-10-tianwen-2-sample-checks.md`).
+  CGTN gives the agency's 1 July for the arrival.
+- Names linked, opened and loading: Wikipedia on Blue Origin, New Glenn, xAI, LandSpace, Long March 10 and
+  Lunar Gateway. Blue Origin's and xAI's own sites refused the fetch (429 and 403), so Wikipedia is used.
+
+### Left out, and why
+
+- SpaceX's share listing on 2026-06-12 (Euronews, opened: about $75 billion raised, about $1.78 trillion
+  valuation, the largest listing ever). It bears on no step, and a sentence on it risks reading as
+  financial comment. A choice for John; one sentence would fit in the Starship bullet.
+- SpaceX's March 2027 target for the uncrewed Moon landing (AIAA, summarising the Wall Street Journal):
+  the AIAA page was not opened in this run; NASA's late 2027, from Wikipedia, is used.
+- The Tiangong rice harvest, Varda's capsule returns, Psyche's Mars flyby, Hayabusa2's flyby of Torifune,
+  the 2024 YR4 result and Europa Clipper's Earth flyby: each bears on no step's test, or only as
+  background, and the post is at its length limit.
+- Hera's close pass in December: it may have happened by 2026-12-29; check in that week.
+- Links to the Tianwen-2 post: it is not yet published, so the post links outside sources for the
+  sample. If the Tianwen-2 post is published first, the small-bodies bullet could link it.
+
+### Checks run, 2026-12-10
+
+`python3 scripts/export.py` OK; `python3 scripts/check_news.py` OK (6 posts); every `scripts/test_*.py`
+passes; `npm run build` in `site/` OK (106 pages); `python3 scripts/check_site.py` OK. The share card was
+regenerated and is unchanged, since the title is unchanged.
+
+
+## 2026-12-11: the display line re-sourced
+
+The caught stage's display rested only on The Daily Galaxy, because Space.com refused the automated fetch on 2026-12-10. On 2026-12-11 Space.com's article (Mike Wall, 2026-11-21) was read in the browser pane: Musk said at the TomorrowX Summit on 2026-11-18, of Ship 42, "we're going to, I think, not take any chances with the ship and just kind of leave it for public display". The post now cites Space.com, and both sentences carry Musk's "I think": "would, he thought, leave" and "is likely to be the first to fly twice".
+
+
+## 2026-12-11: trimmed at John's ruling
+
+Cut from about 1,900 to about 1,360 words. Removed: the three past events in the story so far, Gateway, the boosters of May and July (now "lost on all four flights"), China's two booster recoveries (now one linked sentence), the detail of Hera's pictures, the Rubin and Euclid finds, Hera's two small satellites, New Glenn's return, NASA's refuelling schedule, and AstroForge's two launch dates. No fact was changed; the Flight 16 list above still applies.
