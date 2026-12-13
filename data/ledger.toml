@@ -875,3 +875,36 @@ source = "https://www.cbsnews.com/news/spacex-catch-starship-rocket/"
 checked_against = ["L-fully-reusable-heavy-launcher-recovers-both-stages", "L-heavy-launcher-100-per-year"]
 author = "scan"
 snapshot = "2026-11-15-scan"
+
+[[entry]]
+id = "2026-12-13-belt-tier-needs-people-in-the-belt"
+date = 2026-12-13
+kind = "structure"
+title = "The Belt tier now needs people living and working in the asteroid belt or farther out, not only at Mars"
+body = """
+The question asks about a solar system where human industry reaches beyond Earth and Mars,
+but the Belt tier's test for a crewed site out there counted any site at least five million
+kilometers from Earth, and a base at Mars meets that. With cargo ships counting toward fast
+transit, a world with people at the Moon and Mars and only robots in the belt could have
+reached the tier. On 2026-12-13, at the first review of the project's core ideas, I decided
+the question means what the name means: people living and working out there. The tier now
+requires a new step, a site at least 2.1 astronomical units from the Sun crewed without a break
+for a year, which waits on the Mars-or-farther site and on ships reaching the belt within a
+year. Its first numbers are Claude's estimates, which I accepted as drafted. I counted the
+review as the one a tier change needs. The Mars-or-farther site stays in the tree, one step
+before the new one."""
+snapshot = "2026-12-13-drift-review"
+
+[[entry]]
+id = "2026-12-13-my-rotation-means-mine"
+date = 2026-12-13
+kind = "structure"
+title = "The step for working a rotation off Earth now counts only my own rotation, not anyone else's in the same job"
+body = """
+The headline's personal step asked for a job from which at least one holder had completed a
+rotation off Earth of a month or more. As written, a colleague going up would have settled it
+even if I never left the ground. The number had always been estimated for my own rotation, so
+on 2026-12-13 the test was corrected in place to say so, with the number re-estimated and
+unchanged. Nothing else moved because of it."""
+nodes = ["A-in-a-role-whose-holders-rotate-off-earth"]
+snapshot = "2026-12-13-drift-review"

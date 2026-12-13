@@ -2,6 +2,12 @@
 
 Every change to the tree, the definitions, or the headline numbers, with absolute dates. Newest first.
 
+## 2026-12-13
+
+- **The Belt tier now needs people living and working in the asteroid belt or farther out** (decided 2026-12-13, at the first review of the project's core ideas, which counted as the review a tier change needs). The question says "beyond Earth and Mars", but the tier's crewed site counted anything five million kilometers from Earth, which a base at Mars meets. A new step, a site at least 2.1 astronomical units from the Sun crewed without a break for a year (first estimates 0.2 / 0.3 / 0.5 / 0.7 / 0.8, drafted by Claude and accepted as drafted), replaces it in the tier's list and waits on it and on fast transit to the belt. The Mars-or-farther site stays in the tree. **The headline fell from 0.47 percent to 0.32 percent by 2071** (3.8 to 3.1 percent by 2095), in the run 2026-12-13-drift-review. The nearer figure, a rotation at a station or lunar base, reads 8.6 percent in this run against 9.3 before; it does not depend on the change, and the difference is the dice: the same tree played with other seeds gives 8.6 to 9.1 percent.
+- The step for working a rotation off Earth now counts only my own rotation: as written, a colleague in the same role going up would have settled it. A correction in place, with the number re-estimated and unchanged, because it was always estimated for my own rotation.
+- Home page and About page: the headline sentence no longer says the rotation must be "out past Mars" (it can be anywhere off Earth, once people work in the belt), and the drive link no longer says nuclear propulsion, which stopped being a requirement on 2026-09-25. Definitions, Tier 3: the site out there is now in the asteroid belt or farther out.
+
 ## 2026-12-10
 
 - Missions: Tianwen-2 took its first sample from the asteroid Kamoʻoalewa on 2026-12-05 (China's space agency, through Xinhua and CGTN); the sampling milestone is marked done, and the agency's plan to keep sampling until the spacecraft leaves in April 2027 is a new planned milestone. The arrival now reads 2026-07-01, the date the agency gives, in place of Wikipedia's 4 July, which the note keeps. The link label no longer says the agency has posted nothing since the launch. No step turns on Tianwen-2, and nothing in the tree changes.

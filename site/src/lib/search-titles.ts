@@ -65,6 +65,7 @@ export const SEARCH_TITLES: Record<string, { title: string; description?: string
   '/tree/drive/D-crew-round-trip-beyond-the-earth-moon-system/': { title: 'Crewed deep space mission beyond the Moon and back' },
   '/tree/drive/D-constant-acceleration-drive-demonstrated/': { title: 'Fast interplanetary engine: high thrust and exhaust speed' },
   '/tree/drive/D-permanent-crewed-site-beyond-the-earth-moon-system/': { title: 'Permanent crewed outpost beyond the Moon' },
+  '/tree/drive/D-crewed-site-in-the-asteroid-belt-or-beyond/': { title: 'Permanent crewed outpost in the asteroid belt or beyond' },
 
   // Biology
   '/tree/biology/B-mammal-born-and-weaned-in-partial-gravity/': { title: 'Reproduction in low gravity: a mammal born and weaned' },

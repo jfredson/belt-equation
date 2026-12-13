@@ -261,3 +261,30 @@ revisions = [
   { date = 2026-10-03, field = "resolution", old = "'farther from Earth than the Moon's orbit, excluding the Earth-Moon Lagrange points'", new = "at least five million kilometres from Earth", why = "One of the questions the function-over-route pass left open (docs/runs/2026-10-02-estimates-ruled.md). The far side of the Moon is itself slightly farther than the Moon's orbit, so the old wording could be read to admit a lunar site. The boundary now matches the crewed round trip this step waits on. Proposed by Claude, decided 2026-10-03. The numbers were estimated for a site at Mars, in the Belt or farther, so no probability moved." },
 ]
 notes = "Added at step 7 (2026-09-08) because no node covered Tier 3's beyond-the-Moon criterion. The criterion is deliberately inclusive: Mars, the asteroid belt, an outer moon, a free-flying habitat, or anywhere else beyond the Earth-Moon system all count, and any one of them resolves the node. Confirmed by me 2026-09-08 that every kind of habitation at Tier 3's level should count."
+
+[[node]]
+id = "D-crewed-site-in-the-asteroid-belt-or-beyond"
+name = "A site in the asteroid belt or farther out is crewed without a break for a year"
+factor = "D"
+kind = "world"
+description = """
+The question asks about a solar system where human industry reaches beyond Earth and Mars,
+and the project takes its name from the people who live and work in the asteroid belt. A site
+at Mars proves people can stay beyond the Moon; this step asks for people staying farther out,
+in the belt or beyond it, which is what the Belt tier means by an outer site. It is the Belt
+tier's test for people out there, and it waits on a crewed site beyond the Earth-Moon system
+and on ships that reach the belt within a year."""
+resolution = """
+A site at least 2.1 astronomical units from the Sun (the inner edge of the main asteroid belt,
+the same boundary the fast-transit step uses), on or in orbit around a body there, on one of its
+moons, or free-flying, is occupied by people continuously for twelve months, with at least one
+arrival of new occupants before any departure leaves the site empty, confirmed by the operator
+and independent tracking of the vehicles involved."""
+source = "The operator's records and independent tracking"
+horizon = "root"
+depends_on = ["D-permanent-crewed-site-beyond-the-earth-moon-system", "D-fast-transit-in-routine-use"]
+status = "open"
+probability = { baseline = 0.2, moderate = 0.3, strong = 0.5, radical = 0.7, open = 0.8 }
+estimated_on = 2026-12-13
+rationale = "Once ships reach the belt within a year and people already hold a site beyond the Moon, staying in the belt is a matter of a reason to be there, which the profit step tests separately; the numbers were drafted by Claude and accepted as drafted."
+notes = "Added 2026-12-13, when the Belt tier's test for a crewed outer site moved from any site at least five million kilometers from Earth, which a base at Mars meets, to a site in the asteroid belt or farther out. The question was reworded on 2026-09-25 to say beyond Earth and Mars, and a site at Mars no longer meets those words. The Mars-or-farther site stays in the tree, one step before this one."

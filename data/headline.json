@@ -1,13 +1,13 @@
 {
-  "computed_on": "2026-11-15",
+  "computed_on": "2026-12-13",
   "last_reading": "2026-11-29",
-  "snapshot": "2026-11-15-scan",
+  "snapshot": "2026-12-13-drift-review",
   "method": {
     "document": "docs/methodology.md",
     "runs": 20000,
     "seed": 2026,
     "world_spread": 1.0,
-    "commit": "88e90ca",
+    "commit": "8c6d752",
     "status": "reviewed",
     "status_note": "the outside-model review was ruled in full on 2026-09-20; the figures are no longer a first pass"
   },
@@ -17,7 +17,7 @@
     "definition": "Months at a time living and working at an off-world site. The headline number.",
     "scenario": "baseline",
     "window_year": 2071,
-    "chance": 0.00465
+    "chance": 0.0032
   },
   "second_number": {
     "key": "a2_at_tier1",
@@ -25,101 +25,101 @@
       "T1",
       "A-in-a-role-whose-holders-rotate-off-earth"
     ],
-    "chance": 0.09275
+    "chance": 0.08575
   },
   "by_scenario": [
     {
       "key": "baseline",
       "name": "Baseline, no extension beyond current trends",
       "window_year": 2071,
-      "chance": 0.00465,
-      "second_number": 0.09275
+      "chance": 0.0032,
+      "second_number": 0.08575
     },
     {
       "key": "moderate",
       "name": "Moderate extension",
       "window_year": 2080,
-      "chance": 0.01205,
-      "second_number": 0.14905
+      "chance": 0.00945,
+      "second_number": 0.1413
     },
     {
       "key": "strong",
       "name": "Strong extension",
       "window_year": 2095,
-      "chance": 0.03775,
-      "second_number": 0.23725
+      "chance": 0.03065,
+      "second_number": 0.2334
     },
     {
       "key": "radical",
       "name": "Radical extension, a 150-year life",
       "window_year": 2136,
-      "chance": 0.1075,
-      "second_number": 0.3208
+      "chance": 0.09555,
+      "second_number": 0.31925
     },
     {
       "key": "open",
       "name": "Escape velocity, window open",
       "window_year": null,
-      "chance": 0.1484,
-      "second_number": 0.3381
+      "chance": 0.13695,
+      "second_number": 0.3455
     }
   ],
   "tiers": {
     "T1": {
-      "baseline": 0.36135,
-      "moderate": 0.4443,
-      "strong": 0.5687,
-      "radical": 0.70315,
-      "open": 0.7287
+      "baseline": 0.35595,
+      "moderate": 0.44125,
+      "strong": 0.5592,
+      "radical": 0.7001,
+      "open": 0.7421
     },
     "T2": {
-      "baseline": 0.06905,
-      "moderate": 0.1217,
-      "strong": 0.2235,
-      "radical": 0.43765,
-      "open": 0.53295
+      "baseline": 0.06825,
+      "moderate": 0.1163,
+      "strong": 0.213,
+      "radical": 0.4303,
+      "open": 0.5404
     },
     "T3": {
-      "baseline": 0.00785,
-      "moderate": 0.0178,
-      "strong": 0.0578,
-      "radical": 0.16395,
-      "open": 0.2356
+      "baseline": 0.005,
+      "moderate": 0.01455,
+      "strong": 0.0432,
+      "radical": 0.14095,
+      "open": 0.2146
     },
     "T4": {
-      "baseline": 0.00185,
-      "moderate": 0.0053,
-      "strong": 0.0206,
-      "radical": 0.0854,
-      "open": 0.1401
+      "baseline": 0.0011,
+      "moderate": 0.0044,
+      "strong": 0.0163,
+      "radical": 0.0776,
+      "open": 0.1325
     },
     "A0": {
-      "baseline": 0.14565,
-      "moderate": 0.2192,
-      "strong": 0.30855,
-      "radical": 0.3932,
-      "open": 0.39975
+      "baseline": 0.13825,
+      "moderate": 0.2106,
+      "strong": 0.3053,
+      "radical": 0.39085,
+      "open": 0.40835
     },
     "A1": {
-      "baseline": 0.3627,
-      "moderate": 0.49035,
-      "strong": 0.63945,
-      "radical": 0.76765,
-      "open": 0.8177
+      "baseline": 0.3548,
+      "moderate": 0.48445,
+      "strong": 0.63475,
+      "radical": 0.7657,
+      "open": 0.82175
     },
     "A2": {
-      "baseline": 0.00465,
-      "moderate": 0.01205,
-      "strong": 0.03775,
-      "radical": 0.1075,
-      "open": 0.1484
+      "baseline": 0.0032,
+      "moderate": 0.00945,
+      "strong": 0.03065,
+      "radical": 0.09555,
+      "open": 0.13695
     },
     "A3": {
-      "baseline": 0.0042,
-      "moderate": 0.0113,
-      "strong": 0.0363,
-      "radical": 0.1042,
-      "open": 0.14585
+      "baseline": 0.00305,
+      "moderate": 0.00915,
+      "strong": 0.0294,
+      "radical": 0.0927,
+      "open": 0.13435
     }
   }
 }

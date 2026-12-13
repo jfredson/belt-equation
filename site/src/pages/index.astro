@@ -32,7 +32,7 @@ const DEFAULT_SCENARIO = 'baseline';
 const LINKS = [
   { letter: 'L', title: 'Getting to orbit has to get cheap.', sub: 'A fully reusable heavy rocket flying often, launch under $200 a kilogram, fuel transferred in orbit.' },
   { letter: 'E', title: 'There has to be power out there.', sub: 'A reactor running on the surface of the Moon. Solar gets thin past Mars.' },
-  { letter: 'D', title: 'Ships fast enough to make the trip routine.', sub: 'Nuclear propulsion in regular use, and a permanent crewed site somewhere past the Moon.' },
+  { letter: 'D', title: 'Ships fast enough to make the trip routine.', sub: 'Ships that reach the asteroid belt within a year, by nuclear or solar-electric propulsion, and people living out there, in the belt or farther.' },
   { letter: 'B', title: 'Bodies that hold up.', sub: 'Living off Earth long term by some route, radiation dose halved, life support that recycles for a year.' },
   { letter: 'M', title: 'A reason for people to go.', sub: 'Something made off Earth and sold at a profit, and a hundred people paid to work up there.' },
   { letter: 'R', title: 'Governments that don’t wreck it.', sub: 'Programs that outlive elections and recessions. Resource rights the big powers recognize.' },
@@ -116,7 +116,7 @@ const contact = factorByLetter('C');
       <p class="big-number" data-bind="headline">{fmt(current.headline)}</p>
       <h1 class="big-claim">The chance that, before I die, I live and work in a solar system where human industry reaches beyond Earth and Mars.</h1>
       <p class="big-sub"><span data-bind="windowLine">That is {current.when}.</span> Nobody knows how long I get, so the dial lets you change that assumption and watch the odds move.</p>
-      <p class="second-number">That number is the chance that, in my lifetime, I work a rotation on a ship, a station or a rock out past Mars, where something made off Earth sells at a profit. The nearer thing, a rotation at a station or a lunar base whether or not industry ever goes further, comes out at <strong data-bind="a2t1">{fmt(current.a2t1)}</strong>.</p>
+      <p class="second-number">That number is the chance that, in my lifetime, I work a rotation off Earth, at a time when people live and work in the asteroid belt or farther out and something made off Earth sells at a profit. The nearer thing, a rotation at a station or a lunar base whether or not industry ever goes further, comes out at <strong data-bind="a2t1">{fmt(current.a2t1)}</strong>.</p>
       {move && (
         <p class={`headline-move tone-${direction(current.headlineMove).tone}`} data-bind-class="headlineMove">
           <span aria-hidden="true" data-bind="headlineArrow">{direction(current.headlineMove).arrow}</span>
