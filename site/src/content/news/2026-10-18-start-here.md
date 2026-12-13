@@ -30,7 +30,7 @@ As of the last calculation, on October 11th, 2026, [my odds are half a percent](
 
 The two parts of the question come out very differently. The chance that human industry reaches beyond Earth and Mars at all, with or without me, is [only 0.8 percent](/). The chance that I work months at a time at a space station or a base on the Moon, whether or not industry ever goes further, is much higher, at 9.3 percent.
 
-A longer life would raise my odds, and [a dial on the home page](/#dial) shows by how much: from half a percent to 1.2 percent if medicine adds about a decade, and to 14.8 percent if ageing is solved outright and the calendar stops mattering.
+A longer life would raise my odds, and [a dial on the home page](/#dial) shows by how much: from half a percent to 1.2 percent if medicine adds about a decade, and to 14.8 percent if aging is solved outright and the calendar stops mattering.
 
 ## Why the Number Is So Small
 

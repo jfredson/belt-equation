@@ -52,7 +52,7 @@ found = "No peer-reviewed flight measurement of a shield halving deep-space dose
 node = "B-closed-loop-life-support-year-off-earth"
 verdict = "quiet"
 queries = ["closed-loop life support year-long crew food grown on site Lunar Palace OR Biosphere OR MELiSSA September 2026", "Tiangong OR ISS water recovery oxygen recycling percent record crew food production October 2026"]
-found = "No off-Earth crew has done twelve months with over half of calories grown on site. Ground analogues like Lunar Palace and Tiangong recycling claims (about 95 percent water, 100 percent oxygen regeneration) do not meet the criterion."
+found = "No off-Earth crew has done twelve months with over half of calories grown on site. Ground analogs like Lunar Palace and Tiangong recycling claims (about 95 percent water, 100 percent oxygen regeneration) do not meet the criterion."
 
 [[item]]
 node = "B-radiation-resistance-treatment-for-humans"
@@ -70,7 +70,7 @@ found = "The Tiangong two-generation rice harvest was on 2026-08-05, before the 
 node = "B-major-operation-under-anaesthesia-performed-off-earth"
 verdict = "quiet"
 queries = ["surgery performed in space astronaut operation under anesthesia first off Earth September 2026", "space surgery robot microgravity operation astronaut medical evacuation ISS October 2026"]
-found = "No operation under anaesthesia has been performed off Earth. Only simulated robotic surgery on the ISS (SpaceMIRA) and parabolic flight anaesthesia studies appeared."
+found = "No operation under anesthesia has been performed off Earth. Only simulated robotic surgery on the ISS (SpaceMIRA) and parabolic flight anesthesia studies appeared."
 
 [[item]]
 node = "C1"
@@ -107,13 +107,13 @@ found = "No independently replicated inside measurement for any AI system and no
 node = "D-nuclear-propulsion-changes-orbit-in-space"
 verdict = "quiet"
 queries = ["nuclear thermal electric propulsion spacecraft in space delta-v news September 2026", "NASA nuclear electric propulsion SR-1 Freedom reactor launch 2028 update September 2026"]
-found = "No reactor-powered spacecraft has flown or accumulated delta-v in the window; DARPA DRACO was cancelled in 2025 and SR-1 Freedom remains a plan for a December 2028 launch."
+found = "No reactor-powered spacecraft has flown or accumulated delta-v in the window; DARPA DRACO was canceled in 2025 and SR-1 Freedom remains a plan for a December 2028 launch."
 
 [[item]]
 node = "D-nuclear-propulsion-in-routine-use"
 verdict = "quiet"
 queries = ["nuclear reactor spacecraft launch Jetson DRACO fission propulsion October 2026", "DARPA DRACO cancelled nuclear thermal rocket demonstration status 2026"]
-found = "No new nuclear-propulsion mission flew or was funded in the window; DRACO stays cancelled and SR-1 Freedom is still a 2028 plan."
+found = "No new nuclear-propulsion mission flew or was funded in the window; DRACO stays canceled and SR-1 Freedom is still a 2028 plan."
 
 [[item]]
 node = "D-fast-transit-in-routine-use"
@@ -131,7 +131,7 @@ found = "No megawatt-class solar-electric mission flew in the window; the PPE is
 node = "D-crew-round-trip-beyond-the-earth-moon-system"
 verdict = "quiet"
 queries = ["Artemis II crew beyond Moon return Mars crewed mission news September 2026", "crewed Mars mission SpaceX Starship Mars 2026 window crew plans September 2026"]
-found = "Nothing new in the window; Artemis II flew around the Moon in April 2026, well short of five million kilometres, and crewed Mars plans remain undated, with uncrewed Starships targeting the November to December 2026 window."
+found = "Nothing new in the window; Artemis II flew around the Moon in April 2026, well short of five million kilometers, and crewed Mars plans remain undated, with uncrewed Starships targeting the November to December 2026 window."
 
 [[item]]
 node = "D-constant-acceleration-drive-demonstrated"
@@ -179,7 +179,7 @@ found = "No orbit-to-Moon power delivery was reported; Volta's LightGrid is a pl
 node = "E-superconducting-wire-price-falls-tenfold"
 verdict = "quiet"
 queries = ["REBCO HTS tape price per kiloamp-metre September 2026", "high-temperature superconductor wire cost reduction manufacturer capacity announcement October 2026"]
-found = "No price list or procurement record at 15 dollars per kiloamp-metre or less appeared; results only restate industry targets of 10 to 20 dollars per kiloamp-metre."
+found = "No price list or procurement record at 15 dollars per kiloamp-meter or less appeared; results only restate industry targets of 10 to 20 dollars per kiloamp-meter."
 
 [[item]]
 node = "E-fusion-plant-delivers-net-electricity"
@@ -244,7 +244,7 @@ found = "The only public Starship contract price found is the 90 million dollar 
 node = "L-large-structure-assembled-in-orbit"
 verdict = "quiet"
 queries = ["large structure assembled in orbit 100 meters robotic assembly launches September 2026", "in-space assembly large truss antenna solar array kilometer orbit Starlab Axiom Vast station assembly 2026 news"]
-found = "No assembly of a structure over 100 metres from five or more launches was reported; results were concept studies and commercial station schedules (Haven-1 and Axiom modules slipping to 2027 or later)."
+found = "No assembly of a structure over 100 meters from five or more launches was reported; results were concept studies and commercial station schedules (Haven-1 and Axiom modules slipping to 2027 or later)."
 
 [[item]]
 node = "L-lunar-material-delivered-to-orbit-at-scale"
@@ -328,7 +328,7 @@ found = "No legally binding ASAT test ban with US, China and Russia as parties a
 node = "R-off-earth-resource-rights-recognised-by-major-powers"
 verdict = "quiet"
 queries = ["space resources mining legal framework US China agreement October 2026", "China space resources law lunar ILRS ownership extracted resources Artemis Accords September 2026"]
-found = "No treaty or mutually recognising laws on extracted-resource ownership appeared; China has no space-resources statute and still criticises the Artemis Accords."
+found = "No treaty or mutually recognizing laws on extracted-resource ownership appeared; China has no space-resources statute and still criticizes the Artemis Accords."
 
 [[item]]
 node = "R-off-earth-site-accepts-permanent-residents"
@@ -340,13 +340,13 @@ found = "No off-Earth site has published a permanent resident status; results we
 node = "R-us-and-china-recognise-keep-out-zones-around-off-earth-installations"
 verdict = "quiet"
 queries = ["lunar safety zones keep-out zones China US Artemis Accords ILRS recognition September 2026", "US China space talks bilateral agreement lunar safety zone dialogue October 2026"]
-found = "No US-China instrument recognising each other's keep-out zones appeared; September 2026 commentary (NASA chief Isaacman) concerned racing to the lunar surface, not an agreement."
+found = "No US-China instrument recognizing each other's keep-out zones appeared; September 2026 commentary (NASA chief Isaacman) concerned racing to the lunar surface, not an agreement."
 
 [[item]]
 node = "R-space-traffic-management-authority-among-major-powers"
 verdict = "quiet"
 queries = ["space traffic coordination international authority agreement launch windows manoeuvres September 2026", "UN space traffic management body China United States Russia enforcement authority 2026 agreement"]
-found = "No multi-power body with enforcement authority over manoeuvres or launch windows exists; coordination remains informal and bilateral, with US civil traffic work moving to Commerce."
+found = "No multi-power body with enforcement authority over maneuvers or launch windows exists; coordination remains informal and bilateral, with US civil traffic work moving to Commerce."
 
 [[item]]
 node = "W-dog-rapamycin-trial-reports-longer-life"
@@ -370,7 +370,7 @@ found = "No qualifying trial reported results; TAME is still not fully funded or
 node = "W-first-drug-approved-to-slow-aging"
 verdict = "quiet"
 queries = ["first drug approved slow aging label FDA EMA October 2026", "regulator approve drug to slow aging news September 2026"]
-found = "No FDA or EMA approval with an aging or healthspan indication appeared; the only aging-labelled item is a veterinary (dog) drug that cleared an FDA step in April 2026, which does not meet the human-regulator criterion as read here."
+found = "No FDA or EMA approval with an aging or healthspan indication appeared; the only aging-labeled item is a veterinary (dog) drug that cleared an FDA step in April 2026, which does not meet the human-regulator criterion as read here."
 
 [[item]]
 node = "W-human-therapy-cuts-death-rate-in-older-adults"

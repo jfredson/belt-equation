@@ -90,14 +90,14 @@ snapshot = "2026-09-19-first-run"
 id = "2026-09-19-lunar-program-gate-reworded-to-cover-any-nation"
 date = 2026-09-19
 kind = "structure"
-title = "The test for a lunar programme surviving a change of government was rewritten to count any nation's programme, not one country's"
+title = "The test for a lunar program surviving a change of government was rewritten to count any nation's program, not one country's"
 body = """
 As first written, the node resolved no for good if a single administration in one country cut
-its crewed lunar programme, and it was a hard requirement for an outpost and for lunar
+its crewed lunar program, and it was a hard requirement for an outpost and for lunar
 material at scale. That made one budget decision in the 2030s foreclose an outpost for ever,
 by anybody, including operators and nations that had nothing to do with the cut. It was a
 good signal and a bad gate. On 2026-09-19 I reworded it to a durable, nation-agnostic
-form: any nation's or company's crewed lunar programme, and a cancelled programme can be
+form: any nation's or company's crewed lunar program, and a canceled program can be
 restarted or replaced. The probability was re-estimated against the new criterion and is no
 longer flat across the scenarios, because longer windows now bring more attempts."""
 nodes = ["R-crewed-lunar-program-outlives-two-changes-of-president"]
@@ -143,13 +143,13 @@ run_note = "docs/runs/2026-09-19-first-run.md"
 id = "2026-09-19-the-world-draw-added-to-the-calculation"
 date = 2026-09-19
 kind = "structure"
-title = "The calculation stopped treating every breakthrough as an independent roll of the dice, and now draws one number per play-through for how favourable the world turned out"
+title = "The calculation stopped treating every breakthrough as an independent roll of the dice, and now draws one number per play-through for how favorable the world turned out"
 body = """
 The first run multiplied a long chain of requirements together as though each were independent,
 when most of them share their causes: cheap launch, sustained funding, and a working off-Earth
 economy lift or sink many of them together. That is why every link stood between a third and
 nine tenths by 2095 while the whole chain came out at two in a thousand. On 2026-09-19 I
-decided that each play-through now begins by drawing one number for how favourable the world
+decided that each play-through now begins by drawing one number for how favorable the world
 turned out, which shifts every open node's probability together, up in a good world and down in
 a bad one. The spread is set at one, and the calculation still prints the independent-roll
 result beside it so the size of the assumption stays visible. This changed no probability and
@@ -177,7 +177,7 @@ title = "The odds that mass to orbit sells below two hundred dollars a kilogram,
 body = """
 Gemini argued the number up, on the ground that a hundred flights a year is oversupply and no
 monopoly premium holds for forty-five years; Astra argued it down, because flight count says
-nothing about utilisation, refurbishment, vehicle life or competition, and a sold price is a
+nothing about utilization, refurbishment, vehicle life or competition, and a sold price is a
 commercial choice. Grok, run in Fast mode as the tiebreak the protocol allows, sided with
 Astra. I moved the number partway toward the two-of-three side, discounting the Fast-mode
 vote, and fixed the description's arithmetic: a tonne at two hundred dollars a kilogram is two
@@ -255,7 +255,7 @@ snapshot = "2026-09-20-step-27"
 id = "2026-09-20-earth-gravity-habitat-raised"
 date = 2026-09-20
 kind = "revision"
-title = "A year in a spinning habitat at Earth gravity was raised: given the spin test and hundred-metre assembly, ten people for a year is a deployment, not a breakthrough"
+title = "A year in a spinning habitat at Earth gravity was raised: given the spin test and hundred-meter assembly, ten people for a year is a deployment, not a breakthrough"
 body = """
 Astra pointed out that the first estimate carried the difficulty of the prerequisites into the
 conditional a second time. What survives the criticism is the motive discount: the
@@ -275,7 +275,7 @@ title = "A person living a year in partial gravity and coming home fit was raise
 body = """
 Astra read the criterion for what it asks, one person, any gravity from one-sixth to one-half,
 under the agency's own standards, and called it a permissive bar with selection of the most
-favourable gravity. The first rationale's discount was mostly about timing rather than
+favorable gravity. The first rationale's discount was mostly about timing rather than
 difficulty. I raised the number partway and added that the health outcomes are judged after
 return to Earth and without a medical waiver, which the node's own name had promised. It
 reaches the settlement tier through the hedge and moves the headline."""
@@ -305,7 +305,7 @@ title = "A crew landing on Mars and coming home came down: refilling in orbit is
 body = """
 The first rationale leaned on one company's plans and granted the whole mission once
 propellant transfer was proven. Astra listed what remains after that: crew-scale landing,
-surface systems, ascent, return propulsion, multi-year reliability, and a programme willing to
+surface systems, ascent, return propulsion, multi-year reliability, and a program willing to
 accept the risk. I moved the number partway. This node is the only requirement under a
 site beyond the Moon, itself a Slow-Expanse requirement, so it moves the headline."""
 nodes = ["D-crew-round-trip-to-mars"]
@@ -335,11 +335,11 @@ title = "Something made off Earth being sold at a profit was raised, given its r
 body = """
 Astra argued that with lunar delivery at scale and resource rules in place, the remaining
 test is one company, one product, one profitable year, and a government buyer can settle it.
-Gemini did not dispute the number but put two new gates under the node, mutually recognised
+Gemini did not dispute the number but put two new gates under the node, mutually recognized
 keep-out zones and a commercial insurance policy on a lunar asset, which pull the
 unconditional chance down while the conditional goes up; both can be right at once. I
 raised the number partway and accepted both gates (entered below). The criterion was narrowed
-to products made mostly from off-Earth material, so orbital fibre drawn from Earth glass no
+to products made mostly from off-Earth material, so orbital fiber drawn from Earth glass no
 longer counts, and 'full cost' now means what the company's accounts attribute to the product,
 with any subsidy or anchor contract disclosed. A Slow-Expanse requirement."""
 nodes = ["M-off-earth-product-sold-at-a-profit"]
@@ -384,7 +384,7 @@ body = """
 Gemini argued that biosignatures cannot show complexity, so the rung rests on technology
 being seen, and that sixty years of listening have found nothing. I moved the number
 partway; the founding rule keeps the rung on the board, not its number. The criterion gained
-one clause, that an artefact must not have been made by any human or human-built system,
+one clause, that an artifact must not have been made by any human or human-built system,
 closing the gap an AI-made object would have opened. The Contact Clause sits beside the
 equation and is never multiplied in."""
 nodes = ["C3"]
@@ -438,7 +438,7 @@ provider flew thirteen orbital launches in 2019 and thirty-one in 2021, which th
 percent' band perversely failed for growing too much. The node's own rationale conceded the
 event while pricing it at 0.80. I chose to keep the node as a guard on the next downturn
 rather than resolve it on the last one: it now waits for the first US recession that ends after
-2026-09-19, recovery means equalling the best of the three prior years in nominal dollars, the
+2026-09-19, recovery means equaling the best of the three prior years in nominal dollars, the
 budget basket is NASA's Exploration and Space Operations accounts, and the provider is the one
 that flew the most in the last pre-recession year. The numbers stand, since they already priced
 a future recession. The criterion changed after estimation, so this is structural."""
@@ -470,8 +470,8 @@ Gemini proposed nine missing steps and I accepted all nine. On the chain: a stap
 harvested off Earth (under the year of recycled food, water and air); ten tonnes of cryogenic
 propellant kept six months in orbit and then burned (under the hundred-tonne transfer); a tonne
 of propellant made off Earth and fired (under lunar material at scale); a commercial insurance
-policy on a private lunar asset, and the United States and China recognising each other's
-keep-out zones (both under a product sold at a profit); a major operation under anaesthesia
+policy on a private lunar asset, and the United States and China recognizing each other's
+keep-out zones (both under a product sold at a profit); a major operation under anesthesia
 performed off Earth (a settlement-tier requirement); and a space traffic authority with
 enforcement among the major powers (a Slow-Expanse requirement). Beside the chain: a regulator
 accepting a biological measure of aging as a trial endpoint (under the first approved aging
@@ -495,9 +495,9 @@ Earth-Moon system'), references with no fixed baseline (the superconducting tape
 an ordinary object could pass (an unshielded reference that a plain hull satisfies), and
 subjective words ('understood by humans'). I accepted or accepted with change on every one
 of these rows, declining only where a fix would have made a step unmeasurable or turned a leaf
-into a research programme. Two steps were renamed to say what they measure (the
+into a research program. Two steps were renamed to say what they measure (the
 constant-acceleration drive is now an engine with both high thrust and high exhaust speed; the
-first nuclear burn now names its kilometre per second) and one description corrected on the
+first nuclear burn now names its kilometer per second) and one description corrected on the
 record (SNAP-10A ran a reactor-powered ion thruster in 1965). Where a criterion got harder or
 easier enough to matter, the number moved in its own entry above; these rewordings alone moved
 nothing, but a criterion changed after estimation breaks like-for-like comparison, which is why
@@ -554,15 +554,15 @@ kind = "structure"
 title = "The outpost tier now counts a hundred people working off Earth anywhere, a station included, instead of insisting on a lunar base"
 body = """
 The outpost tier's definition always allowed a permanently crewed station, but its test required
-a reusable lunar lander, a reactor running on the Moon and a lunar programme that outlives two
-changes of government, so a hundred people working on commercial stations with no lunar programme
+a reusable lunar lander, a reactor running on the Moon and a lunar program that outlives two
+changes of government, so a hundred people working on commercial stations with no lunar program
 failed a tier they plainly met. GPT-6 Astra raised it in two packets. On 2026-09-25 I decided that
 the tier is tested by the hundred-workers step alone, which already counts every station and
 surface site and asks for a full year. The three lunar steps did not become less important: they
 still gate the Belt through lunar material delivered to orbit at scale. So the outpost and
 settlement tiers rose, and so did the second number beside the headline (a rotation at a station
 or lunar base), while the Belt and the headline did not move at all. On the home page chain, the
-regime link rose, because it no longer counts the lunar programme directly; the lunar reactor
+regime link rose, because it no longer counts the lunar program directly; the lunar reactor
 stays energy's link, found through lunar material at scale by a rule I approved the same day,
 so energy does not drop off the chain."""
 snapshot = "2026-09-25-methodology-pass"
@@ -665,7 +665,7 @@ carried across interplanetary space and back, and a crewed flight to a near-Eart
 Mars's moons, or around Mars without landing would supply it too. Under candidate 5 of the
 function-over-route proposal (docs/proposal-function-over-route-2026-09-25.md), I approved
 on 2026-09-25, the step now reads: a crew travels beyond the Earth-Moon system, at least five
-million kilometres from Earth, and returns. Mars is named as the likeliest way it happens, not
+million kilometers from Earth, and returns. Mars is named as the likeliest way it happens, not
 the requirement. The Mars step had published numbers, so it is retired and replaced rather than
 renamed. Claude re-estimated the widened step a few points up (0.45 to 0.52 by 2071); I have
 not yet accepted or moved the new numbers."""
@@ -812,12 +812,12 @@ snapshot = "2026-10-02-estimates-ruled"
 id = "2026-10-03-site-beyond-the-moon-means-five-million-kilometres"
 date = 2026-10-03
 kind = "structure"
-title = "A crewed site beyond the Earth-Moon system now means at least five million kilometres from Earth, so nothing at the Moon can count"
+title = "A crewed site beyond the Earth-Moon system now means at least five million kilometers from Earth, so nothing at the Moon can count"
 body = """
 The Belt tier needs a site beyond the Earth-Moon system occupied for a year. Its criterion
 said farther from Earth than the Moon's orbit, and the far side of the Moon is itself slightly
 farther than that, so a lunar base could have been argued to count. The crewed round trip the
-step waits on already used five million kilometres, about thirteen times the Moon's distance.
+step waits on already used five million kilometers, about thirteen times the Moon's distance.
 On 2026-10-03, on Claude's proposal, I decided that the site uses the same boundary. No number
 moved: the estimates were always for a site at Mars, in the Belt or farther."""
 nodes = ["D-permanent-crewed-site-beyond-the-earth-moon-system"]
@@ -844,7 +844,7 @@ id = "2026-10-11-openai-math-batch-not-peer-reviewed"
 date = 2026-10-11
 occurred_on = 2026-10-06
 kind = "held-steady"
-title = "OpenAI posted hundreds of machine-generated maths results on 2026-10-06, but none is peer reviewed yet, so the first Contact Clause rung stays where it was"
+title = "OpenAI posted hundreds of machine-generated math results on 2026-10-06, but none is peer reviewed yet, so the first Contact Clause rung stays where it was"
 body = """
 On 2026-10-06 OpenAI released 372 families of mathematical results from an unreleased internal model,
 including a claimed proof of the Unique Games Conjecture, and about 42 percent of the top-line results

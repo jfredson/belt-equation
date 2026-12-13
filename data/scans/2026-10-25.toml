@@ -42,7 +42,7 @@ found = "No spacecraft has generated a megawatt in orbit. The largest flying sys
 node = "E-megawatt-heat-rejected-for-thirty-days-in-vacuum"
 verdict = "quiet"
 queries = ["radiator heat rejection megawatt space test thermal system flight demonstration 2026", "space nuclear reactor megawatt radiator flight test 2026 NASA DARPA Space Force"]
-found = "No megawatt radiator has flown or been dated for flight; results are NASA design studies (MARVL, about 3,000 square metres of surface) and ground tests of kilowatt-scale panels."
+found = "No megawatt radiator has flown or been dated for flight; results are NASA design studies (MARVL, about 3,000 square meters of surface) and ground tests of kilowatt-scale panels."
 reused = ["space nuclear reactor megawatt radiator flight test 2026 NASA DARPA Space Force — first run for E-megawatt-spacecraft-operates-in-orbit; it asks for reactor-plus-radiator flight tests, which is the only route to a megawatt of heat rejected in orbit, so it bears on this node's criterion"]
 
 [[item]]
@@ -55,7 +55,7 @@ found = "Nothing new bearing on the criterion in the week to 2026-10-25. Starshi
 node = "L-fully-reusable-heavy-launcher-recovers-both-stages"
 verdict = "quiet"
 queries = ["Starship Flight 15 ship catch date FAA license", "Starship Flight 14 September 28 2026 booster catch ship result"]
-found = "Flight 15, with the first planned ship catch attempt, has not flown and no launch date or FAA licence for it was found; the ledger's earlier reading that neither stage of Flight 14 was caught is unchanged. Musk put the odds of a first-try ship catch at 50 to 60 percent; no ship has been recovered."
+found = "Flight 15, with the first planned ship catch attempt, has not flown and no launch date or FAA license for it was found; the ledger's earlier reading that neither stage of Flight 14 was caught is unchanged. Musk put the odds of a first-try ship catch at 50 to 60 percent; no ship has been recovered."
 
 [[item]]
 node = "L-orbital-propellant-transfer-at-scale"
@@ -74,7 +74,7 @@ found = "No crewed landing is scheduled before 2028. Artemis III is an Earth-orb
 node = "L-cryogenic-propellant-stored-in-orbit-six-months-and-used"
 verdict = "quiet"
 queries = ["LOXSAT-1 Eta Space launch cryogenic orbit", "cryogenic propellant depot in orbit boil-off demonstration news October 2026"]
-found = "No ten-tonne, six-month cryogenic storage flight exists. LOXSAT-1, a 100 litre liquid oxygen test planned for nine months, was listed no earlier than 2026-07-17 and no launch or result was found."
+found = "No ten-tonne, six-month cryogenic storage flight exists. LOXSAT-1, a 100 liter liquid oxygen test planned for nine months, was listed no earlier than 2026-07-17 and no launch or result was found."
 
 [[item]]
 node = "M-paying-customer-for-work-done-in-orbit"
@@ -110,7 +110,7 @@ found = "Neither the FDA nor the EMA has published guidance or a pathway for agi
 node = "W-regulator-accepts-a-biological-measure-of-aging-as-a-trial-endpoint"
 verdict = "quiet"
 queries = ["FDA qualifies biomarker epigenetic clock aging primary endpoint trial agreed regulator 2026", "epigenetic clock biological age endpoint regulator accepts clinical trial design EMA FDA TAME"]
-found = "No regulator has accepted an epigenetic or proteomic clock as a primary endpoint. Commentary of August 2026 says only eight biomarkers have been qualified through the FDA programme and no aging clock is among them."
+found = "No regulator has accepted an epigenetic or proteomic clock as a primary endpoint. Commentary of August 2026 says only eight biomarkers have been qualified through the FDA program and no aging clock is among them."
 
 [[mission]]
 mission = "hera"
@@ -124,7 +124,7 @@ mission = "starship"
 milestone = "Flight 15, which may try the first catch of the upper stage"
 change = "checked"
 queries = ["Starship Flight 15 ship catch date FAA license"]
-found = "No launch date or FAA licence for Flight 15 was found; a tracker updated 2026-10-11 lists none, so the provisional no-earlier-than 2026-11-08 stands unchanged."
+found = "No launch date or FAA license for Flight 15 was found; a tracker updated 2026-10-11 lists none, so the provisional no-earlier-than 2026-11-08 stands unchanged."
 
 [[mission]]
 mission = "escapade"

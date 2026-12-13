@@ -54,13 +54,13 @@ found = "Starship has flown three times in 2026 (2026-05-22, 2026-07-24 and 2026
 node = "L-fully-reusable-heavy-launcher-recovers-both-stages"
 verdict = "quiet"
 queries = ["Starship catch upper stage ship recovery announcement SpaceX November 2026", "Starship Flight 14 result booster ship recovered SpaceX statement", "Starship Flight 15 launch date November 13 SpaceX FAA license"]
-found = "No ship catch has happened. Flight 14 on 2026-09-28 reached orbit and the ship was expended. Flight 15, which plans to catch both stages, is targeted for no earlier than 2026-11-13, pending an FAA licence change, so it is a plan and not the event."
+found = "No ship catch has happened. Flight 14 on 2026-09-28 reached orbit and the ship was expended. Flight 15, which plans to catch both stages, is targeted for no earlier than 2026-11-13, pending an FAA license change, so it is a plan and not the event."
 
 [[item]]
 node = "L-orbital-propellant-transfer-at-scale"
 verdict = "quiet"
 queries = ["Starship ship-to-ship propellant transfer HLS NASA milestone November 2026", "SpaceX HLS propellant transfer demonstration NASA Isaacman update ship-to-ship date", "Starship ship-to-ship refueling demonstration date early 2027 SpaceX Shotwell"]
-found = "No ship-to-ship transfer has been demonstrated. SpaceX said on 2026-10-20 that it targets early 2027 for its first orbital refuelling attempt, far short of 100 tonnes."
+found = "No ship-to-ship transfer has been demonstrated. SpaceX said on 2026-10-20 that it targets early 2027 for its first orbital refueling attempt, far short of 100 tonnes."
 
 [[item]]
 node = "L-crew-lands-on-moon-in-reusable-lander"
@@ -78,7 +78,7 @@ found = "No result bearing on ten tonnes held for six months. LOXSAT is a 135 kg
 node = "M-paying-customer-for-work-done-in-orbit"
 verdict = "quiet"
 queries = ["in-orbit manufacturing computing revenue earnings Varda Starcloud Sophia Space quarter results November 2026", "Redwire OR Voyager OR Varda OR Starcloud revenue third quarter 2026 results in-space manufacturing commercial customers"]
-found = "No filing reports ten million dollars of third-party revenue from work done in orbit. Voyager Technologies reported record third-quarter revenue, but it is mostly defence and space-sector work and not in-orbit processing for an unaffiliated customer."
+found = "No filing reports ten million dollars of third-party revenue from work done in orbit. Voyager Technologies reported record third-quarter revenue, but it is mostly defense and space-sector work and not in-orbit processing for an unaffiliated customer."
 
 [[item]]
 node = "M-power-beamed-from-orbit-to-ground-at-kilowatt-scale"
@@ -136,7 +136,7 @@ mission = "starship"
 milestone = "Flight 15, which may try the first catch of the upper stage"
 change = "checked"
 queries = ["Starship catch upper stage ship recovery announcement SpaceX November 2026", "Starship Flight 15 launch date November 13 SpaceX FAA license"]
-found = "The 2026-11-08 date in the file has passed without a launch. SpaceX's Kiko Dontchev named no earlier than 2026-11-13 on 2026-11-05, reported by secondary outlets with the FAA licence change still pending. No SpaceX page carries it, so the date is left for John."
+found = "The 2026-11-08 date in the file has passed without a launch. SpaceX's Kiko Dontchev named no earlier than 2026-11-13 on 2026-11-05, reported by secondary outlets with the FAA license change still pending. No SpaceX page carries it, so the date is left for John."
 
 [[mission]]
 mission = "europa-clipper"
@@ -184,6 +184,6 @@ found = "Vast's most recent statement is still the first quarter of 2027, with n
 title = "A century of archives pins down the Rubin dwarf planet candidate 2026 ED138: size, shape and colour"
 date = 2026-11-02
 source = "https://arxiv.org/abs/2611.02371"
-found = "A preprint submitted on 2026-11-02 combines 89 years of archival images to give 2026 ED138 a diameter of 635 to 1,590 kilometres, a probable Haumea-like oval shape and a light-curve period of about 10.4 hours, and predicts 15 stellar occultations from 2027 to 2030."
+found = "A preprint submitted on 2026-11-02 combines 89 years of archival images to give 2026 ED138 a diameter of 635 to 1,590 kilometers, a probable Haumea-like oval shape and a light-curve period of about 10.4 hours, and predicts 15 stellar occultations from 2027 to 2030."
 node = "none"
 via = "arXiv, planetary science papers"

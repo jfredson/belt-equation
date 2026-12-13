@@ -35,7 +35,7 @@ const LINKS = [
   { letter: 'D', title: 'Ships fast enough to make the trip routine.', sub: 'Nuclear propulsion in regular use, and a permanent crewed site somewhere past the Moon.' },
   { letter: 'B', title: 'Bodies that hold up.', sub: 'Living off Earth long term by some route, radiation dose halved, life support that recycles for a year.' },
   { letter: 'M', title: 'A reason for people to go.', sub: 'Something made off Earth and sold at a profit, and a hundred people paid to work up there.' },
-  { letter: 'R', title: 'Governments that don’t wreck it.', sub: 'Programs that outlive elections and recessions. Resource rights the big powers recognise.' },
+  { letter: 'R', title: 'Governments that don’t wreck it.', sub: 'Programs that outlive elections and recessions. Resource rights the big powers recognize.' },
   { letter: 'A', title: 'A seat for me.', sub: 'A job whose holders rotate off Earth, reached through the training and choices I make now.' },
 ].map((l) => ({ ...l, short: factorByLetter(l.letter)?.chain_link ?? l.letter }));
 
@@ -58,7 +58,7 @@ const structuralMove = move
   : false;
 const movedEntries = movedRun ? movedRun.entries.length : 0;
 
-// Everything the dial needs, serialised once for the inline script.
+// Everything the dial needs, serialized once for the inline script.
 const scenarios = tree.scenarios.map((s) => {
   const d = DIAL[s.key] ?? { label: s.key, when: s.key, note: s.name };
   const n = numbers.available

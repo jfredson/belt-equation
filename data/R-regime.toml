@@ -10,7 +10,7 @@ name = "A crewed lunar program keeps flying across two changes of its government
 factor = "R"
 kind = "world"
 description = """
-Every large space program since Apollo has been redrawn or cancelled by a new
+Every large space program since Apollo has been redrawn or canceled by a new
 administration. A program that keeps its funding and keeps flying hardware across two
 changes of the government that pays for it has become an institution rather than a policy,
 which is what a multi-decade build needs. Any nation's or company's crewed lunar program
@@ -21,7 +21,7 @@ A crewed lunar program (a national program or a company's program with a nationa
 customer) receives its yearly funding and flies crewed hardware in each of two successive
 governments after the one in office when it first flew crew, a change of government meaning
 a change in the head of government, or for a company program a change in the head of its
-anchor customer's government. A program that is cancelled and later restarted, or a
+anchor customer's government. A program that is canceled and later restarted, or a
 different nation's program that reaches the mark, resolves the node when it gets there."""
 source = "The funding nation's appropriations records and the program's flight record"
 horizon = "mid"
@@ -45,7 +45,7 @@ name = "A crewed lunar program, government or commercial, keeps flying across tw
 factor = "R"
 kind = "world"
 description = """
-Every large space program since Apollo has been redrawn or cancelled when the people paying
+Every large space program since Apollo has been redrawn or canceled when the people paying
 for it changed: a new administration for a government program, a new owner or lead funder
 for a company's. A program that keeps its money and keeps flying crewed hardware across two
 such changes has become an institution rather than one backer's project, which is what a
@@ -60,7 +60,7 @@ money: for a government program, or a company program whose largest customer is 
 government, a change of backer is a change in that government's head of government; for a
 company program funded mainly by private money, it is a change in which private party
 supplies the largest share (a new controlling owner or a new lead funder). A program that is
-cancelled and later restarted, or a different program that reaches the mark, resolves the
+canceled and later restarted, or a different program that reaches the mark, resolves the
 node when it gets there."""
 source = "The funding government's budget records or the company's public filings, and the program's flight record"
 horizon = "mid"
@@ -135,7 +135,7 @@ revisions = [
 
 [[node]]
 id = "R-off-earth-resource-rights-recognised-by-major-powers"
-name = "The United States and China both recognise the same rules for owning what is mined off Earth"
+name = "The United States and China both recognize the same rules for owning what is mined off Earth"
 factor = "R"
 kind = "world"
 description = """
@@ -143,7 +143,7 @@ Nobody will spend a decade building a mine on the Moon if another power can call
 ore stolen. A common framework for who may extract and own off-Earth resources, whether a
 treaty or matching national laws, is what lets the motive nodes attract long money."""
 resolution = """
-A treaty in force, or national laws whose provisions mutually recognise each other, gives
+A treaty in force, or national laws whose provisions mutually recognize each other, gives
 the United States and China (and at least one of the European Union, India, or Russia) the
 same rules on ownership of extracted material, its transfer, and the settlement of disputes
 at off-Earth sites, as documented in the treaty record or the enacted statutes."""
@@ -190,20 +190,20 @@ notes = "Added 2026-09-08 (agreed by me) so that A3 has a node distinguishing it
 
 [[node]]
 id = "R-us-and-china-recognise-keep-out-zones-around-off-earth-installations"
-name = "The United States and China recognise each other's keep-out zones around off-Earth installations"
+name = "The United States and China recognize each other's keep-out zones around off-Earth installations"
 factor = "R"
 kind = "world"
 description = """
 Nobody will run a mine or a plant on the Moon if a rival can land next to it. The Artemis
-Accords already describe "safety zones" around surface operations, recognised by one bloc;
-China's programme has its own partners and its own rules. Mutual, formal recognition by the
+Accords already describe "safety zones" around surface operations, recognized by one bloc;
+China's program has its own partners and its own rules. Mutual, formal recognition by the
 two powers that will actually be there of each other's right to keep others out of a zone
 around an installation is the piece of law a product sold at a profit from out there stands
 on, and it is distinct from who owns what is dug up."""
 resolution = """
 The United States and China are each party to an instrument (a treaty, a bilateral or
 multilateral agreement, or matching enacted laws that name each other) under which each
-formally recognises the other's right to declare and enforce keep-out or safety zones around
+formally recognizes the other's right to declare and enforce keep-out or safety zones around
 its off-Earth surface installations, as documented in the treaty record or the enacted text."""
 source = "The treaty record or the enacted statutes"
 horizon = "mid"
@@ -211,25 +211,25 @@ depends_on = []
 status = "open"
 probability = { baseline = 0.5, moderate = 0.6, strong = 0.72, radical = 0.85, open = 0.9 }
 estimated_on = 2026-09-20
-rationale = "One bloc already practises safety zones and the other will need them the day it has an installation to protect, so the incentive runs both ways; what holds it at even odds by 2071 is that formal mutual recognition between these two powers on anything has been rare for a decade, and a tacit arrangement would not resolve the node. Proposed by Claude 2026-09-20 with the node's addition, I accepted."
+rationale = "One bloc already practices safety zones and the other will need them the day it has an installation to protect, so the incentive runs both ways; what holds it at even odds by 2071 is that formal mutual recognition between these two powers on anything has been rare for a decade, and a tacit arrangement would not resolve the node. Proposed by Claude 2026-09-20 with the node's addition, I accepted."
 notes = "Added 2026-09-20 under step 27, item 19 (docs/reviews/2026-09-19-rulings.md, decided 2026-09-19): raised by Gemini as a missing node; a dependency of M-off-earth-product-sold-at-a-profit (see item 80). Distinct from R-off-earth-resource-rights-recognised-by-major-powers, which is about ownership of extracted material."
 
 [[node]]
 id = "R-space-traffic-management-authority-among-major-powers"
-name = "A space traffic authority among the major powers can enforce rules on manoeuvres and launch windows"
+name = "A space traffic authority among the major powers can enforce rules on maneuvers and launch windows"
 factor = "R"
 kind = "world"
 description = """
 Air traffic has controllers with authority; space traffic has voluntary conjunction
 warnings and a great deal of goodwill. Tens of thousands of people in transit, thousands of
 vehicles and a Belt worth of shipping need an authority among the powers that fly, with
-real enforcement over who manoeuvres where and who launches when. It is distinct from a ban
+real enforcement over who maneuvers where and who launches when. It is distinct from a ban
 on debris-creating weapons tests and is the regime the Slow Expanse assumes without saying."""
 resolution = """
 A body established by agreement among at least the United States and China, and at least
 one of the European Union, India, or Russia, holds and has exercised authority over
-spacecraft manoeuvres and launch windows, with a published enforcement record (a refused
-launch window, a directed manoeuvre, or a sanction under the agreement), as documented in
+spacecraft maneuvers and launch windows, with a published enforcement record (a refused
+launch window, a directed maneuver, or a sanction under the agreement), as documented in
 the agreement's text and the body's own published record."""
 source = "The agreement's text and the body's published enforcement record"
 horizon = "root"

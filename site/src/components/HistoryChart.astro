@@ -51,7 +51,7 @@ const px = (p: SnapshotPoint) =>
   PAD.left + (xMax === xMin ? plotW / 2 : ((xOf(p) - xMin) / (xMax - xMin)) * plotW);
 const py = (v: number) => PAD.top + plotH - (v / yMax) * plotH;
 
-// Four gridlines, labelled as whole percentages where that reads, one decimal where it does not.
+// Four gridlines, labeled as whole percentages where that reads, one decimal where it does not.
 const ticks = [0, 0.25, 0.5, 0.75, 1].map((f) => f * yMax);
 const tickLabel = (v: number) => {
   const pc = v * 100;

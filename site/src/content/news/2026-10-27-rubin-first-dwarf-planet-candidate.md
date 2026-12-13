@@ -14,7 +14,7 @@ sources:
     url: https://orbitviewer.app/en/solar-items/2026-ed138/
   - label: The Rubin Observatory's release of April 2nd, 2026 on its first 11,000 asteroids
     url: https://rubinobservatory.org/news/11000-new-asteroids
-  - label: The orbit picture and its licence
+  - label: The orbit picture and its license
     url: https://noirlab.edu/public/images/noirlab2626c/
 photos:
   - file: 2026-10-27-rubin-first-dwarf-planet-candidate-orbit.jpg
@@ -31,18 +31,18 @@ I want to leave the planet before I die, and [the odds this site works out](/) d
 
 On October 27th, 2026 the [Rubin Observatory](https://rubinobservatory.org/), a new survey telescope in Chile, [announced its first candidate for a dwarf planet](https://rubinobservatory.org/news/rubin-first-dwarf-planet-candidate), an icy body with the provisional name 2026 ED138. [Matthew Holman](https://www.cfa.harvard.edu/people/matthew-holman) of the Center for Astrophysics found it on the evening of October 13th, 2026, running Rubin's data from March 4th to July 11th, 2026 through a search program he wrote with a colleague, Kevin Napier. The [Minor Planet Center](https://www.minorplanetcenter.net/), which keeps the register, [published the orbit](https://www.minorplanetcenter.net/mpec/K26/K26U85.html) the same day.
 
-It is now [about 46 astronomical units from the Sun](https://rubinobservatory.org/news/rubin-first-dwarf-planet-candidate), where one unit is the distance from the Earth to the Sun. [Pluto's](https://en.wikipedia.org/wiki/Pluto) average distance is 40. From its brightness and distance, the team puts it between 600 and 1,500 kilometres across, and an icy body that large is expected to be round, which is the test a dwarf planet has to pass. Its orbit is tilted almost 25 degrees from the flat plane the planets move in. You can [turn the orbit in three dimensions](https://orbitviewer.app/en/solar-items/2026-ed138/).
+It is now [about 46 astronomical units from the Sun](https://rubinobservatory.org/news/rubin-first-dwarf-planet-candidate), where one unit is the distance from the Earth to the Sun. [Pluto's](https://en.wikipedia.org/wiki/Pluto) average distance is 40. From its brightness and distance, the team puts it between 600 and 1,500 kilometers across, and an icy body that large is expected to be round, which is the test a dwarf planet has to pass. Its orbit is tilted almost 25 degrees from the flat plane the planets move in. You can [turn the orbit in three dimensions](https://orbitviewer.app/en/solar-items/2026-ed138/).
 
 Once found, old pictures of it turned up. The team found 20 more Rubin observations back to March 4th, and, through the [Asteroid Institute's](https://b612.ai/) service for searching old sky images, pictures from the [Dark Energy Camera](https://noirlab.edu/science/programs/ctio/instruments/Dark-Energy-Camera) going back to 2016, so [more than ten years of its path](https://rubinobservatory.org/news/rubin-first-dwarf-planet-candidate) are already known.
 
 <figure>
 <img src="/news/2026-10-27-rubin-first-dwarf-planet-candidate-orbit.jpg" alt="The orbit of 2026 ED138 drawn in three dimensions against the orbits of the outer planets and the known dwarf planets, tilted well out of the plane the planets move in." width="733" height="300" loading="lazy">
-<figcaption>The orbit of 2026 ED138 beside the planets and the five known dwarf planets. <a href="https://noirlab.edu/public/images/noirlab2626c/" rel="noopener">Picture</a>: NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA/R. Proctor; image processing M. Zamani (NSF NOIRLab); orbit data from the IAU Minor Planet Center; star map NASA/Goddard Space Flight Center Scientific Visualization Studio, Gaia DR2: ESA/Gaia/DPAC. Used under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">Creative Commons Attribution 4.0 licence</a>.</figcaption>
+<figcaption>The orbit of 2026 ED138 beside the planets and the five known dwarf planets. <a href="https://noirlab.edu/public/images/noirlab2626c/" rel="noopener">Picture</a>: NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA/R. Proctor; image processing M. Zamani (NSF NOIRLab); orbit data from the IAU Minor Planet Center; star map NASA/Goddard Space Flight Center Scientific Visualization Studio, Gaia DR2: ESA/Gaia/DPAC. Used under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">Creative Commons Attribution 4.0 license</a>.</figcaption>
 </figure>
 
 ## Why it is a candidate and not yet a dwarf planet
 
-Brightness alone cannot fix a size, because a small bright body and a large dark one look the same from here. The release says plainly that [observations in the infrared are needed](https://rubinobservatory.org/news/rubin-first-dwarf-planet-candidate) to pin its size down and confirm what it is. If that confirms it, 2026 ED138 would join the five dwarf planets the International Astronomical Union recognises: Pluto, Ceres, Eris, Haumea and Makemake.
+Brightness alone cannot fix a size, because a small bright body and a large dark one look the same from here. The release says plainly that [observations in the infrared are needed](https://rubinobservatory.org/news/rubin-first-dwarf-planet-candidate) to pin its size down and confirm what it is. If that confirms it, 2026 ED138 would join the five dwarf planets the International Astronomical Union recognizes: Pluto, Ceres, Eris, Haumea and Makemake.
 
 ## What it has to do with this site
 

@@ -28,7 +28,7 @@ probability = { baseline = 0.8, moderate = 0.82, strong = 0.85, radical = 0.92, 
 estimated_on = 2026-09-08
 rationale = "The centrifuge hardware exists and the experiment is cheap next to everything else in the tree; the risk is that partial-gravity gestation fails biologically, not that nobody tries. A failed attempt leaves the node open: another species, gravity level, or method can still resolve it."
 revisions = [
-  { date = 2026-09-19, field = "resolution", old = "no control group required", new = "with a control group; any gravity in the range still counts", why = "Step 27 outside-model review, item 49 (docs/reviews/2026-09-19-rulings.md): a control group is standard and costs nothing; replication at a specific destination gravity was declined as a research programme rather than a leaf. Decided 2026-09-19." },
+  { date = 2026-09-19, field = "resolution", old = "no control group required", new = "with a control group; any gravity in the range still counts", why = "Step 27 outside-model review, item 49 (docs/reviews/2026-09-19-rulings.md): a control group is standard and costs nothing; replication at a specific destination gravity was declined as a research program rather than a leaf. Decided 2026-09-19." },
   { date = 2026-09-19, field = "rationale", old = "said a biological failure would resolve the node no", new = "a failed attempt leaves the node open", why = "Step 27 outside-model review, item 49: the rationale overstated the criterion, which names no single experiment. Decided 2026-09-19." },
 ]
 
@@ -55,7 +55,7 @@ depends_on_any = [["L-crew-lands-on-moon-in-reusable-lander", "B-crewed-spin-gra
 status = "open"
 probability = { baseline = 0.45, moderate = 0.52, strong = 0.62, radical = 0.78, open = 0.85 }
 estimated_on = 2026-09-19
-rationale = "Given people on the Moon or a spin facility, the bar is one person at any gravity in the range under the agency's own standards, with repeated attempts and the most favourable gravity available; the first estimate's discount was mostly timing, not difficulty. Bone and eye effects in free fall are the warning, and the return-and-no-waiver clause keeps the bar honest."
+rationale = "Given people on the Moon or a spin facility, the bar is one person at any gravity in the range under the agency's own standards, with repeated attempts and the most favorable gravity available; the first estimate's discount was mostly timing, not difficulty. Bone and eye effects in free fall are the warning, and the return-and-no-waiver clause keeps the bar honest."
 revisions = [
   { date = 2026-09-19, field = "resolution", old = "health outcomes judged at any time, with no mention of return or waivers", new = "outcomes after return to Earth, and fit for a further mission without a medical waiver", why = "Step 27 outside-model review, item 46 (docs/reviews/2026-09-19-rulings.md): the node's name says the person comes home, and agency standards can be waived. Decided 2026-09-19." },
   { date = 2026-09-19, field = "probability", old = "0.35 / 0.42 / 0.50 / 0.65 / 0.70", new = "0.45 / 0.52 / 0.62 / 0.78 / 0.85", why = "Step 27 outside-model review, item 47 (docs/reviews/2026-09-19-rulings.md): the conditional bar (one person, any gravity in the range, agency standards, repeated attempts) is permissive and the first rationale's discount was timing rather than difficulty; moved partway, with item 46 tightening the bar back somewhat. Decided 2026-09-19." },
@@ -96,7 +96,7 @@ kind = "world"
 description = """
 Artificial gravity by spinning has been proposed since the 1950s and never flown with people.
 A month-long crewed demonstration at any useful gravity level settles the practical questions
-(motion sickness, docking, structural behaviour) that keep it a paper idea, and is the first
+(motion sickness, docking, structural behavior) that keep it a paper idea, and is the first
 step on the habitat route that sidesteps the partial-gravity question entirely."""
 resolution = """
 A crewed spacecraft or station module rotates to produce at least one-sixth of Earth's gravity
@@ -121,7 +121,7 @@ name = "People live for a year in a spinning habitat with Earth-normal gravity"
 factor = "B"
 kind = "world"
 description = """
-The full version of the habitat route: a structure large enough (roughly a hundred metres or
+The full version of the habitat route: a structure large enough (roughly a hundred meters or
 more in radius, spinning about three times a minute) that its occupants feel Earth's gravity
 and need far less adaptation than partial gravity asks of them. If partial gravity turns out
 to be unlivable, this is the only route to a Belt, and it is the route some space futurists
@@ -137,13 +137,13 @@ depends_on = ["B-crewed-spin-gravity-demonstration", "L-large-structure-assemble
 status = "open"
 probability = { baseline = 0.35, moderate = 0.42, strong = 0.55, radical = 0.78, open = 0.85 }
 estimated_on = 2026-09-19
-rationale = "Given a spin demo and hundred-metre assembly, an Earth-gravity habitat for ten people is a deployment milestone rather than a breakthrough; what holds it near one in three by 2071 is motive, since the partial-gravity route may make it unnecessary, not difficulty, which the dependencies already carry."
+rationale = "Given a spin demo and hundred-meter assembly, an Earth-gravity habitat for ten people is a deployment milestone rather than a breakthrough; what holds it near one in three by 2071 is motive, since the partial-gravity route may make it unnecessary, not difficulty, which the dependencies already carry."
 revisions = [
   { date = 2026-09-19, field = "resolution", old = "at least ninety percent of Earth's gravity, occupancy only", new = "0.9 to 1.1 of Earth's gravity at the level where the crew live, with no occupant medically evacuated during the year", why = "Step 27 outside-model review, item 42 (docs/reviews/2026-09-19-rulings.md): the one-sided bound let a 1.5 g habitat count, and the habitat route needed a health test so that the either-route hedge (item 48) means the same thing by either route. Decided 2026-09-19." },
   { date = 2026-09-19, field = "description", old = "need no adaptation at all", new = "need far less adaptation than partial gravity", why = "Step 27 outside-model review, item 42: rotation and head movements still cause motion effects at Earth-normal gravity. Decided 2026-09-19." },
   { date = 2026-09-19, field = "probability", old = "0.25 / 0.32 / 0.45 / 0.70 / 0.80", new = "0.35 / 0.42 / 0.55 / 0.78 / 0.85", why = "Step 27 outside-model review, item 43 (docs/reviews/2026-09-19-rulings.md): the first estimate carried the prerequisites' difficulty into the conditional a second time; the motive discount survives, the difficulty discount does not. Decided 2026-09-19." },
 ]
-notes = "Edge drawn at step 7 (2026-09-08): a habitat with Earth-normal gravity is a hundred-metre-class structure, so it needs orbital assembly to have been done at that scale. Step 27, item 48 (2026-09-19): the health clause added here is what makes B-long-term-off-earth-living-by-some-route mean the same minimum by either route; the hedge node itself is unchanged."
+notes = "Edge drawn at step 7 (2026-09-08): a habitat with Earth-normal gravity is a hundred-meter-class structure, so it needs orbital assembly to have been done at that scale. Step 27, item 48 (2026-09-19): the health clause added here is what makes B-long-term-off-earth-living-by-some-route mean the same minimum by either route; the hedge node itself is unchanged."
 
 [[node]]
 id = "B-long-term-off-earth-living-by-some-route"
@@ -300,20 +300,20 @@ notes = "Added 2026-09-20 under step 27, item 3 (docs/reviews/2026-09-19-rulings
 
 [[node]]
 id = "B-major-operation-under-anaesthesia-performed-off-earth"
-name = "A major operation under anaesthesia is performed off Earth and the patient survives"
+name = "A major operation under anesthesia is performed off Earth and the patient survives"
 factor = "B"
 kind = "world"
 description = """
 A settlement of thousands cannot evacuate every appendix. Nobody has been operated on off
 Earth; medical care there stops at what a crew member with training can do with a kit, and
-serious cases come home. The first major operation under general or regional anaesthesia,
+serious cases come home. The first major operation under general or regional anesthesia,
 performed off Earth with the patient surviving, is the point at which people can be sick out
 there the way people are sick anywhere, which a settlement, the Tier 2 bar, assumes."""
 resolution = """
 A surgical operation that opens a body cavity or otherwise requires general or regional
-anaesthesia is performed on a person at a site off Earth, and the patient survives to
+anesthesia is performed on a person at a site off Earth, and the patient survives to
 discharge or to return to Earth, confirmed by the operating agency or company or in a
-peer-reviewed report. Minor procedures under local anaesthetic do not count."""
+peer-reviewed report. Minor procedures under local anesthetic do not count."""
 source = "The operating agency's or company's record, or the peer-reviewed case report"
 horizon = "mid"
 depends_on = []

@@ -65,7 +65,7 @@ article = "Big news on a high-stakes step: the launch tower caught Starship's up
 node = "L-orbital-propellant-transfer-at-scale"
 verdict = "quiet"
 queries = ["Starship ship-to-ship propellant transfer demonstration NASA HLS milestone November 2026", "orbital refueling test Starship tanker depot date after Flight 15 catch"]
-found = "No ship-to-ship transfer has been demonstrated. SpaceX's target for its first orbital refuelling test is still early 2027, and NASA's chart places it in the first quarter of 2027, far short of 100 tonnes."
+found = "No ship-to-ship transfer has been demonstrated. SpaceX's target for its first orbital refueling test is still early 2027, and NASA's chart places it in the first quarter of 2027, far short of 100 tonnes."
 
 [[item]]
 node = "L-crew-lands-on-moon-in-reusable-lander"
@@ -189,7 +189,7 @@ found = "No date and no named crew for Vast-1, so no earlier than 2027 stands."
 title = "ESA's Hera arrives at the asteroid pair Didymos and Dimorphos"
 date = 2026-11-11
 source = "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids"
-found = "ESA reported on 2026-11-11 that Hera has arrived at Didymos and its moonlet Dimorphos, the asteroid NASA's DART struck in 2022, and is circling the pair 25 to 30 kilometres away; a picture released on 2026-11-12, taken from 56 kilometres, shows Didymos with part of Dimorphos behind it."
+found = "ESA reported on 2026-11-11 that Hera has arrived at Didymos and its moonlet Dimorphos, the asteroid NASA's DART struck in 2022, and is circling the pair 25 to 30 kilometers away; a picture released on 2026-11-12, taken from 56 kilometers, shows Didymos with part of Dimorphos behind it."
 node = "none"
 via = "ESA, top news"
 
