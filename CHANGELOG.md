@@ -9,6 +9,7 @@ Every change to the tree, the definitions, or the headline numbers, with absolut
 - The step for working a rotation off Earth now counts only my own rotation: as written, a colleague in the same role going up would have settled it. A correction in place, with the number re-estimated and unchanged, because it was always estimated for my own rotation.
 - Home page and About page: the headline sentence no longer says the rotation must be "out past Mars" (it can be anywhere off Earth, once people work in the belt), and the drive link no longer says nuclear propulsion, which stopped being a requirement on 2026-09-25. Definitions, Tier 3: the site out there is now in the asteroid belt or farther out.
 - About page, "What is fixed and what moves": the paragraph on rewording an event's test now states the rule adopted on 2026-11-09 (a correction in place with a dated re-estimate; a change of meaning retired and replaced). It still gave the older, stricter rule.
+- The size of the world nudge (the one setting that makes events rise and fall together) is now described on the About page and in the methodology as a judgment, with the headline shown at four sizes (by 2095: under 0.01, 0.6, 3.1 and 7.2 percent). The old text said the size matched the swing of the last two decades of spaceflight, a claim with no source. The size itself is unchanged, so no number moved.
 
 ## 2026-12-10
 
