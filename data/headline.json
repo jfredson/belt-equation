@@ -1,13 +1,13 @@
 {
   "computed_on": "2026-12-13",
-  "last_reading": "2026-11-29",
-  "snapshot": "2026-12-13-drift-review",
+  "last_reading": "2026-12-13",
+  "snapshot": "2026-12-13-scan",
   "method": {
     "document": "docs/methodology.md",
     "runs": 20000,
     "seed": 2026,
     "world_spread": 1.0,
-    "commit": "8c6d752",
+    "commit": "fb2dc5a",
     "status": "reviewed",
     "status_note": "the outside-model review was ruled in full on 2026-09-20; the figures are no longer a first pass"
   },

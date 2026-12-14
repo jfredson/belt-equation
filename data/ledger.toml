@@ -908,3 +908,20 @@ on 2026-12-13 the test was corrected in place to say so, with the number re-esti
 unchanged. Nothing else moved because of it."""
 nodes = ["A-in-a-role-whose-holders-rotate-off-earth"]
 snapshot = "2026-12-13-drift-review"
+
+[[entry]]
+id = "2026-12-13-oldest-person-dies-at-117"
+date = 2026-12-13
+occurred_on = 2026-12-10
+kind = "held-steady"
+title = "Ethel Caterham, the world's oldest living person, died on 2026-12-10 aged 117, so the step for a life past 122 stays where it was"
+body = """
+Guinness World Records reported that Ethel Caterham of Surrey, England, the oldest living person
+on record, died on 2026-12-10 aged 117 years and 111 days. Her death was widely reported. The record
+she was measured against, Jeanne Calment's 122 years and 164 days, still stands, and no one now
+living is within about five years of it. The step asks for someone verifiably living past 122, which
+this does not bring nearer, so its number stays where it was."""
+source = "https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas"
+checked_against = ["W-verified-human-lifespan-passes-122"]
+author = "scan"
+snapshot = "2026-12-13-scan"

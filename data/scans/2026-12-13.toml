@@ -1,0 +1,536 @@
+[scan]
+date = 2026-12-13
+ran_at = "2026-12-14T02:10:53Z"
+scope = "monthly"
+nodes_checked = 64
+searches = 175
+commit_before = "fb2dc5a"
+discovery_sources = 7
+note = "Monthly scope: all 64 eligible steps read. Nothing moved. The death on 2026-12-10 of Ethel Caterham, the world's oldest living person, aged 117, was read against the step for a life past 122 and is in the ledger as a held-steady entry. On the Missions page, Europa Clipper's Earth flyby of 2026-12-03 is marked done. The discovery watch read all seven sources."
+
+[[item]]
+node = "B-mammal-born-and-weaned-in-partial-gravity"
+verdict = "quiet"
+queries = ["JAXA mice partial gravity centrifuge offspring born ISS December 2026", "mammal reproduction in space study mice pups born weaned lunar gravity research news"]
+found = "No report of a mammal conceived, born and weaned at sustained partial gravity. JAXA's MHU-8 partial-gravity mouse study covers 30 days with adult mice, and the only offspring reported in space studies were born on Earth after flight."
+
+[[item]]
+node = "B-human-year-in-partial-gravity-without-disqualifying-harm"
+verdict = "quiet"
+queries = ["NASA lunar surface long-duration crew partial gravity year health study 2026", "astronaut twelve months Moon gravity health outcomes report December 2026"]
+found = "No person has spent twelve months at partial gravity. NASA's partial-gravity research call covers surface stays of about one week to one month, and Artemis II health data concern a ten-day flight without a landing."
+
+[[item]]
+node = "B-human-child-born-off-earth"
+verdict = "quiet"
+queries = ["SpaceBorn United embryo orbital mission results 2026", "first human baby born in space pregnancy off Earth news"]
+found = "No birth off Earth and no site able to host one. SpaceBorn United has reported no outcome from its planned mouse-embryo flight, and coverage of human pregnancy in space remains commentary."
+
+[[item]]
+node = "B-crewed-spin-gravity-demonstration"
+verdict = "quiet"
+queries = ["Vast Haven-1 artificial gravity spin crew launch date December 2026", "rotating space station artificial gravity crewed test spacecraft spin news"]
+found = "No crewed rotating spacecraft has flown or been given a flight date. Vast's Haven-1 is still listed for the first quarter of 2027, uncrewed at launch and with no spin experiment."
+
+[[item]]
+node = "B-earth-gravity-habitat-occupied-for-a-year"
+verdict = "quiet"
+queries = ["Above Space Development Gateway Foundation Voyager Station rotating habitat news 2026", "Earth-normal gravity spinning habitat construction orbit November 2026"]
+found = "No Earth-gravity rotating habitat is built, funded for flight or occupied. The Voyager and Pioneer station concepts appear only in older plans with dates that have slipped, and nothing new appeared between 2026-11-08 and 2026-12-13."
+
+[[item]]
+node = "B-long-term-off-earth-living-by-some-route"
+verdict = "noted"
+queries = ["Moon base long-term habitation NASA announcement November December 2026", "humans living permanently off Earth partial gravity or rotating station progress report", "NASA Italian Space Agency ASI lunar surface habitat agreement signed December 2026"]
+found = "On 2026-12-08 NASA and the Italian Space Agency signed an agreement for Italy to build a habitation module for NASA's planned base at the lunar south pole, housing astronauts for up to 30 days at a time. It is an agreement to build hardware, not a stay, and neither of the routes this step waits on has come true, so nothing moves."
+sources = ["https://nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat", "https://www.asi.it/en/?p=32183"]
+
+[[item]]
+node = "B-shielding-halves-deep-space-radiation-dose"
+verdict = "quiet"
+queries = ["Artemis II radiation dosimetry Orion shielding peer-reviewed results galactic cosmic rays", "space radiation shield flight test reduces cosmic ray dose 50 percent study 2026"]
+found = "No peer-reviewed flight measurement of a shield halving the deep-space cosmic-ray dose. Artemis II dosimetry is not yet published, and the AstroRad vest paper of August 2026 modelled solar-storm doses from Artemis I data, not cosmic rays."
+
+[[item]]
+node = "B-closed-loop-life-support-year-off-earth"
+verdict = "quiet"
+queries = ["ISS Environmental Control Life Support water recovery 98 percent oxygen recycling update 2026", "bioregenerative life support crew food grown on site space station experiment news December 2026"]
+found = "No off-Earth crew year with more than half of calories produced on site. The ISS recovers about 98 percent of water but still depends on food shipped from Earth, and no new crop or bioregenerative result appeared between 2026-11-08 and 2026-12-13."
+
+[[item]]
+node = "B-radiation-resistance-treatment-for-humans"
+verdict = "quiet"
+queries = ["FDA approval radioprotective drug galactic cosmic radiation astronaut cancer risk", "NASA crew health standard space radiation countermeasure treatment gene therapy news 2026"]
+found = "No regulator approval and no agency crew-health standard adopting a treatment against chronic space radiation. Approved radiation drugs treat acute bone-marrow injury or protect during radiotherapy, and NASA's countermeasure work remains research."
+
+[[item]]
+node = "B-staple-crop-grown-from-seed-to-harvest-off-earth"
+verdict = "quiet"
+queries = ["Tiangong rice wheat harvest Shenzhou-22 crew space station December 2026", "China Manned Space Agency rice seeds harvested orbit yield grams news"]
+found = "Nothing new. The Tiangong rice experiment harvested in August and October 2026 uses four units of six seeds each with no harvest weight published, so the one-kilogram criterion is not met."
+
+[[item]]
+node = "B-major-operation-under-anaesthesia-performed-off-earth"
+verdict = "quiet"
+queries = ["surgery performed in space astronaut anesthesia first operation International Space Station 2026", "NASA space medicine emergency surgical procedure crew member orbit medical event December 2026"]
+found = "No operation under general or regional anesthesia has been performed off Earth. The ISS has no surgical capability, and 2026 publications on space surgery are reviews and planning papers."
+
+[[item]]
+node = "C1"
+verdict = "noted"
+queries = ["AlphaEvolve \"Mathematical exploration and discovery at scale\" journal published peer-reviewed", "AlphaTensor Nature 2022 47 multiplications 4x4 matrices modulo 2", "Erdős unit distance conjecture disproof OpenAI journal accepted published", "AI discovered new mathematics result peer-reviewed December 2026", "mathematicians AI model proof open problem news week December 2026 DeepMind OpenAI Anthropic", "invariant subspace problem AI proof December 2026", "Anthropic Claude invariant subspace counterexample preprint mathematicians reaction"]
+found = "The verify claims are unchanged: AlphaEvolve's mathematics paper (arXiv 2511.02864, last revised 2025-12-22) and the Erdős unit-distance disproof (arXiv 2605.20695) still list no journal, and AlphaTensor's facts hold as stated (Nature, 2022-10-05, 47 multiplications for four-by-four matrices modulo 2) with the step unresolved under the strict reading; FunSearch is left until after 2026-12-31 as the list says. On 2026-12-02 a paper credited to an Anthropic Claude research model claimed a counterexample to the invariant subspace problem on Hilbert space, with a Lean formalization, posted in Anthropic's formal-math repository. It is not peer-reviewed, no outside expert verdict has been published, and it contradicts two 2023 preprints that claimed the opposite, so the criterion is not met and nothing moves."
+sources = ["https://arxiv.org/abs/2511.02864", "https://arxiv.org/abs/2605.20695", "https://www.nature.com/articles/s41586-022-05172-4", "https://github.com/anthropics/formal-math"]
+
+[[item]]
+node = "C2"
+verdict = "quiet"
+queries = ["AI-discovered concept adopted textbook standard method field machine-originated idea taught 2026", "mathematicians adopt technique invented by AI model now widely used new papers"]
+found = "No concept or method that started with a machine is reported as taught in two independent textbooks or used in most new papers in any field. The results are individual AI-assisted results and commentary on how mathematics is changing."
+
+[[item]]
+node = "C3"
+verdict = "quiet"
+queries = ["technosignature OR biosignature detection confirmed peer-reviewed December 2026", "alien life evidence news SETI signal K2-18b Mars Perseverance 3I/ATLAS December 2026"]
+found = "No technosignature, evidence of complex life or non-human artifact was confirmed. K2-18b and the Cheyava Falls signal on Mars remain disputed, and the other items are reviews and opinion pieces."
+
+[[item]]
+node = "C4"
+verdict = "quiet"
+queries = ["extraterrestrial signal decoded message verified non-human origin 2026", "Breakthrough Listen SETI Institute candidate signal follow-up result December 2026"]
+found = "No verified non-human signal exists to decode. The \"decoded\" coverage concerns the simulated ExoMars signal of 2023, and the Breakthrough Listen results are older null results or explanations as interference."
+
+[[item]]
+node = "C5"
+verdict = "quiet"
+queries = ["AI consciousness indicator measurement independent replication peer-reviewed December 2026", "AI model introspection interpretability study inner states evidence news December 2026"]
+found = "No accepted inside measure for an AI system, replicated independently, was found; there are only frameworks, preprints and introspection studies whose authors call the abilities unreliable. Nothing new bears on the step's other parts."
+
+[[item]]
+node = "D-nuclear-propulsion-changes-orbit-in-space"
+verdict = "quiet"
+queries = ["NASA SR-1 Freedom nuclear electric propulsion news December 2026", "nuclear reactor powered spacecraft thruster in orbit test flight 2026", "Roscosmos Zeus nuclear tug OR China space nuclear reactor propulsion launch December 2026"]
+found = "No reactor-powered spacecraft has flown or changed orbit. NASA's latest SR-1 Freedom update, on 2026-11-26, gives design details with launch still set for late 2028, and Russia's Zeus tug is now scheduled for after 2036."
+
+[[item]]
+node = "D-nuclear-propulsion-in-routine-use"
+verdict = "quiet"
+queries = ["nuclear propulsion multiple missions per year operators plan deep space cargo tug 2026 announcement", "nuclear thermal OR nuclear electric propulsion fleet several missions a year plan agency news December 2026", "NASA SR-1 Freedom nuclear electric propulsion news December 2026"]
+found = "No operator has flown or scheduled more than one reactor-powered mission. SR-1 Freedom, the only one scheduled, is a single demonstration for late 2028, and NASA's talk of a sustained cadence of nuclear missions is a goal, not a flight schedule."
+reused = ["NASA SR-1 Freedom nuclear electric propulsion news December 2026, first run for D-nuclear-propulsion-changes-orbit-in-space: SR-1 is the only scheduled reactor-propulsion mission, so its schedule bears directly on whether several flights a year are in prospect."]
+
+[[item]]
+node = "D-fast-transit-in-routine-use"
+verdict = "quiet"
+queries = ["spacecraft arrives asteroid belt rendezvous December 2026", "fast transit to Jupiter or asteroid under one year mission launch announced 2026"]
+found = "No mission reached the main belt or beyond within twelve months of leaving Earth. Hera's arrival at Didymos in November 2026 was at a near-Earth asteroid, and the belt and Jupiter missions in flight or planned all take several years."
+
+[[item]]
+node = "D-high-power-solar-electric-propulsion-in-routine-use"
+verdict = "quiet"
+queries = ["megawatt solar electric propulsion spacecraft mission December 2026", "high-power solar electric propulsion cargo tug flights beyond low Earth orbit operator news 2026", "\"megawatt\" solar electric propulsion trajectory study main belt asteroid transfer time \"1 MW\" AIAA paper", "NTRS MW-class solar electric propulsion outer solar system or asteroid belt cargo trip time specific power kW/kg study"]
+found = "No megawatt-class solar-electric mission flew or was announced; the largest solar-electric stage in development is still the roughly 48-kilowatt Power and Propulsion Element. On the verify claim, searches of NASA's report server and AIAA papers found no published study of a megawatt solar-electric transfer to the belt, only Mars cargo studies and lower-power belt studies, so the claim stays neither confirmed nor refuted, as on 2026-11-01."
+
+[[item]]
+node = "D-crew-round-trip-beyond-the-earth-moon-system"
+verdict = "quiet"
+queries = ["crewed mission beyond Moon Mars crew return NASA SpaceX announcement November 2026", "human deep space flight to asteroid or Mars flyby crew news December 2026", "SpaceX Starship crewed Mars flyby round trip announced commander"]
+found = "No crew travelled beyond the Earth-Moon system. The private crewed Mars flyby announced in May 2026 still has no launch date."
+
+[[item]]
+node = "D-constant-acceleration-drive-demonstrated"
+verdict = "quiet"
+queries = ["fusion propulsion rocket test Pulsar Fusion Helicity Space Howe Industries news November December 2026", "high thrust high exhaust velocity engine demonstration in space kilonewton 100 km/s"]
+found = "No engine has fired in space with both a kilonewton of thrust and exhaust faster than 100 kilometers per second. The latest fusion-propulsion milestone found is a ground plasma test on 2026-03-26, with no fusion and no measured thrust."
+
+[[item]]
+node = "D-permanent-crewed-site-beyond-the-earth-moon-system"
+verdict = "quiet"
+queries = ["permanent crewed Mars base continuous occupation plan operator announcement November December 2026", "people living beyond Earth-Moon system habitat outpost Mars settlement news 2026"]
+found = "No crewed site exists beyond the Earth-Moon system and no new plan for one was announced; NASA's base plans are for the Moon, and SpaceX put its Mars timeline back by five to seven years in February 2026."
+
+[[item]]
+node = "D-crewed-site-in-the-asteroid-belt-or-beyond"
+verdict = "quiet"
+queries = ["crewed outpost asteroid belt Ceres or outer moon human habitat plan agency 2026", "humans live on Ceres asteroid settlement news November 2026"]
+found = "No crewed site exists in the asteroid belt or farther out, and no agency or funded program plans one. A November 2026 journal proposal for a nuclear pathfinder mission to Ceres is a concept paper, not an event that bears on the criterion."
+
+[[item]]
+node = "E-megawatt-spacecraft-operates-in-orbit"
+verdict = "quiet"
+queries = ["megawatt spacecraft power in orbit launch December 2026", "orbital data center satellite highest power solar array operator news early December 2026"]
+found = "No spacecraft near a megawatt flew between 2026-11-29 and 2026-12-13. The largest designs reported (SpaceX AI1 at about 150 kW, Cowboy Space's 1 MW orbital data center) are plans, and K2's high-power Gravitas has no reported operating record."
+
+[[item]]
+node = "E-fission-reactor-runs-on-lunar-surface"
+verdict = "quiet"
+queries = ["NASA Fission Surface Power lunar reactor award news December 2026", "nuclear reactor on the Moon plan China Russia US news November December 2026", "NASA \"Lunar Reactor-1\" request for proposals"]
+found = "Nothing dated 2026-11-29 to 2026-12-13 bears on the criterion. NASA's final request for proposals for Lunar Reactor-1, a 20 kW system for launch by 2030 with bids due 2026-12-21, was posted 2026-11-19 to 2026-11-20 and announced 2026-11-23, just before that period; it is a solicitation, not hardware, and its 20 kW is half this step's 40 kW bar."
+
+[[item]]
+node = "E-power-through-the-lunar-night-at-a-surface-site"
+verdict = "quiet"
+queries = ["lunar surface power 100 kilowatts base power through lunar night plan December 2026", "Artemis lunar base surface power architecture NASA announcement megawatt Moon base"]
+found = "No operator record or new commitment of 100 kW at a lunar site appeared between 2026-11-29 and 2026-12-13; results were NASA studies, Lockheed Martin's fission surface power material and Astrolab's planned 100 kW network (2028 demonstration target)."
+
+[[item]]
+node = "E-solar-with-storage-powers-a-lunar-polar-site-for-a-year"
+verdict = "quiet"
+queries = ["NASA Vertical Solar Array Technology lunar south pole Astrobotic LunaGrid Honeybee update December 2026", "solar power tower Moon south pole battery storage mission launch news 2026 Blue Origin Astrolab"]
+found = "No lunar polar solar-and-storage system has flown or operated; the newest items are Blue Origin's Power Tower (over 10 kW, ground deployment test 2026-07-22), JAXA's 2026-10-22 concept-design selection of ispace and Astrolab's 2028 plan, all before 2026-11-29."
+
+[[item]]
+node = "E-power-delivered-from-orbit-to-the-lunar-surface-for-a-year"
+verdict = "quiet"
+queries = ["power beaming lunar orbit to Moon surface laser microwave demonstration December 2026", "Star Catcher Aetherflux Volta Space lunar power beaming news"]
+found = "Only NASA studies (OPAL, about 50 W night power for small landers) and company plans (Volta Space lunar orbit network from 2028) turned up; no orbit-to-Moon power delivery was reported between 2026-11-29 and 2026-12-13."
+
+[[item]]
+node = "E-superconducting-wire-price-falls-tenfold"
+verdict = "quiet"
+queries = ["REBCO HTS tape price per kA-m 2026 Faraday Factory Japan Fujikura SuperOx price", "high-temperature superconductor tape cost falling fusion demand news December 2026", "REBCO coated conductor price $/kA-m 77 K self-field procurement record DOE report", "12 mm wide REBCO tape kilometer order price quote per meter Hastelloy substrate vendor price list"]
+found = "No price list or procurement record dated in 2026-11-29 to 2026-12-13 shows a price fall. On the first verify claim, no dated vendor price list or procurement record was found; conference slides give $150 to $200 per kA-m at 77 K self-field for 2021 and market-research pages give $80 to $300, so $150 stays unconfirmed but not contradicted, as on 2026-11-01. On the second, a SuperPower specification sheet lists 12 mm among its standard widths on a metal substrate, but no source ties a price to a 12 mm, kilometer-scale order, so the specification also stays unconfirmed; the 2026-11-29 weekly record did not read this step."
+
+[[item]]
+node = "E-fusion-plant-delivers-net-electricity"
+verdict = "quiet"
+queries = ["Commonwealth Fusion Systems SPARC first plasma Helion Orion Microsoft news December 2026", "fusion power plant electricity to the grid milestone November 2026"]
+found = "No fusion plant has exported electricity to a grid as of 2026-12-13; SPARC's first plasma is expected in 2027, Helion's Orion targets 2028 and CFS's ARC the early 2030s, with nothing new on these dated 2026-11-08 to 2026-12-13."
+
+[[item]]
+node = "E-compact-power-source-at-fast-drive-scale"
+verdict = "quiet"
+queries = ["100 megawatt electric space power system test kilogram per kilowatt fusion fission propulsion December 2026", "lightweight high specific power reactor generator ground test developer announcement late 2026"]
+found = "No test anywhere near 100 MW at one kg per kW was reported between 2026-11-29 and 2026-12-13; space power programs remain at tens of kilowatts."
+
+[[item]]
+node = "E-fission-electric-space-power-system-reaches-a-hundred-megawatts"
+verdict = "quiet"
+queries = ["megawatt-class space nuclear reactor nuclear electric propulsion DOE NASA DARPA program announcement December 2026", "space fission reactor power conversion Brayton ground test megawatts electric 2026 news"]
+found = "No hundred-megawatt flight-type reactor program or test exists; the reactors in hand are about 20 kWe (Space Reactor-1 Freedom for December 2028, Lunar Reactor-1 for 2030, Antares R1-S), and nothing new on scale appeared between 2026-11-29 and 2026-12-13."
+
+[[item]]
+node = "E-megawatt-heat-rejected-for-thirty-days-in-vacuum"
+verdict = "quiet"
+queries = ["spacecraft radiator megawatt heat rejection in orbit test December 2026", "orbital data center thermal cooling deployable radiator launch kilowatts heat news"]
+found = "No megawatt radiator has flown; NASA's MARVL work remains a design study and orbital data center radiators (such as SpaceX's planned AI1 panels) are filings and plans, with nothing new between 2026-11-29 and 2026-12-13."
+
+[[item]]
+node = "L-heavy-launcher-100-per-year"
+verdict = "quiet"
+queries = ["Starship Flight 16 launch December 2026", "Starship next launch December Reuters OR \"Space.com\" Flight 16 delayed", "Starship launch Starbase this week Ship 43 Booster 23 news December 12"]
+found = "No Starship flew between 2026-11-29 and 2026-12-13. Flight 16 (Booster 23, Ship 43) had not launched as of 2026-12-10, with FAA planning notices pointing to no earlier than 2026-12-16; the only flight since 2026-11-08 is Flight 15 on 2026-11-14, already counted."
+
+[[item]]
+node = "L-fully-reusable-heavy-launcher-recovers-both-stages"
+verdict = "quiet"
+queries = ["SpaceX Starship Flight 16 booster ship catch result", "site:spacex.com starship flight 16"]
+found = "Flight 16, which is to try again to recover both stages, did not fly by 2026-12-13: Fox Weather reported on 2026-12-10 that it was still in pre-launch testing, and FAA notices put it no earlier than 2026-12-16. No flight has yet brought both stages home; on Flight 15 (2026-11-14) the ship was caught and the booster lost."
+
+[[item]]
+node = "L-orbital-propellant-transfer-at-scale"
+verdict = "quiet"
+queries = ["NASA Starship HLS propellant transfer demonstration schedule December 2026", "ship-to-ship orbital refueling tanker test first transfer news"]
+found = "No ship-to-ship propellant transfer has happened. NASA's October 2026 schedule still places the first Starship transfer test in early 2027, and no Starship flew between 2026-11-15 and 2026-12-13."
+
+[[item]]
+node = "L-crew-lands-on-moon-in-reusable-lander"
+verdict = "quiet"
+queries = ["NASA Artemis IV crewed landing lander selection December 2026", "Blue Moon Mark 2 OR Starship HLS crew lunar lander milestone news"]
+found = "No change: Artemis III remains an Earth-orbit docking test, the first crewed landing is planned for Artemis IV in 2028, and NASA has not assigned a lander to it."
+
+[[item]]
+node = "L-launch-price-below-200-dollars-per-kg"
+verdict = "quiet"
+queries = ["launch price per kilogram Starship price list contract December 2026", "cheapest rocket launch cost per kg record low announced"]
+found = "No new public price list or contract. The only disclosed Starship price is still the $90 million flight in a March 2026 filing (about $600 to $900 per kg), and $100 to $200 per kg remains a stated goal, not a price."
+
+[[item]]
+node = "L-large-structure-assembled-in-orbit"
+verdict = "quiet"
+queries = ["in-space assembly large structure robotic assembly orbit December 2026", "space station module truss assembled in orbit 100 meters operator announcement"]
+found = "No structure near a hundred meters is being assembled from separate launches. The only recent flight result, a robotic truss demonstration reported around 2026-11-08 working toward a 1.4 meter antenna, is far below the threshold and before 2026-11-29."
+
+[[item]]
+node = "L-lunar-material-delivered-to-orbit-at-scale"
+verdict = "quiet"
+queries = ["lunar regolith oxygen extraction mission ISRU news December 2026", "Moon mining company material delivered lunar orbit customer Interlune OR ispace"]
+found = "No lunar material has been delivered to orbit. Recent items are ground tests (a NASA and Lunar Resources regolith electrolysis run written up on 2026-12-04, from a late-2024 test) and supply agreements for future helium-3, which are plans."
+
+[[item]]
+node = "L-off-earth-material-delivered-at-scale"
+verdict = "quiet"
+queries = ["first delivery of lunar or asteroid resources to orbit space resources news December 2026", "space mining off-Earth material delivered to orbit commercial customer 100 tonnes"]
+found = "Neither route node has resolved and no off-Earth material has been delivered to orbit, so the node is unchanged."
+
+[[item]]
+node = "L-asteroid-material-delivered-to-orbit-at-scale"
+verdict = "quiet"
+queries = ["asteroid mining mission news December 2026 AstroForge Karman+", "asteroid material returned to Earth orbit tonnes resource delivery company record"]
+found = "No asteroid material has been delivered to Earth or lunar orbit. AstroForge's next missions and Karman+'s first mission are still aimed at 2027, and all returned asteroid material to date is gram-scale science samples."
+
+[[item]]
+node = "L-cryogenic-propellant-stored-in-orbit-six-months-and-used"
+verdict = "quiet"
+queries = ["cryogenic fluid management orbit boil-off long-duration storage results December 2026", "Eta Space LOXSAT liquid oxygen in orbit results OR Starship long-duration flight propellant storage"]
+found = "No in-orbit storage result. LOXSAT, a small liquid oxygen storage test, has reported no flight results, and no large-scale long-duration storage flight has happened."
+
+[[item]]
+node = "L-propellant-produced-off-earth-and-fired-in-a-thruster"
+verdict = "quiet"
+queries = ["propellant made from lunar or Mars resources fired engine first demonstration 2026", "NASA ISRU oxygen production off Earth thruster test news December"]
+found = "No propellant has been made off Earth. Work remains on the ground, such as NASA's regolith electrolysis and solar carbothermal oxygen prototypes, with no off-Earth production or firing."
+
+[[item]]
+node = "M-paying-customer-for-work-done-in-orbit"
+verdict = "quiet"
+queries = ["in-orbit manufacturing revenue 10-K December 2026 Varda Redwire in-space production revenue", "orbital data center commercial customer revenue December 2026"]
+found = "No filing or audited statement reports ten million dollars of earned in-orbit computing or manufacturing revenue from an unaffiliated private customer. Lonestar's first StarVault data-storage customers, announced in November 2026, are all public bodies, and the larger orbital compute operators are still described as years from revenue."
+
+[[item]]
+node = "M-power-beamed-from-orbit-to-ground-at-kilowatt-scale"
+verdict = "quiet"
+queries = ["space-based solar power beamed to ground demonstration December 2026", "Aetherflux OR \"Reason-1\" power beaming orbit results 2026", "Cowboy Space Reason-1 power beaming satellite receiver ground"]
+found = "No orbit-to-ground kilowatt result has been published. Cowboy Space's Reason-1, launched 2026-10-01, has reported no power received on the ground, and it aims for only 30 to 100 watts. Aetherflux's demonstration is still a plan."
+
+[[item]]
+node = "M-hundred-people-working-off-earth-for-pay"
+verdict = "quiet"
+queries = ["commercial space station crew Axiom Vast Haven-1 launch December 2026", "how many people in space right now December 2026 ISS Tiangong crew"]
+found = "About ten people are off Earth, on the ISS and Tiangong, far short of one hundred. Vast's Haven-1 is now targeted for 2027, and no commercial station crew flew between 2026-11-08 and 2026-12-13."
+
+[[item]]
+node = "M-off-earth-product-sold-at-a-profit"
+verdict = "quiet"
+queries = ["space resources mined product sale profit lunar helium-3 Interlune asteroid AstroForge November 2026", "company annual report revenue off-Earth extracted material sold 2026 filing"]
+found = "No company reports any sale of material mined or made off Earth, let alone a profitable year. Interlune's helium-3 purchase orders are for delivery no earlier than 2029, and orders and market forecasts are not sales."
+
+[[item]]
+node = "M-commercial-insurance-written-on-a-private-lunar-asset"
+verdict = "quiet"
+queries = ["lunar lander insurance policy premium 2026 underwriter", "space insurance market lunar mission cover December 2026 Lloyd's"]
+found = "No insurer or insured has disclosed a policy on a private lunar asset with a premium of a million dollars or more. Only general market commentary turned up, noting growing capacity for lunar missions but no named policy or premium."
+
+[[item]]
+node = "R-crewed-lunar-program-outlives-two-changes-of-backer"
+verdict = "quiet"
+queries = ["Artemis program NASA budget news December 2026", "China crewed lunar Mengzhou Lanyue program funding 2026 crewed moon landing schedule"]
+found = "Nothing between 2026-11-08 and 2026-12-13 bears on the criterion. Artemis continues, with no cancellation or change of backer. China set out its two-launch plan for a crewed landing by 2030 on about 2026-11-01, before that period, and it has not yet flown crew to the Moon."
+
+[[item]]
+node = "R-space-funding-holds-through-a-recession"
+verdict = "quiet"
+queries = ["NBER business cycle dating committee recession announcement 2026", "NASA fiscal 2027 appropriations Exploration Space Operations enacted continuing resolution December 2026"]
+found = "The NBER has not dated a new US recession, so the test has not started. Full-year 2027 NASA appropriations have not been enacted: a stopgap ran to 2026-12-11, and a further continuing resolution to 2027-03-19 has been drafted."
+
+[[item]]
+node = "R-binding-ban-on-debris-creating-anti-satellite-tests"
+verdict = "noted"
+queries = ["UN General Assembly First Committee 2026 destructive anti-satellite missile test resolution vote", "legally binding treaty ban ASAT tests debris negotiations China Russia United States 2026"]
+found = "The UN working group on preventing an arms race in outer space met from 2026-11-25 to 2026-11-27 and agreed on nothing, from voluntary transparency measures to binding treaties, and no binding ban on anti-satellite tests was proposed. Nothing moves: the meeting confirms the stalemate the step's numbers already assume."
+sources = ["https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/"]
+
+[[item]]
+node = "R-off-earth-resource-rights-recognised-by-major-powers"
+verdict = "quiet"
+queries = ["COPUOS Working Group Legal Aspects Space Resource Activities principles 2026 draft", "space resources ownership law China United States recognition agreement November 2026", "space resources working group intersessional meeting December 2026 UNOOSA Freeland"]
+found = "The UN working group on space resources is still drafting non-binding principles, aiming for consensus by 2027. There is no treaty and no mutual recognition between US and Chinese law."
+
+[[item]]
+node = "R-off-earth-site-accepts-permanent-residents"
+verdict = "quiet"
+queries = ["lunar base permanent residence status moon settlement residents law 2026", "space station residence terms indefinite stay operator policy long-duration private astronaut December 2026"]
+found = "No off-Earth site offers a resident status. Private stays at the ISS remain capped at about two weeks, and lunar base plans say nothing about residence."
+
+[[item]]
+node = "R-us-and-china-recognise-keep-out-zones-around-off-earth-installations"
+verdict = "quiet"
+queries = ["safety zones lunar surface Artemis Accords China ILRS deconfliction talks 2026", "US China space dialogue keep-out zone moon agreement November December 2026"]
+found = "There are no US-China talks or instrument on recognizing each other's safety zones. Safety zones exist only under the non-binding Artemis Accords, which China has not joined and has criticized."
+
+[[item]]
+node = "R-space-traffic-management-authority-among-major-powers"
+verdict = "quiet"
+queries = ["international space traffic management body agreement United States China 2026 COPUOS", "space traffic coordination conjunction China Starlink maneuver rules December 2026"]
+found = "No body with power over maneuvers or launch windows has been created among the major powers. Coordination is still voluntary, through national systems and a UN expert group on space situational awareness."
+
+[[item]]
+node = "W-dog-rapamycin-trial-reports-longer-life"
+verdict = "quiet"
+queries = ["Dog Aging Project TRIAD rapamycin trial results December 2026", "rapamycin pet dogs live longer study published"]
+found = "No lifespan result. TRIAD is still described as in progress, and its only peer-reviewed paper is the 2025 design and rationale in GeroScience."
+
+[[item]]
+node = "W-regulator-accepts-aging-as-an-indication"
+verdict = "quiet"
+queries = ["FDA aging indication guidance approval pathway December 2026", "EMA European Medicines Agency ageing healthspan indication longevity drugs regulator news", "\"FDA puts aging on its regulatory science agenda\""]
+found = "Neither the FDA nor the EMA has issued guidance, made a pathway decision or approved a label naming aging as an indication. The FDA's updated Focus Areas of Regulatory Science, which officials said in 2026 would include aging, is still forthcoming, and it would be high-level principles, not an indication."
+
+[[item]]
+node = "W-composite-aging-trial-positive-in-humans"
+verdict = "quiet"
+queries = ["TAME trial metformin results published composite endpoint December 2026", "randomized placebo trial adults 65 and older delays multiple age-related diseases primary outcome journal"]
+found = "No trial of this kind has reported in a peer-reviewed journal. A page on an unsourced site claims TAME showed an 18 percent reduction, but it names no journal or date, and other reporting says TAME has published no efficacy results."
+
+[[item]]
+node = "W-first-drug-approved-to-slow-aging"
+verdict = "quiet"
+queries = ["Loyal LOY-002 FDA conditional approval lifespan dogs December 2026", "first drug approved to slow aging FDA approval healthy lifespan label November 2026", "Loyal dog longevity drug manufacturing section FDA news"]
+found = "Between 2026-11-08 and 2026-12-13, neither the FDA nor the EMA approved any treatment labeled for slowing aging. Loyal's dog drug LOY-002 still has only its effectiveness and safety sections accepted, with the manufacturing section outstanding, so it has no conditional approval."
+
+[[item]]
+node = "W-human-therapy-cuts-death-rate-in-older-adults"
+verdict = "quiet"
+queries = ["randomized trial older adults all-cause mortality reduced placebo five years results December 2026", "treatment lowers death rate in elderly people large trial journal New England Lancet JAMA"]
+found = "No new trial reported a fall of 25 percent or more in all-cause deaths among general older adults. The trials that come up are old, and none qualifies: D-Health and ASPREE found no benefit, and HYVET was limited to people with hypertension."
+
+[[item]]
+node = "W-verified-human-lifespan-passes-122"
+verdict = "noted"
+queries = ["Gerontology Research Group oldest living person December 2026", "world's oldest person Ethel Caterham news", "new world's oldest living person after Ethel Caterham death"]
+found = "Ethel Caterham of the UK, the world's oldest living person, died on 2026-12-10 aged 117 years and 111 days, about five years short of Jeanne Calment's record of 122 years and 164 days, which still stands. No number moves: no one now living is near the mark."
+sources = ["https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas", "https://www.irishexaminer.com/world/arid-41949592.html", "https://www.expressandstar.com/uk-news/worlds-oldest-person-british-great-grandmother-ethel-caterham-dies-aged-117-9501735"]
+ledger = "2026-12-13-oldest-person-dies-at-117"
+
+[[item]]
+node = "W-regulator-accepts-a-biological-measure-of-aging-as-a-trial-endpoint"
+verdict = "quiet"
+queries = ["FDA biomarker qualification program epigenetic clock biological age primary endpoint December 2026", "aging clock accepted as surrogate endpoint pivotal trial regulator agreement longevity company"]
+found = "No regulator has accepted an aging clock as a primary endpoint. No epigenetic or proteomic clock is among the FDA's qualified biomarkers, and no sponsor has announced a pivotal trial design agreed with a regulator."
+
+[[mission]]
+mission = "europa-clipper"
+milestone = "Swings past Earth"
+change = "done"
+queries = ["Europa Clipper Earth flyby December 3 2026", "science.nasa.gov Europa Clipper Earth gravity assist completed", "\"Europa Clipper\" \"Earth gravity assist\" NASA December 2026 successfully"]
+found = "Europa Clipper swung past Earth on 2026-12-03, about 3,200 kilometers up, and the boost sent it on toward Jupiter, which it reaches in April 2030. On 2026-12-09 NASA released pictures from the flyby: infrared images of Earth from its thermal camera and a crescent Earth seen by a star tracker."
+sources = ["https://science.nasa.gov/mission/europa-clipper/earth-flyby/", "https://www.jpl.nasa.gov/news/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon"]
+
+[[mission]]
+mission = "tianwen-2"
+milestone = "Goes on taking samples and studying the asteroid, as long as the spacecraft stays safe"
+change = "checked"
+queries = ["Tianwen-2 second sample Kamo'oalewa December 2026", "CNSA 天问二号 采样 12月"]
+found = "No further sampling has been reported since the first sample on 2026-12-05. China's space agency still says the spacecraft will go on sampling and observing, as long as it stays safe, until it leaves for home in April 2027."
+
+[[mission]]
+mission = "hera"
+milestone = "Releases its two small satellites, Milani and Juventas"
+change = "checked"
+queries = ["ESA Hera Milani Juventas release cubesats January 2027", "Hera spacecraft Dimorphos close approach December 2026 news"]
+found = "January 2027 still stands for releasing the two small satellites; no newer date has been given."
+
+[[mission]]
+mission = "astroforge"
+milestone = "Its second spacecraft, DeepSpace-2, launches"
+change = "checked"
+queries = ["AstroForge DeepSpace-2 launch December 2026", "Intuitive Machines IM-3 launch date 2027"]
+found = "AstroForge's DeepSpace-2 page still gives both the fourth quarter of 2026 and 2027, with no date, so the span already listed holds. It has not launched."
+
+[[mission]]
+mission = "haven-1"
+milestone = "Launches"
+change = "checked"
+queries = ["Vast Haven-1 launch date 2027 update", "Haven-1 space station shipped Florida testing news November December 2026"]
+found = "Vast still plans to launch in the first three months of 2027, and no newer date has been given; the first crew, Vast-1, is still no earlier than 2027."
+
+[[mission]]
+mission = "starship"
+milestone = "One Starship refuels another in orbit, the first time"
+change = "checked"
+queries = ["Starship Flight 16 launch date propellant transfer demonstration", "spacex.com Starship flight 16 December 2026", "Starship uncrewed lunar landing demonstration 2027 date HLS"]
+found = "The first refueling between two Starships is still reported for early 2027 and is not planned for the next flight, which airspace notices put no earlier than 2026-12-16. The uncrewed Moon landing is still reported for 2027."
+
+[[mission]]
+mission = "artemis"
+milestone = "Artemis III: a crew tests docking with one or both Moon landers in orbit around Earth"
+change = "checked"
+queries = ["NASA Artemis III 2027 date update December 2026", "Artemis IV lander selected crewed landing 2028 NASA announcement"]
+found = "NASA still gives 2027 for Artemis III and early 2028 for Artemis IV, and no lander has been chosen for the landing."
+
+[[mission]]
+mission = "change-7-8"
+milestone = "Chang'e 7 launches to look for ice in the south pole's shadowed craters"
+change = "checked"
+queries = ["Chang'e-7 launch date 2027 CNSA", "嫦娥七号 发射 时间 推迟 2027"]
+found = "No new launch date has been announced since the postponement of 2026-08-23; 2027 stands with no day, and Chang'e 8 is unchanged."
+
+[[mission]]
+mission = "nasa-reactors"
+milestone = "SR-1 Freedom, a reactor-driven spacecraft, launches toward Mars"
+change = "checked"
+queries = ["SR-1 Freedom nuclear reactor spacecraft Mars launch 2028 NASA update"]
+found = "NASA says SR-1 Freedom has passed a major design review and is on target to launch in late 2028 and reach Mars in 2029. Lunar Reactor-1 is still planned for 2030."
+
+[[mission]]
+mission = "mmx"
+milestone = "Goes into orbit around Mars"
+change = "checked"
+queries = ["MMX JAXA Mars Moons eXploration cruise status Mars arrival 2027"]
+found = "MMX finished its first checks after its launch on 2026-10-21 and is on its way to Mars, still due in August 2027; the later milestones are unchanged."
+
+[[mission]]
+mission = "escapade"
+milestone = "Both spacecraft go into orbit around Mars, a few days apart"
+change = "checked"
+queries = ["ESCAPADE Mars orbit insertion 2027 after Earth flyby"]
+found = "NASA's release of 2026-11-09 plans the Mars orbit burns for 2027-09-07 and 2027-09-09, inside the September 2027 already listed, with science from June 2028."
+
+[[mission]]
+mission = "psyche"
+milestone = "Arrives at the asteroid Psyche, for about two years in orbit"
+change = "checked"
+queries = ["NASA Psyche spacecraft arrival asteroid 2029 status thrusters 2026"]
+found = "NASA's update of 2026-10-22 says Psyche's thrusters are running again after the Mars flyby and it reaches the asteroid in summer 2029, which fits the August 2029 already listed."
+
+[[mission]]
+mission = "osiris-apex"
+milestone = "Apophis passes close to Earth"
+change = "checked"
+queries = ["OSIRIS-APEX Apophis arrival 2029 mission status", "OSIRIS-APEX funding 2026 budget cancellation NASA Apophis decision"]
+found = "Apophis still passes Earth on 2029-04-13, and NASA still has OSIRIS-APEX arriving at the asteroid later that spring."
+
+[[mission]]
+mission = "lucy"
+milestone = "Flies past Eurybates and its small moon Queta"
+change = "checked"
+queries = ["Lucy spacecraft Eurybates Queta flyby August 2027"]
+found = "NASA still gives 2027-08-11 for Eurybates and Queta and 2027-09-14 for Polymele; the later flybys are unchanged."
+
+[[mission]]
+mission = "hayabusa2"
+milestone = "Swings past Earth"
+change = "checked"
+queries = ["Hayabusa2 extended mission 1998 KY26 Earth swingby 2027 JAXA"]
+found = "JAXA still plans Earth flybys in 2027 and 2028 and arrival at 1998 KY26 in 2031."
+
+[[mission]]
+mission = "juice"
+milestone = "Swings past Earth for the last time"
+change = "checked"
+queries = ["ESA Juice after Earth flyby September 2026 next Earth flyby January 2029 Jupiter 2031"]
+found = "ESA still gives January 2029 for Juice's last Earth flyby and July 2031 for reaching Jupiter."
+
+[[discovery]]
+title = "BepiColombo becomes the first mission with two spacecraft orbiting Mercury at once"
+date = 2026-12-09
+source = "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+found = "ESA reported on 2026-12-10 that the European and Japanese orbiters of BepiColombo separated at 23:47 CET on 2026-12-09, 8,847 kilometers above Mercury, making it the first mission with two spacecraft orbiting Mercury at the same time; science begins in April 2027."
+node = "none"
+via = "ESA, top news"
+
+[[discovery]]
+title = "Asteroid Bennu's samples hold a core piece of ATP and the phosphorus bonds of DNA and RNA"
+date = 2026-12-11
+source = "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/"
+found = "NASA reported on 2026-12-11 that two teams found triphosphate, the three-phosphate chain at the core of the energy molecule ATP (Nature Astronomy, 2026-12-11), and carbon-oxygen-phosphorus bonds like those in DNA and RNA (Nature, 2026-12-02) in OSIRIS-REx's samples of Bennu, the first time these compounds and bonds have been found in samples from beyond Earth; they are not signs of life."
+node = "none"
+via = "NASA Science, the solar system"
+
+[[discovery]]
+title = "NASA's IMAP finds a never-before-seen filament at the edge of the Sun's bubble"
+date = 2026-12-08
+source = "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+found = "NASA reported on 2026-12-08 that IMAP's first six months of maps show a wispy filament at the edge of the heliosphere, the first evidence of a vortex there, a new structure in the heliosphere's tail and a much narrower ribbon than thought, presented at the American Geophysical Union meeting on 2026-12-07 and 2026-12-08."
+node = "none"
+via = "NASA Science, the solar system"
