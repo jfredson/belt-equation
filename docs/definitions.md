@@ -1,6 +1,6 @@
 # Definitions and founding decisions
 
-Started 2026-09-08. This document records what the project's terms mean and the decisions behind them. Each section is marked either DECIDED (with the date) or OPEN (with the current proposal). Nothing here gets a probability yet; probabilities come once the tree is stable.
+Started 2026-09-08. This document records what the project's terms mean and the decisions behind them. Each section is marked either DECIDED (with the date) or OPEN (with the current proposal). The probabilities themselves live in the data files, not here. (Until the tree was first estimated, on 2026-09-19, this line said nothing here had a probability yet.)
 
 ## The question
 
@@ -68,7 +68,7 @@ The large-habitat route is a branch, not a ninth factor. Its nodes (orbital cons
 
 ## The window
 
-DECIDED 2026-09-08. The deadline is John's expected date of natural death. It is not a constant, because longevity research moves it. In the tree it is the axis the four longevity scenarios run along rather than a node of its own: the window factor's nodes are the research results that would move it, and the whole tree is re-run once per scenario (docs/node-schema.md). Amended 2026-09-08 from "a node in the tree" when the schema settled this form; it keeps John's health out of the public tree.
+DECIDED 2026-09-08. The deadline is John's expected date of natural death. It is not a constant, because longevity research moves it. In the tree it is the axis the five longevity scenarios run along (four when this line was first written; the 150-year scenario was added the same day) rather than a node of its own: the window factor's nodes are the research results that would move it, and the whole tree is re-run once per scenario (docs/node-schema.md). Amended 2026-09-08 from "a node in the tree" when the schema settled this form; it keeps John's health out of the public tree.
 
 Baseline window: **2071, plus or minus 8 years** (age 85; range 2063 to 2079). Refined on 2026-09-08 from the health record, which stays out of this repo.
 

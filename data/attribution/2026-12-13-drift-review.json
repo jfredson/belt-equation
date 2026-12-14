@@ -1,0 +1,93 @@
+{
+  "snapshot": "2026-12-13-drift-review",
+  "previous_snapshot": "2026-11-15-scan",
+  "tree_matches_snapshot": true,
+  "runs": 20000,
+  "noise": {
+    "baseline": 0.000799,
+    "moderate": 0.001368,
+    "strong": 0.002438,
+    "radical": 0.004157,
+    "open": 0.004862
+  },
+  "headline": {
+    "baseline": 0.0032,
+    "moderate": 0.00945,
+    "strong": 0.03065,
+    "radical": 0.09555,
+    "open": 0.13695
+  },
+  "headline_recorded": {
+    "baseline": 0.0032,
+    "moderate": 0.00945,
+    "strong": 0.03065,
+    "radical": 0.09555,
+    "open": 0.13695
+  },
+  "total_move": {
+    "baseline": -0.00145,
+    "moderate": -0.0026,
+    "strong": -0.0071,
+    "radical": -0.01195,
+    "open": -0.01145
+  },
+  "attributed": {
+    "baseline": 0.0,
+    "moderate": 0.0,
+    "strong": 0.0,
+    "radical": 0.0,
+    "open": 0.0
+  },
+  "remainder": {
+    "baseline": -0.00145,
+    "moderate": -0.0026,
+    "strong": -0.0071,
+    "radical": -0.01195,
+    "open": -0.01145
+  },
+  "unseparated": [
+    "2026-12-13-belt-tier-needs-people-in-the-belt"
+  ],
+  "entries": [
+    {
+      "id": "2026-12-13-belt-tier-needs-people-in-the-belt",
+      "separable": false,
+      "headline": {
+        "baseline": 0.0032,
+        "moderate": 0.00945,
+        "strong": 0.03065,
+        "radical": 0.09555,
+        "open": 0.13695
+      },
+      "why": "This entry changed the shape of the tree, or the way the tree is played out, rather than any node's number, so there is no one change to undo. Its share of the run's move is reported with the rest that could not be separated."
+    },
+    {
+      "id": "2026-12-13-my-rotation-means-mine",
+      "separable": true,
+      "nodes": [
+        "A-in-a-role-whose-holders-rotate-off-earth"
+      ],
+      "headline": {
+        "baseline": 0.0032,
+        "moderate": 0.00945,
+        "strong": 0.03065,
+        "radical": 0.09555,
+        "open": 0.13695
+      },
+      "headline_without": {
+        "baseline": 0.0032,
+        "moderate": 0.00945,
+        "strong": 0.03065,
+        "radical": 0.09555,
+        "open": 0.13695
+      },
+      "contribution": {
+        "baseline": 0.0,
+        "moderate": 0.0,
+        "strong": 0.0,
+        "radical": 0.0,
+        "open": 0.0
+      }
+    }
+  ]
+}

@@ -64,12 +64,12 @@ Required fields are marked. Everything else may be left out until it is known.
 ### What is not in the record
 
 - **Which tiers the node feeds.** This is not stored on the node. It lives in `tiers.toml`, where each tier lists the nodes it requires, and the compute script can print it per node. Storing it in both places is how the two drift apart. (The roadmap listed "which tiers it feeds" as a node field; this proposal moves it.)
-- **A single probability.** Every probability is per scenario, because the window is what changes between scenarios. A node whose number is the same in every scenario just repeats it four times, and that repetition is information.
+- **A single probability.** Every probability is per scenario, because the window is what changes between scenarios. A node whose number is the same in every scenario just repeats it five times, and that repetition is information.
 - **John's health.** The window factor's nodes are about longevity research in general. The refined window date lives in `scenarios.toml` as a year with a plus-or-minus and nothing more.
 
 ## How the pieces fit
 
-**Dependencies.** A node cannot resolve unless every id in `depends_on` resolved. Its probability is conditional on that, which is the number a person can actually estimate ("if we have cheap launch, how likely is orbital manufacturing at scale by 2070?"). The compute script samples nodes in dependency order and refuses to run if there is a cycle. A leaf that depends on a root is a sign the horizon classes are wrong.
+**Dependencies.** A node cannot resolve unless every id in `depends_on` resolved. Its probability is conditional on that, which is the number a person can actually estimate ("if we have cheap launch, how likely is orbital manufacturing at scale by 2071?"). The compute script samples nodes in dependency order and refuses to run if there is a cycle. A leaf that depends on a root is a sign the horizon classes are wrong.
 
 **Tiers.** `tiers.toml` defines each system tier (1 to 4) and access tier (A0 to A3) as a set of required nodes and lower tiers, all of which must resolve. A run reaches a tier when its requirements are met. The headline number is how often A2 is reached; Tier 3 is the bar the headline is counted against, "human industry reaches beyond Earth and Mars". "Either of these" logic does not live in the tier file; it lives on nodes, through `depends_on_any`. The rotating-habitat hedge on biology is therefore one biology node, "humans can live off Earth long term by some route", which resolves if either the partial-gravity route or the habitat route does, and the tiers require that node. It gets a name, a probability of its own, and a place in the visual, and the tier file stays a plain list.
 
@@ -157,7 +157,7 @@ Proposed by Claude with a confidence level and the strongest alternative for eac
 3. **Probabilities per scenario, conditional on dependencies, absent until Phase 3.** High confidence in conditional probabilities over a dependency graph (a Bayesian network evaluated by simulation, which is the standard method). Moderate confidence in four explicit numbers per node. Alternative: estimate one median year and spread per node and derive the four numbers, which is fewer estimates and consistent by construction, at the cost of a curve-shape assumption inside the script that makes the numbers less arguable. Kept the explicit numbers because transparency is the product; added the non-decreasing check (rule 6) as the cheap guard. Revisit at the first annual review.
 4. **Choice points are forced, never sampled, and default to the current plan.** High confidence in forcing (how decision analysis treats decisions). Changed from the first draft, which treated untaken choices as unresolved and so forecast for a person who never decides.
 5. **"Either route" logic lives on nodes, not in the tier file.** Changed from the first draft, which put it in the tier definitions and would have repeated the habitat hedge in Tiers 2, 3 and 4. The hedge is now one named biology node with its own probability.
-6. **Ids are factor letter, dash, slug; Contact Clause rungs keep C1 to C4.** High confidence; cosmetic. Follows the project rule against bare identifiers.
+6. **Ids are factor letter, dash, slug; Contact Clause rungs keep C1 to C5 (C5 was added 2026-09-25).** High confidence; cosmetic. Follows the project rule against bare identifiers.
 
 ## Known simplifications
 

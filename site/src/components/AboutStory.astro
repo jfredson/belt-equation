@@ -61,6 +61,8 @@ const latest = snapshots.latest;
 // How far a figure can move between two runs for no reason but the dice, from the run itself.
 const noisyRun = ledger.runs.find((r) => r.noise && r.runs);
 const totalEntries = ledger.count;
+// The runs come newest first, so the oldest, the only one with no run before it, is last.
+const firstRunKey = ledger.runs.length ? ledger.runs[ledger.runs.length - 1].key : null;
 ---
 
   <section class="hero about-part" id="story">
@@ -314,7 +316,7 @@ const totalEntries = ledger.count;
               <code>{r.key}</code>
               {structuralRuns.has(r.key) && <span class="chip" style="margin-left: 8px;">the tree itself changed</span>}
             </td>
-            <td class="num-cell" data-run-total={r.key}>{r.total_move ? movePoints(r.total_move[DEFAULT_SCENARIO]) : 'the first run'}</td>
+            <td class="num-cell" data-run-total={r.key}>{r.total_move ? movePoints(r.total_move[DEFAULT_SCENARIO]) : (r.key === firstRunKey ? 'the first run' : 'not worked out')}</td>
             <td class="num-cell" data-run-attributed={r.key}>{r.attributed ? movePoints(r.attributed[DEFAULT_SCENARIO]) : '—'}</td>
             <td class="num-cell" data-run-remainder={r.key}>{r.remainder ? movePoints(r.remainder[DEFAULT_SCENARIO]) : '—'}</td>
           </tr>
@@ -341,6 +343,7 @@ const totalEntries = ledger.count;
       if (!el) return;
       var data = JSON.parse(el.textContent || '{}');
       var scenario = 'baseline';
+      var firstRunKey = (data.runs || []).length ? data.runs[data.runs.length - 1].key : null;
 
       function odds(p) {
         if (p === null || p === undefined) return 'not yet';
@@ -398,7 +401,7 @@ const totalEntries = ledger.count;
         });
 
         (data.runs || []).forEach(function (r) {
-          setText('[data-run-total="' + r.key + '"]', r.total_move ? points(pick(r.total_move)) : 'the first run');
+          setText('[data-run-total="' + r.key + '"]', r.total_move ? points(pick(r.total_move)) : (r.key === firstRunKey ? 'the first run' : 'not worked out'));
           setText('[data-run-attributed="' + r.key + '"]', r.attributed ? points(pick(r.attributed)) : '—');
           setText('[data-run-remainder="' + r.key + '"]', r.remainder ? points(pick(r.remainder)) : '—');
         });
