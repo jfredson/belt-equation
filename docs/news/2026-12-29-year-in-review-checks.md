@@ -231,3 +231,76 @@ The caught stage's display rested only on The Daily Galaxy, because Space.com re
 ## 2026-12-11: trimmed at John's ruling
 
 Cut from about 1,900 to about 1,360 words. Removed: the three past events in the story so far, Gateway, the boosters of May and July (now "lost on all four flights"), China's two booster recoveries (now one linked sentence), the detail of Hera's pictures, the Rubin and Euclid finds, Hera's two small satellites, New Glenn's return, NASA's refuelling schedule, and AstroForge's two launch dates. No fact was changed; the Flight 16 list above still applies.
+
+
+## Update of 2026-12-16
+
+`origin/main` was merged into this branch first (14 commits, no conflicts), so the post was checked
+against the tree as it stands after the change of 2026-12-13. Still held for 2026-12-29.
+
+### The headline changed on 2026-12-13, and how the post handles it
+
+- `data/headline.json` on main (computed 2026-12-13, snapshot `2026-12-13-scan`): A2, baseline, 0.0032,
+  so 0.32 percent by 2071. The saved runs give 0.00465 from 2026-10-02 to 2026-11-15 and 0.0032 in both
+  runs of 2026-12-13. The fall comes from the Belt tier's new test, a site at least 2.1 astronomical
+  units from the Sun crewed without a break for a year, in place of a site that a base at Mars met.
+- The post states 0.32 percent as today's figure. It gives the history in one short paragraph: 0.38
+  on 2026-09-20, 0.47 from 2026-10-02, then 0.32 after the test was tightened on 2026-12-13, and it says
+  that nothing in the world became less likely that day and that the two figures do not measure quite
+  the same thing. The change of definition is not presented as news: it is not in the title, the
+  summary or the opening, and the post's main claim (no event of the year moved the number) is kept,
+  because the record still supports it.
+- "Out past Mars" is gone from the post, as it is from the home page since 2026-12-13: the rotation can
+  be anywhere off Earth once people work in the belt. The title changed for that reason, from "... my
+  odds of working out past Mars ..." to "... my odds of working off Earth ...", and the share card was
+  made again. The file name and address are unchanged. The title is John's to confirm.
+- The weakest link changed with the definition. `site/src/data/tree.json`, chain, baseline: fast ships
+  (D) 0.03395, a reason to go (M) 0.05495. The post had "a reason to go, at 5.9 percent"; it now gives
+  fast ships at 3.4 percent and a reason to go at 5.5 percent, as the home page does.
+- Counts, from `data/`: 48 ledger entries (24 structure, 17 revision, 3 resolution, 4 held-steady),
+  12 saved runs, 15 scan records holding 404 step checks, the last on 2026-12-13. No reading ran in the
+  week of 2026-12-06, so "every week" became "most of them a week apart". Both stages back: my estimate
+  is still 0.95 (`data/L-launch.toml`).
+
+### Starship Flight 16 has not flown (read 2026-12-16)
+
+- Wikipedia's list of Starship launches: "Flight 16 is scheduled for no earlier than December 20, 2026,
+  with the Starlink 31-3 mission. It is expected to be a repeat of Flight 15 mission."
+  https://en.wikipedia.org/wiki/List_of_Starship_launches
+- SpacePolicyOnline's calendar, last updated 2026-12-15: SpaceX is targeting 2026-12-20, pending
+  regulatory approval, with 2026-12-21 and 2026-12-22 as backups.
+  https://spacepolicyonline.com/events/spacex-starship-ift-16-dec-20-2026-starbase-tx-window-opens-400-pm-et/
+- SpaceX's own launches page returned no readable text to the fetch, so SpaceX's date is secondhand.
+- The post says nothing about Flight 16. "Starship flew four times" is true today and becomes five if
+  the flight goes before 2026-12-29. The list of sentences that change if both stages come back, in the
+  update of 2026-12-10 above, still applies, with the new figures (0.32 percent, 48 entries, 12 runs,
+  404 checks). **Check again after the flight and in the week of 2026-12-28**, and recount the entries,
+  runs and checks then, because the readings of 2026-12-20 and 2026-12-27 add to them.
+
+### Facts changed or removed because the source no longer supports them
+
+- Artemis III "mid-2027, in a window from May to September": Wikipedia's article no longer says this
+  (it now reads "Planned for 2027", "late 2027" in one section and "NET June 2027" in the box). The post
+  now says "planned for 2027" and links NASA's own page, which gives 2027.
+- Hera "arrived on November 11th": ESA's release is dated 2026-11-11 and says Hera "has arrived", with
+  no arrival day. The post now says "arrived in November".
+- "Its boosters were lost on all four flights": Wikipedia records controlled splashdowns for the
+  boosters of Flights 14 and 15, and CBS says Flight 15's ran out of fuel and exploded just before the
+  water. The post now says no booster was recovered on any of the four flights, which every source supports.
+- Two sources left the list because the post no longer uses them since the trim of 2026-12-11:
+  Wikipedia on Starship HLS and Universe Magazine on New Glenn's return.
+
+### Other changes
+
+- Musk's display remark now carries its link to Space.com in the text (the page opened, with the quote
+  as recorded on 2026-12-11). Links added to the Tianwen-2 post of 2026-12-10, the new step for a crewed
+  site in the belt, and the Missions page. American spelling (refueling, centers), after the site's
+  switch of 2026-12-13. A missing full stop in the Starship bullet.
+- Every link in the post was opened on 2026-12-16. All load. Each source in the list was read again for
+  the fact it carries, apart from the two TechCrunch reports and the home pages linked for names, which
+  were opened only to see that they load.
+
+### Checks run, 2026-12-16
+
+`python3 scripts/export.py` OK; `python3 scripts/check_news.py` OK (7 posts); every `scripts/test_*.py`
+passes; `npm run build` in `site/` OK (108 pages); `python3 scripts/check_site.py` OK.
