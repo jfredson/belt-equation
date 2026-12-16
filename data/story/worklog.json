@@ -1,14 +1,455 @@
 {
   "project": "Belt Equation",
-  "source": "TimeAssembler worklog, read by scripts/publish.py on 2026-10-12 (Pacific)",
-  "fetched_on": "2026-10-12",
+  "source": "TimeAssembler worklog, read by scripts/publish.py on 2026-12-13 (Pacific)",
+  "fetched_on": "2026-12-13",
   "entries": [
+    {
+      "id": "fe18dd49-c267-4e0c-9db0-005de2ddd66f",
+      "date": "2026-12-13",
+      "type": "decision",
+      "decided_by": "john",
+      "title": "The Belt Equation switches to American spelling"
+    },
+    {
+      "id": "75f2c01c-7800-4072-a020-887ef6b6a11b",
+      "date": "2026-12-11",
+      "type": "decision",
+      "decided_by": "mixed",
+      "title": "Year-end post trimmed to about 1,360 words; the caught stage's display re-sourced to Space.com (2026-12-11)"
+    },
+    {
+      "id": "fa11c0d6-b8ad-4eb8-9752-1ac9c50e44f6",
+      "date": "2026-12-11",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Tianwen-2 first asteroid sample post published (2026-12-11)"
+    },
+    {
+      "id": "25a608f8-7166-4b95-a29e-0e0618ef78f3",
+      "date": "2026-12-10",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Tianwen-2 post and updated year-end post drafted for The Belt Equation (2026-12-10)"
+    },
+    {
+      "id": "4d1536af-b745-46d8-8ddc-f3afeeb9f355",
+      "date": "2026-12-10",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Recent news and year-in-news reviews for The Belt Equation (2026-12-10)"
+    },
+    {
+      "id": "e293bb5c-6448-4ab5-a1a5-a6e4128084fd",
+      "date": "2026-11-27",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Sweep: belt-equation — 1 commit(s) on 2026-11-27"
+    },
+    {
+      "id": "d930dd8f-fb4a-42bd-9e95-1a9d1116995f",
+      "date": "2026-11-23",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Sweep: belt-equation — 1 commit(s) on 2026-11-22"
+    },
+    {
+      "id": "712658b6-480c-4b01-9090-d4baa5d23714",
+      "date": "2026-11-18",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Second look for Starship Flight 15 photos: still none the site may show"
+    },
+    {
+      "id": "61924d4c-1784-4948-ae52-89e838749fe5",
+      "date": "2026-11-15",
+      "type": "progress",
+      "decided_by": null,
+      "title": "The check before every deploy also stops notes that talk about John in the third person"
+    },
+    {
+      "id": "725a8763-e669-4344-b559-9a9b02d065f7",
+      "date": "2026-11-15",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Year-end news post for 2026 drafted and held for John (pull request 93)"
+    },
+    {
+      "id": "1f0f3f59-dab2-4d23-bb70-d7a0d628aedf",
+      "date": "2026-11-15",
+      "type": "progress",
+      "decided_by": null,
+      "title": "The Belt Equation's Starship post now shows the video of the catch"
+    },
+    {
+      "id": "b11be8d0-970a-4ae3-b63f-bfc36fb748a1",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Deploy check for notes to John widened to the family's list (pull request 91)"
+    },
+    {
+      "id": "fe3dc520-0998-4ec6-959f-eefa92fb3797",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Withdrawn codes merged and live (pull request 90)"
+    },
+    {
+      "id": "0ea9c651-9ce0-4428-add3-a8a14b9c57e9",
+      "date": "2026-11-14",
+      "type": "decision",
+      "decided_by": "mixed",
+      "title": "Old career ids withdrawn from the current files, not from history"
+    },
+    {
+      "id": "d161d626-269c-43d4-8883-7c1a589ab050",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Flight 15 essay published on beltequation.com (pull request 89)"
+    },
+    {
+      "id": "a629a36b-657f-4d70-834a-ff6a94c441cc",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Access-branch wording and real redirects (pull request 88); history question for John"
+    },
+    {
+      "id": "bc509b0b-1406-4ddd-b872-c3ec14f7f074",
+      "date": "2026-11-14",
+      "type": "session-summary",
+      "decided_by": null,
+      "title": "Starship Flight 15 post rewritten as an essay on why the upper stage's catch matters (on a branch, not merged)"
+    },
+    {
+      "id": "4100f754-2946-4193-a404-351b73eff457",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Hera post: the share kit and outreach task were already done; the checks file now says so"
+    },
+    {
+      "id": "df9379fe-5bf5-4fb1-95de-bfa0adad92b7",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "News posts get a \"Recent news\" list beside them (pull request #85, open, not merged)"
+    },
+    {
+      "id": "93a92e51-3f1d-4870-a18f-bbf845b53c3c",
+      "date": "2026-11-14",
+      "type": "decision",
+      "decided_by": "mixed",
+      "title": "Starship Flight 15 photos: wait and look again on 2026-11-18"
+    },
+    {
+      "id": "3267cc88-8273-43b7-8011-4f50ed26f1ff",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Photos for the Starship Flight 15 post: none found that the site may show"
+    },
+    {
+      "id": "3941c2fa-3ac5-4a04-a133-432c1a5c5809",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "The latest-news panel is live on The Belt Equation's home page"
+    },
+    {
+      "id": "a3e14f06-ed9a-4680-990d-250b7d81ddea",
+      "date": "2026-11-14",
+      "type": "decision",
+      "decided_by": "mixed",
+      "title": "The Belt Equation's home page carries the latest news as a panel on the right, under the dial"
+    },
+    {
+      "id": "d3eb05b6-a125-4663-ad0b-78bec4771a37",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Public wording reworded to say what was decided and why, not who ruled it (pull request 81, not merged)"
+    },
+    {
+      "id": "638a572c-b7b5-4cc7-999e-8b2d0fecb9d2",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Starship Flight 15 post: new title waiting in its own pull request (belt-equation 79)"
+    },
+    {
+      "id": "b44deea9-a9cf-4bc0-9a0f-3a98c84dc6c2",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "First mission news post drafted: Hera arrives at the asteroid NASA struck (pull request 80, for John's read)"
+    },
+    {
+      "id": "40a126b1-a718-4525-a0c2-0983e435b8cd",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Starship Flight 15 post update published: the live post now tells of the upper stage's catch"
+    },
+    {
+      "id": "14d652f1-cff3-48f6-b012-88adeec1c731",
+      "date": "2026-11-14",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Starship Flight 15: the tower caught the upper stage; post update and share kit rewritten and waiting for John; Hera has arrived"
+    },
+    {
+      "id": "f99bf912-3731-41e7-b696-910aee6ec1ca",
+      "date": "2026-11-13",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Starship Flight 15 news post published on launch night; REMINDER: update it once the upper stage's return is complete"
+    },
+    {
+      "id": "60dfdfec-1ed7-4aee-86bd-90fe460c7d45",
+      "date": "2026-11-13",
+      "type": "session-summary",
+      "decided_by": null,
+      "title": "News draft written on Starship Flight 15: reached orbit, booster catch called off, upper stage still flying"
+    },
+    {
+      "id": "3fb01e23-0b5b-4ea0-b097-cc7ce2209de6",
+      "date": "2026-11-09",
+      "type": "session-summary",
+      "decided_by": null,
+      "title": "Pull request 77 merged; Euclid comet post live; Blue Alchemist claim cleared"
+    },
+    {
+      "id": "d9e3dc05-11ab-4118-ac93-0316c80123f2",
+      "date": "2026-10-31",
+      "type": "decision",
+      "decided_by": "mixed",
+      "title": "Tracker news posts and the newsletter: a post that stands on its own as a story goes out as its own issue; the rest get a paragraph at the foot of the next essay issue"
+    },
+    {
+      "id": "e769d3db-0cb4-44be-8075-c47771f39531",
+      "date": "2026-10-31",
+      "type": "idea",
+      "decided_by": null,
+      "title": "Proposal: rewrite the rule on rewording published criteria, after John asked whether it still holds"
+    },
+    {
+      "id": "c7d77c8a-5f6d-4177-998e-95e6cc798acb",
+      "date": "2026-10-31",
+      "type": "session-summary",
+      "decided_by": null,
+      "title": "Proposal: count a service sold from equipment built off Earth (computing from lunar-built satellites) toward Tier 3's off-Earth economy"
+    },
+    {
+      "id": "430c4caf-dd67-44fe-bd45-7c62c2492e6c",
+      "date": "2026-10-31",
+      "type": "decision",
+      "decided_by": "john",
+      "title": "The first discovery post approved and merged: the Rubin Observatory's dwarf planet candidate goes up, and \"discovery\" is the ninth kind of news post (PR 73)"
+    },
+    {
+      "id": "e276620a-cd62-4eaa-81be-dc4c3bbc514b",
+      "date": "2026-10-28",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Belt Equation newsletter draft checked against the live site (2026-10-28)"
+    },
+    {
+      "id": "5c48a576-5bc8-4c77-8ac6-d6bd4d8b1ce5",
+      "date": "2026-10-27",
+      "type": "decision",
+      "decided_by": "john",
+      "title": "The discovery watch merged (pull request 75); the two animation pilots and the first discovery post held for John's closer look on 2026-10-28"
+    },
+    {
+      "id": "63523268-77d2-40f1-bbb6-660109d40453",
+      "date": "2026-10-27",
+      "type": "progress",
+      "decided_by": null,
+      "title": "The discovery watch: the weekly scan now reads seven primary sources for solar-system discoveries (PR 75)"
+    },
+    {
+      "id": "872817d0-57d0-4da0-adb5-c57aaae0ee66",
+      "date": "2026-10-27",
+      "type": "decision",
+      "decided_by": "john",
+      "title": "A note addressed to John never appears on the public site; the \"draft for John to rewrite\" chips are gone from the Missions page (pull request 74)"
+    },
+    {
+      "id": "38a6c3d4-942e-44ce-ad53-3129830ba1f0",
+      "date": "2026-10-27",
+      "type": "progress",
+      "decided_by": null,
+      "title": "First discovery post drafted: the Rubin Observatory's first dwarf planet candidate, with a ninth kind of news post (PR 73)"
+    },
+    {
+      "id": "93400ebe-b96b-4250-9050-8904cee44e21",
+      "date": "2026-10-27",
+      "type": "session-summary",
+      "decided_by": null,
+      "title": "Pilot: an interactive 3D map of the inner solar system and the belt, in the browser (2026-10-27)"
+    },
+    {
+      "id": "07ea1879-405a-4039-97cb-f5ba484e5cc2",
+      "date": "2026-10-27",
+      "type": "session-summary",
+      "decided_by": null,
+      "title": "Scripted-animation pilot: a 15-second fly-in over the asteroid belt, built and rendered from one script"
+    },
+    {
+      "id": "27e93093-79b1-45d2-82af-b48ff384fea9",
+      "date": "2026-10-27",
+      "type": "idea",
+      "decided_by": null,
+      "title": "Local discoveries as a new kind of post on The Belt Equation, starting with Rubin's first dwarf planet candidate"
+    },
+    {
+      "id": "7e24d981-30bd-41de-b2a8-650a97ca1734",
+      "date": "2026-10-26",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Sweep: belt-equation — 3 commit(s) on 2026-10-25"
+    },
+    {
+      "id": "72d3d75b-ca74-436f-ac8f-e578beacb5cb",
+      "date": "2026-10-24",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Subreddit r/SentientHorizons linked from The Belt Equation footer, news and feedback pages (live)"
+    },
+    {
+      "id": "75f20eec-ff82-4ce1-9513-311f6ac64695",
+      "date": "2026-10-21",
+      "type": "progress",
+      "decided_by": null,
+      "title": "A simpler top bar built on a branch: The Tree, News, Missions, Next, About (belt-equation pull request 64)"
+    },
+    {
+      "id": "33f5632c-21a5-4922-890e-07a7b62ffe36",
+      "date": "2026-10-21",
+      "type": "progress",
+      "decided_by": null,
+      "title": "The site's public prose stops talking about rulings and spells its dates out; the C1 decision sentence gains \"then\""
+    },
+    {
+      "id": "e0d8a677-7f65-4784-9c52-b04eea5483e6",
+      "date": "2026-10-21",
+      "type": "progress",
+      "decided_by": null,
+      "title": "The Missions page is live on beltequation.com"
+    },
+    {
+      "id": "2f168d3b-d220-4175-b20c-fd434ffd7beb",
+      "date": "2026-10-21",
+      "type": "decision",
+      "decided_by": "agent",
+      "title": "How the daily launch-day check runs: the weekly-readings key, the Mac's launchd, and tasks rather than posts"
+    },
+    {
+      "id": "37e9b5b5-f810-4da0-b3db-355186cc6293",
+      "date": "2026-10-21",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Missions page and mission news built on a branch for John's look (belt-equation pull request 60)"
+    },
+    {
+      "id": "b152d610-e5d9-45e8-b5a9-b56eea5bccca",
+      "date": "2026-10-21",
+      "type": "decision",
+      "decided_by": "mixed",
+      "title": "Missions page and Mission news: all twelve proposal choices approved"
+    },
+    {
+      "id": "b87736ef-f8b2-4ddf-a8d4-db5e2fa318d2",
+      "date": "2026-10-20",
+      "type": "progress",
+      "decided_by": null,
+      "title": "2026-10-20: proposal for following the journey, with a Missions page, a timeline and 'journey' posts (pull request 59, waits on John)"
+    },
+    {
+      "id": "a9be8020-86ae-4f5b-a979-43f39e153c11",
+      "date": "2026-10-20",
+      "type": "decision",
+      "decided_by": "john",
+      "title": "2026-10-20: The Belt Equation tracks the journey, not only what moves the number"
+    },
+    {
+      "id": "e5a5fecb-fa06-47d0-901e-07e65d475f0f",
+      "date": "2026-10-20",
+      "type": "decision",
+      "decided_by": "john",
+      "title": "The rewritten opening news post published, on John's go"
+    },
+    {
+      "id": "0be2aa7d-476d-42bc-ba41-dd30815bd1b3",
+      "date": "2026-10-19",
+      "type": "decision",
+      "decided_by": "mixed",
+      "title": "Link the Belt Equation to Outrunning Ageing in three places, with no return link"
+    },
+    {
+      "id": "630a0e4f-aea8-4f0e-98d7-f75f0b4ac547",
+      "date": "2026-10-19",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Opening news post rewritten as a short story for a new reader, waiting on John"
+    },
+    {
+      "id": "b1c1a3e9-71ed-4718-ac8a-7c7849f27d5e",
+      "date": "2026-10-18",
+      "type": "progress",
+      "decided_by": null,
+      "title": "The news section built on The Belt Equation as pull request 49, for John's look; not merged"
+    },
+    {
+      "id": "6925c9dc-8177-40e3-b09f-62a94ad7f3d1",
+      "date": "2026-10-18",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Opening post for the Belt Equation's news section drafted"
+    },
+    {
+      "id": "4f690da6-8de5-4848-84b2-6202e6f58331",
+      "date": "2026-10-17",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Lessons review adoptions on a branch: the strip in the pattern's words, the headline served from the site, the README made true"
+    },
+    {
+      "id": "a0690aa4-f03f-4520-8894-eb30a7b69be1",
+      "date": "2026-10-17",
+      "type": "progress",
+      "decided_by": null,
+      "title": "Ore skin built and pushed (2026-10-17): a blue-black sky with the belt across it, a Belter rust, the seven bars in the steel-blue data colour; skin.css plus the shared shell.css 2.0.1; no number moved"
+    },
+    {
+      "id": "645b63fb-4cda-473b-aa95-f6d9a3e13f43",
+      "date": "2026-10-17",
+      "type": "decision",
+      "decided_by": "mixed",
+      "title": "Ore skin ruled 2026-10-17: a blue-black field, a Belter rust, steel-blue data bars and the belt as the backdrop; build it on main, merging main first"
+    },
+    {
+      "id": "3b67e2ba-753e-440c-bf6b-0364ab0a4a72",
+      "date": "2026-10-17",
+      "type": "progress",
+      "decided_by": null,
+      "title": "\"Ore\" skin proposed for the website with mock-ups (2026-10-17): the Belt keeps the dark sky, the warm white and the monospace numbers, and takes a blue-black field, a Belter rust, steel-blue data and the belt itself as the backdrop; waits on John"
+    },
+    {
+      "id": "c9bb1d3a-0ef6-4431-8232-e283028e1310",
+      "date": "2026-10-12",
+      "type": "progress",
+      "decided_by": null,
+      "title": "The public-copy pass of 2026-10-12 published: commit 7d02a0c on main, deploy succeeded, beltequation.com shows the new home page, Method and Story pages"
+    },
     {
       "id": "1828997c-5aa6-4703-bef1-4361c2b927da",
       "date": "2026-10-12",
       "type": "session-summary",
       "decided_by": null,
-      "title": "Evening session 2026-10-12: the public copy refined line by line with me (home page, nav, footer), the Method and Story pages cut back to results, and a missed flagged-item notification traced and fixed at both ends (belt-equation)"
+      "title": "Evening session 2026-10-12: the public copy refined line by line with John (home page, nav, footer), the Method and Story pages cut back to results, and a missed flagged-item notification traced and fixed at both ends (belt-equation)"
     },
     {
       "id": "e58386fd-90d4-4c6b-8388-339499445ac7",
@@ -78,21 +519,21 @@
       "date": "2026-10-12",
       "type": "progress",
       "decided_by": null,
-      "title": "The two claims-to-check items the 2026-10-08 scan flagged, drafted as pull request 41 for me to rule on by merging"
+      "title": "The two claims-to-check items the 2026-10-08 scan flagged, drafted as pull request 41 for John to rule on by merging"
     },
     {
       "id": "291018c3-d80f-4c2b-b2f9-08708feaf582",
       "date": "2026-10-09",
       "type": "progress",
       "decided_by": null,
-      "title": "Website step 26 checked: one-command publish works on current main; the two items from the 2026-10-08 scan written up for me"
+      "title": "Website step 26 checked: one-command publish works on current main; the two items from the 2026-10-08 scan written up for John"
     },
     {
       "id": "c0ee84f1-a446-4580-8393-7b60000caece",
       "date": "2026-10-08",
       "type": "progress",
       "decided_by": null,
-      "title": "Test run of the cloud weekly scan passed (2026-10-08): pushed to main unattended in 3.5 minutes; 17 read, 0 moved, 2 flagged for me"
+      "title": "Test run of the cloud weekly scan passed (2026-10-08): pushed to main unattended in 3.5 minutes; 17 read, 0 moved, 2 flagged for John"
     },
     {
       "id": "d2f2a250-9510-4683-9196-6f2adcbb449b",
@@ -183,7 +624,7 @@
       "date": "2026-10-03",
       "type": "session-summary",
       "decided_by": null,
-      "title": "Second half of 2026-10-03: every remaining roadmap item walked through with me, one by one"
+      "title": "Second half of 2026-10-03: every remaining roadmap item walked through with John, one by one"
     },
     {
       "id": "fa509778-8edb-4211-adc3-945640405116",
@@ -211,7 +652,7 @@
       "date": "2026-10-03",
       "type": "decision",
       "decided_by": "mixed",
-      "title": "Four access-branch ids renamed so no page address describes my current career; saved runs left untouched and read through a lookup (2026-10-03)"
+      "title": "Four access-branch ids renamed so no page address describes John's current career; saved runs left untouched and read through a lookup (2026-10-03)"
     },
     {
       "id": "4cd6cdfa-8ccb-42f1-aa45-fa673880f393",
@@ -239,7 +680,7 @@
       "date": "2026-09-25",
       "type": "session-summary",
       "decided_by": null,
-      "title": "Function-over-route pass landed on a branch; PR #29 awaits my ruling on eleven new estimates"
+      "title": "Function-over-route pass landed on a branch; PR #29 awaits John's ruling on eleven new estimates"
     },
     {
       "id": "1a4bd035-a78e-4928-a467-5a52ac014528",
@@ -288,14 +729,14 @@
       "date": "2026-09-25",
       "type": "decision",
       "decided_by": "john",
-      "title": "Contact Clause rungs draw their own random numbers: the C5 session's method change ratified by me 2026-09-25 (pull request 22)"
+      "title": "Contact Clause rungs draw their own random numbers: the C5 session's method change ratified by John 2026-09-25 (pull request 22)"
     },
     {
       "id": "c494bf9e-c043-416d-be1f-fd2b6a84ebb5",
       "date": "2026-09-25",
       "type": "session-summary",
       "decided_by": null,
-      "title": "Contact Clause null rule and rung C5 landed, pull request 22 waiting on me (2026-09-25)"
+      "title": "Contact Clause null rule and rung C5 landed, pull request 22 waiting on John (2026-09-25)"
     },
     {
       "id": "096a3a86-1cdb-4992-a75e-1b83aefca5a7",
@@ -309,7 +750,7 @@
       "date": "2026-09-25",
       "type": "session-summary",
       "decided_by": null,
-      "title": "Website step 26 built: one-command publish, pull request 21 waiting on my merge (2026-09-25)"
+      "title": "Website step 26 built: one-command publish, pull request 21 waiting on John's merge (2026-09-25)"
     },
     {
       "id": "6e9c3dd7-4de3-462a-81e0-7d1b08858121",
@@ -344,7 +785,7 @@
       "date": "2026-09-20",
       "type": "progress",
       "decided_by": null,
-      "title": "Website step 39 built, \"run it for yourself\", waiting on my ruling on three decisions (pull request 19)"
+      "title": "Website step 39 built, \"run it for yourself\", waiting on John's ruling on three decisions (pull request 19)"
     },
     {
       "id": "646bac21-3517-475e-84de-95b8b8dd9ada",

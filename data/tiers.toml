@@ -39,10 +39,10 @@ requires = [
 [[system_tier]]
 key = "T3"
 name = "Slow Expanse"
-definition = "Tens of thousands off Earth, including at least one site beyond the Earth-Moon system. Transit times in months. Something mined or made off Earth sold at a profit. Transit fast enough that people go out there to work. This is the bar for the headline."
+definition = "Tens of thousands off Earth, including at least one crewed site in the asteroid belt or farther out. Transit times in months. Something mined or made off Earth sold at a profit. Transit fast enough that people go out there to work. This is the bar for the headline."
 requires = [
   "T2",
-  "D-permanent-crewed-site-beyond-the-earth-moon-system",
+  "D-crewed-site-in-the-asteroid-belt-or-beyond",
   "D-fast-transit-in-routine-use",
   "M-off-earth-product-sold-at-a-profit",
   "R-off-earth-resource-rights-recognised-by-major-powers",

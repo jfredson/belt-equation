@@ -28,7 +28,7 @@ specified by its operators, acknowledged as such in the peer-reviewed record, th
 verified by machine checking or by experiment and is acknowledged in that record as beyond
 what human researchers had produced. An exhaustive case check or a satisfiability proof
 whose idea was the operators' does not count."""
-source = "The peer-reviewed record and the verification artefact"
+source = "The peer-reviewed record and the verification artifact"
 horizon = "leaf"
 depends_on = []
 status = "open"
@@ -72,7 +72,7 @@ depends_on = ["C1"]
 status = "open"
 probability = { baseline = 0.8, moderate = 0.88, strong = 0.93, radical = 0.96, open = 0.97 }
 estimated_on = 2026-09-20
-rationale = "Adoption lags production by a decade or two, but forty-five years is long enough for one field to reorganise around one machine-born method. Re-estimated 2026-09-20 with C1 in its machine-originated-idea form: that condition is what this number always assumed, so it stands. Proposed by Claude 2026-09-20, I accepted."
+rationale = "Adoption lags production by a decade or two, but forty-five years is long enough for one field to reorganize around one machine-born method. Re-estimated 2026-09-20 with C1 in its machine-originated-idea form: that condition is what this number always assumed, so it stands. Proposed by Claude 2026-09-20, I accepted."
 revisions = [
   { date = 2026-09-19, field = "resolution", old = "'adopted ... as evidenced by its use in textbooks or in the majority of new papers in that field'", new = "explained in human terms in the literature and taught in at least two independently authored textbooks, or used in the majority of new papers, in a field named when the node is judged", why = "Step 27 outside-model review, item 91 (docs/reviews/2026-09-19-rulings.md): textbook inclusion need not show understanding, and 'textbooks' and the field were unspecified. Decided 2026-09-19." },
   { date = 2026-09-20, field = "probability", old = "0.80 / 0.88 / 0.93 / 0.96 / 0.97", new = "0.80 / 0.88 / 0.93 / 0.96 / 0.97 (re-estimated, unchanged)", why = "Step 27 outside-model review, item 92 (docs/reviews/2026-09-19-rulings.md), held for re-estimation after item 90: the reviewer's cut assumed C1 could be met by a brute-force proof that teaches nothing; with C1 reworded to a machine-originated idea, the condition is the one the number assumed, so it stands. Proposed 2026-09-20, I accepted." },
@@ -85,13 +85,13 @@ factor = "C"
 kind = "world"
 description = """
 A signal or structure that only technology could have made (a technosignature), evidence of
-life more complex than microbes on another world (a biosignature), or an artefact. Low
+life more complex than microbes on another world (a biosignature), or an artifact. Low
 probability, fully resolvable. The instruments that would find it, a radio array on the far
 side of the Moon and a telescope at the Sun's gravitational focus, are the kind of large
 off-Earth projects the rest of the tree makes possible."""
 resolution = """
 A detection of a signal or structure that only technology could have made, of evidence of
-life more complex than microbes beyond Earth, or of an artefact of non-human origin and not
+life more complex than microbes beyond Earth, or of an artifact of non-human origin and not
 made by any human or human-built system, is confirmed by at least two independent teams and
 accepted as such in the peer-reviewed record."""
 source = "The peer-reviewed record, two independent confirmations"
@@ -103,7 +103,7 @@ estimated_on = 2026-09-19
 rationale = "Sixty years of nothing; the planned instruments widen the search by orders of magnitude but cannot make anything be there, and the biosignature route the criterion allows is the weaker one. The founding rule keeps the rung on the board; its number is small."
 long_shot = true
 revisions = [
-  { date = 2026-09-19, field = "resolution", old = "'an artefact of non-human origin'", new = "'an artefact of non-human origin and not made by any human or human-built system'", why = "Step 27 outside-model review, item 93 (docs/reviews/2026-09-19-rulings.md): an artefact made by an AI is an edge worth closing. The complex-life clause is noted for me as a founding-decision question (definitions.md, 2026-09-08) and is not changed; no split into two nodes. Decided 2026-09-19." },
+  { date = 2026-09-19, field = "resolution", old = "'an artefact of non-human origin'", new = "'an artefact of non-human origin and not made by any human or human-built system'", why = "Step 27 outside-model review, item 93 (docs/reviews/2026-09-19-rulings.md): an artifact made by an AI is an edge worth closing. The complex-life clause is noted for me as a founding-decision question (definitions.md, 2026-09-08) and is not changed; no split into two nodes. Decided 2026-09-19." },
   { date = 2026-09-19, field = "probability", old = "0.05 / 0.07 / 0.10 / 0.18 / 0.30", new = "0.02 / 0.03 / 0.05 / 0.10 / 0.20", why = "Step 27 outside-model review, item 27 (docs/reviews/2026-09-19-rulings.md): biosignatures cannot show complexity, so the node rests on technosignatures and sixty years of silence; moved partway toward the reviewer. Decided 2026-09-19." },
 ]
 mechanism = """
@@ -142,7 +142,7 @@ mechanism = """
 A confirmed detection (C3) turns out to carry structure, the structure is decoded, the
 decoding is reproduced by a second team, and the decoded content is applied by human
 researchers to produce a result they could not otherwise have reached, the way a message
-with a proof in it could be checked. Each of those is a recognisable step from the one
+with a proof in it could be checked. Each of those is a recognizable step from the one
 before."""
 breaking_point = """
 Nothing to decode has ever been received, and no decoding of a non-human signal has ever
@@ -189,7 +189,7 @@ coupled to its own continuation. Minimum Viable Mind is the attempt to build the
 system that would register on that test. If the field converges on that test or any other
 accepted inside measure, an outside team can run it on a candidate that has already cleared
 (a). Reciprocity (c) is checked the same way (a) is, by provenance in the record. Each step
-is recognisable from the one before."""
+is recognizable from the one before."""
 breaking_point = """
 There is no accepted test for an inside outside the book's own proposal. If the field never
 converges on one, (b) cannot resolve and the rung stays open however capable the systems

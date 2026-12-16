@@ -124,7 +124,7 @@ kind = "world"
 description = """
 Today's price for a full flight runs a few thousand dollars per kilogram. Two hundred, in 2026
 dollars, is roughly the point at which a tonne to orbit costs two hundred thousand dollars,
-the price of a house rather than of a satellite programme, and building large things in space
+the price of a house rather than of a satellite program, and building large things in space
 becomes a question of will rather than money. Reusable heavy launchers flying often are the
 only known route there."""
 resolution = """
@@ -138,7 +138,7 @@ depends_on = ["L-heavy-launcher-100-per-year"]
 status = "open"
 probability = { baseline = 0.6, moderate = 0.72, strong = 0.83, radical = 0.91, open = 0.94 }
 estimated_on = 2026-09-19
-rationale = "Flight rate is the mechanism, but a public sold price is a demand-and-competition question: a hundred flights a year says nothing about utilisation, refurbishment cost or competition, and a single provider can hold price above cost for years. Two of three outside reviewers said lower than the first estimate (Astra and Grok against Gemini, 2026-09-19); moved partway toward them. The earlier comparison to Astra's unconditional hundred-dollar figure is dropped as a different question."
+rationale = "Flight rate is the mechanism, but a public sold price is a demand-and-competition question: a hundred flights a year says nothing about utilization, refurbishment cost or competition, and a single provider can hold price above cost for years. Two of three outside reviewers said lower than the first estimate (Astra and Grok against Gemini, 2026-09-19); moved partway toward them. The earlier comparison to Astra's unconditional hundred-dollar figure is dropped as a different question."
 revisions = [
   { date = 2026-09-19, field = "resolution", old = "'two hundred 2026 dollars or less per kilogram of payload', index and price definition unstated", new = "in 2026 dollars by the US consumer price index, price meaning the full launch-service charge divided by contracted payload mass to low Earth orbit; price list or contract kept", why = "Step 27 outside-model review, item 58 (docs/reviews/2026-09-19-rulings.md): naming the index and the price definition costs nothing; a completed-sale requirement was declined as adding little. Decided 2026-09-19." },
   { date = 2026-09-19, field = "description", old = "'a tonne to orbit costs less than a mid-range car'", new = "a tonne to orbit costs two hundred thousand dollars", why = "Step 27 outside-model review, item 58: the arithmetic was wrong (a tonne at $200/kg is $200,000). Decided 2026-09-19." },
@@ -147,16 +147,16 @@ revisions = [
 
 [[node]]
 id = "L-large-structure-assembled-in-orbit"
-name = "A structure more than a hundred metres across is assembled in orbit from separately launched parts"
+name = "A structure more than a hundred meters across is assembled in orbit from separately launched parts"
 factor = "L"
 kind = "world"
 description = """
 The orbital-construction node of the habitat branch. The space station is about a hundred
-metres long and took a decade of crewed assembly flights. A spinning habitat, a large power
+meters long and took a decade of crewed assembly flights. A spinning habitat, a large power
 station, or a shipyard needs structures at least that size assembled mostly by machines from
 parts launched cheaply. This is the step from launching things to building things."""
 resolution = """
-A single connected structure with a longest dimension over one hundred metres, assembled
+A single connected structure with a longest dimension over one hundred meters, assembled
 after 2026, is assembled in orbit from parts delivered on at least five separate launches,
 with more than half of the structural joins, by the operator's published count, made without
 a spacewalk, confirmed by the operator's assembly records and independent tracking."""
@@ -168,7 +168,7 @@ probability = { baseline = 0.6, moderate = 0.7, strong = 0.85, radical = 0.93, o
 estimated_on = 2026-09-19
 rationale = "Possible at today's prices, as the station proved, but nobody has a customer for it yet; the likelihood rides on cheap launch without depending on it."
 revisions = [
-  { date = 2026-09-19, field = "resolution", old = "'most of the joining done by robots or automated systems', on any structure", new = "more than half of the structural joins, by the operator's published count, made without a spacewalk, on a structure assembled after 2026", why = "Step 27 outside-model review, items 13 and 57 (docs/reviews/2026-09-19-rulings.md): the space station is already 109 metres across and its modules were berthed by a crew-operated arm, so 'most of the joining' could have been argued for a structure that exists; 'entirely by robots' was declined because one spacewalk to fix a jammed latch should not fail the node. Decided 2026-09-19." },
+  { date = 2026-09-19, field = "resolution", old = "'most of the joining done by robots or automated systems', on any structure", new = "more than half of the structural joins, by the operator's published count, made without a spacewalk, on a structure assembled after 2026", why = "Step 27 outside-model review, items 13 and 57 (docs/reviews/2026-09-19-rulings.md): the space station is already 109 meters across and its modules were berthed by a crew-operated arm, so 'most of the joining' could have been argued for a structure that exists; 'entirely by robots' was declined because one spacewalk to fix a jammed latch should not fail the node. Decided 2026-09-19." },
 ]
 notes = "Drafted as depending on the two-hundred-dollar launch price; loosened at step 7 (2026-09-08) because a structure this size could be assembled at today's prices with enough money, as the space station was. Cheap launch makes it likely, not possible."
 
@@ -201,9 +201,9 @@ revisions = [
   { date = 2026-09-19, field = "depends_on", old = "the crewed lander, the lunar reactor and the durable lunar programme", new = "the same three plus L-propellant-produced-off-earth-and-fired-in-a-thruster", why = "Step 27 outside-model review, items 11 and 53 (docs/reviews/2026-09-19-rulings.md): the tree jumped from a reactor to a hundred tonnes a year; a first tonne of lunar propellant fired is the rung between. Astra's hundred-tonnes-produced node was declined as covered by this node's own hundred tonnes. Decided 2026-09-19." },
   { date = 2026-09-19, field = "probability", old = "0.35 / 0.50 / 0.70 / 0.85 / 0.90", new = "0.55 / 0.70 / 0.85 / 0.92 / 0.94", why = "Step 27 outside-model review, item 16 (docs/reviews/2026-09-19-rulings.md): given power, transport and political continuity, a hundred tonnes is cadence, not a breakthrough, and the new propellant leaf takes the first-tonne difficulty out of this conditional (the double-counting note from item 53 applied). Decided 2026-09-19." },
   { date = 2026-09-25, field = "depends_on", old = "E-fission-reactor-runs-on-lunar-surface", new = "E-power-through-the-lunar-night-at-a-surface-site", why = "Candidate 1 of docs/proposal-function-over-route-2026-09-25.md, I approved 2026-09-25: what mining at scale takes from the reactor is power through the lunar night, and solar with storage at a polar site or power sent down from orbit would serve as well. The reactor is now one of three routes under the function step. The numbers stand: they were set given power, and the step from a forty-kilowatt demonstration to a hundred kilowatts at one site is priced on the function step." },
-  { date = 2026-09-25, field = "depends_on", old = "R-crewed-lunar-program-outlives-two-changes-of-president", new = "R-crewed-lunar-program-outlives-two-changes-of-backer", why = "Candidate 3 of docs/proposal-function-over-route-2026-09-25.md, I approved 2026-09-25: the lunar-program step widened to a program, government or commercial, that keeps flying across two changes of its principal backer, and the old step was retired in its favour. Numbers unchanged." },
+  { date = 2026-09-25, field = "depends_on", old = "R-crewed-lunar-program-outlives-two-changes-of-president", new = "R-crewed-lunar-program-outlives-two-changes-of-backer", why = "Candidate 3 of docs/proposal-function-over-route-2026-09-25.md, I approved 2026-09-25: the lunar-program step widened to a program, government or commercial, that keeps flying across two changes of its principal backer, and the old step was retired in its favor. Numbers unchanged." },
 ]
-notes = "Edges drawn at step 7 (2026-09-08): mining at scale needs surface power through the lunar night, and a decade of lunar work needs the program to outlive elections. Step 27, item 61 (2026-09-19, declined): the reactor edge stayed because every current lunar programme plans one and a two-week night on batteries at scale is not demonstrated; solar with storage was logged here for revisit. Revisited 2026-09-25 under the function-over-route rule: the edge now points at E-power-through-the-lunar-night-at-a-surface-site, with the reactor, polar solar with storage, and power from orbit as its routes. The programme edge is nation-agnostic, and since 2026-09-25 counts a commercial programme too; the people edge stays because a hundred tonnes a year needs maintenance crews."
+notes = "Edges drawn at step 7 (2026-09-08): mining at scale needs surface power through the lunar night, and a decade of lunar work needs the program to outlive elections. Step 27, item 61 (2026-09-19, declined): the reactor edge stayed because every current lunar program plans one and a two-week night on batteries at scale is not demonstrated; solar with storage was logged here for revisit. Revisited 2026-09-25 under the function-over-route rule: the edge now points at E-power-through-the-lunar-night-at-a-surface-site, with the reactor, polar solar with storage, and power from orbit as its routes. The program edge is nation-agnostic, and since 2026-09-25 counts a commercial program too; the people edge stays because a hundred tonnes a year needs maintenance crews."
 
 [[node]]
 id = "L-off-earth-material-delivered-at-scale"
@@ -274,7 +274,7 @@ depends_on = []
 status = "open"
 probability = { baseline = 0.8, moderate = 0.85, strong = 0.9, radical = 0.95, open = 0.96 }
 estimated_on = 2026-09-20
-rationale = "Zero-boil-off hardware has been ground-tested for years and long-duration storage flights are on the manifest of the lunar programme, so the first six-month demonstration is a matter of a decade or so; the residual is that architectures move to fast tanker cadence instead of long storage and nobody bothers to prove six months. Proposed by Claude 2026-09-20 with the node's addition, I accepted."
+rationale = "Zero-boil-off hardware has been ground-tested for years and long-duration storage flights are on the manifest of the lunar program, so the first six-month demonstration is a matter of a decade or so; the residual is that architectures move to fast tanker cadence instead of long storage and nobody bothers to prove six months. Proposed by Claude 2026-09-20 with the node's addition, I accepted."
 notes = "Added 2026-09-20 under step 27, items 10 and 52 (docs/reviews/2026-09-19-rulings.md, decided 2026-09-19): Gemini's leaf with Astra's 'and subsequently used in a burn' added, so the node is storage proven by use; Astra's hundred-tonne scale stays with L-orbital-propellant-transfer-at-scale, which this node gates."
 
 [[node]]
@@ -288,7 +288,7 @@ oxygen and hydrogen from ice. A tonne of it, made off Earth and actually fired, 
 between a reactor on the surface and a hundred tonnes a year delivered to orbit, and it is
 where the chemistry, the mining, and the storage all have to work at once for the first time."""
 resolution = """
-At least one tonne of usable chemical propellant (oxidiser, fuel, or both) is produced from
+At least one tonne of usable chemical propellant (oxidizer, fuel, or both) is produced from
 material extracted off Earth, at a site off Earth, and is fired in a rocket thruster or engine,
 confirmed by the operating agency or company with independent confirmation of the firing."""
 source = "The operating agency's or company's record, with independent confirmation"

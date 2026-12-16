@@ -3716,7 +3716,7 @@
   "next_steps": [
     {
       "id": "R-off-earth-resource-rights-recognised-by-major-powers",
-      "name": "The United States and China both recognise the same rules for owning what is mined off Earth",
+      "name": "The United States and China both recognize the same rules for owning what is mined off Earth",
       "factor": "R",
       "horizon": "root",
       "chance": {
@@ -3824,7 +3824,7 @@
     },
     {
       "id": "L-large-structure-assembled-in-orbit",
-      "name": "A structure more than a hundred metres across is assembled in orbit from separately launched parts",
+      "name": "A structure more than a hundred meters across is assembled in orbit from separately launched parts",
       "factor": "L",
       "horizon": "mid",
       "chance": {
@@ -3851,7 +3851,7 @@
     },
     {
       "id": "R-space-traffic-management-authority-among-major-powers",
-      "name": "A space traffic authority among the major powers can enforce rules on manoeuvres and launch windows",
+      "name": "A space traffic authority among the major powers can enforce rules on maneuvers and launch windows",
       "factor": "R",
       "horizon": "root",
       "chance": {
@@ -3878,7 +3878,7 @@
     },
     {
       "id": "B-major-operation-under-anaesthesia-performed-off-earth",
-      "name": "A major operation under anaesthesia is performed off Earth and the patient survives",
+      "name": "A major operation under anesthesia is performed off Earth and the patient survives",
       "factor": "B",
       "horizon": "mid",
       "chance": {
@@ -3905,7 +3905,7 @@
     },
     {
       "id": "R-us-and-china-recognise-keep-out-zones-around-off-earth-installations",
-      "name": "The United States and China recognise each other's keep-out zones around off-Earth installations",
+      "name": "The United States and China recognize each other's keep-out zones around off-Earth installations",
       "factor": "R",
       "horizon": "mid",
       "chance": {
@@ -4229,7 +4229,7 @@
     },
     {
       "id": "D-nuclear-propulsion-changes-orbit-in-space",
-      "name": "A nuclear-powered engine produces a kilometre per second of velocity change in space",
+      "name": "A nuclear-powered engine produces a kilometer per second of velocity change in space",
       "factor": "D",
       "horizon": "mid",
       "chance": {

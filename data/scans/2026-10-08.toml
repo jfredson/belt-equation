@@ -80,7 +80,7 @@ found = "No ten-tonne, six-month storage has occurred; LOXSAT (a small liquid-ox
 node = "M-paying-customer-for-work-done-in-orbit"
 verdict = "quiet"
 queries = ["Starcloud OR Axiom OR Sophia Space orbital computing revenue customer filing 2026", "space manufacturing in orbit revenue Varda Redwire 2026 quarterly results customer"]
-found = "No company reports ten million dollars of revenue from non-government customers for in-orbit computing or manufacturing; the orbital data-centre firms are private and show funding and valuations, not revenue, and Redwire's 2026 filings give no in-orbit manufacturing revenue split."
+found = "No company reports ten million dollars of revenue from non-government customers for in-orbit computing or manufacturing; the orbital data-center firms are private and show funding and valuations, not revenue, and Redwire's 2026 filings give no in-orbit manufacturing revenue split."
 
 [[item]]
 node = "M-power-beamed-from-orbit-to-ground-at-kilowatt-scale"

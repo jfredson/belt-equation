@@ -80,7 +80,7 @@ found = "No published price list or signed public contract at 200 dollars per ki
 node = "L-large-structure-assembled-in-orbit"
 verdict = "quiet"
 queries = ["large structure assembled in orbit 2026 robotic assembly", "Starlab Orbital Reef large space station assembly 2026 news"]
-found = "Nothing in the five-week window shows a structure over 100 metres assembled in orbit from five or more separate launches; precursor projects (a 1.4 metre DARPA truss demo, a planned 40 metre Orbital Assembly proof of concept) remain far smaller or unflown."
+found = "Nothing in the five-week window shows a structure over 100 meters assembled in orbit from five or more separate launches; precursor projects (a 1.4 meter DARPA truss demo, a planned 40 meter Orbital Assembly proof of concept) remain far smaller or unflown."
 
 [[item]]
 node = "L-lunar-material-delivered-to-orbit-at-scale"
@@ -105,7 +105,7 @@ sources = ["https://newspaceeconomy.ca/2026/09/01/what-does-nasas-sparc-lunar-re
 node = "E-superconducting-wire-price-falls-tenfold"
 verdict = "quiet"
 queries = ["high temperature superconducting wire price 2026 per kiloamp-metre", "HTS tape cost decline REBCO 2026 manufacturing scale"]
-found = "No published price list or procurement record shows a tenfold drop in high-temperature superconducting tape price in the window; volume prices remain around 150 to 300 dollars per kiloamp-metre against a 50 dollar target."
+found = "No published price list or procurement record shows a tenfold drop in high-temperature superconducting tape price in the window; volume prices remain around 150 to 300 dollars per kiloamp-meter against a 50 dollar target."
 
 [[item]]
 node = "E-fusion-plant-delivers-net-electricity"
@@ -118,7 +118,7 @@ sources = ["https://www.axios.com/pro/climate-deals/2026/09/08/helion-energy-fus
 node = "D-nuclear-propulsion-changes-orbit-in-space"
 verdict = "noted"
 queries = ["nuclear thermal propulsion DRACO successor program 2026", "nuclear electric propulsion spacecraft demonstration news September 2026"]
-found = "DRACO remains cancelled after its FY2026 budget was zeroed in 2025, with no formal successor. NASA ran a ground cold-flow test campaign from July to September 2026 on a nuclear-electric propulsion engineering unit, and the Space Reactor-1 Freedom demonstrator still targets a 2028 launch. No in-space orbit change has occurred."
+found = "DRACO remains canceled after its FY2026 budget was zeroed in 2025, with no formal successor. NASA ran a ground cold-flow test campaign from July to September 2026 on a nuclear-electric propulsion engineering unit, and the Space Reactor-1 Freedom demonstrator still targets a 2028 launch. No in-space orbit change has occurred."
 sources = ["https://phys.org/news/2026-01-nasa-advances-space-nuclear-propulsion.html", "https://en.wikipedia.org/wiki/Space_Reactor%E2%80%911_Freedom"]
 
 [[item]]

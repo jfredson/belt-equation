@@ -42,12 +42,12 @@ Today a drug must target a named disease. There is no approvable indication for 
 itself, which is why aging drugs are tested against single diseases and why companies avoid the
 field. In 2015 the US regulator agreed that one trial could use a composite of age-related
 diseases as its primary endpoint, which is the precedent; what does not yet exist is guidance
-saying a drug can be approved, and labelled, for slowing aging. That is what changes what gets
+saying a drug can be approved, and labeled, for slowing aging. That is what changes what gets
 funded and trialed."""
 resolution = """
 The US Food and Drug Administration or the European Medicines Agency establishes that slowing
 aging, extending healthy lifespan, or delaying a composite of age-related diseases is an
-indication for which a drug can be approved and labelled, by any of: final published guidance
+indication for which a drug can be approved and labeled, by any of: final published guidance
 saying so; a published regulatory decision that establishes an approval pathway for it; or an
 actual approval whose label names that indication. Accepting such a composite as a trial
 endpoint, which the US regulator did in 2015, does not count."""

@@ -44,9 +44,9 @@ As of 2026-10-17. The headline is 0.465 percent: the chance, by 2071, that I liv
 
 Created 2026-09-08. Until 2026-10-17 this section still read "no nodes, no probabilities yet" with a first public version targeted for 2026-11-16; the tree was built between 2026-09-08 and 2026-09-25 and the site went live early. The dated record of every change is `CHANGELOG.md`.
 
-## Licence
+## License
 
-The tree and every other data file are under Creative Commons Attribution 4.0 (`LICENSE-DATA`): reuse them freely, with credit. The scripts and the site's code are under the MIT licence (`LICENSE`); its text and data are under CC BY 4.0 (`LICENSE-DATA`). Added 2026-10-08 under the Sentient Horizons design standard.
+The tree and every other data file are under Creative Commons Attribution 4.0 (`LICENSE-DATA`): reuse them freely, with credit. The scripts and the site's code are under the MIT license (`LICENSE`); its text and data are under CC BY 4.0 (`LICENSE-DATA`). Added 2026-10-08 under the Sentient Horizons design standard.
 
 When you reuse the data or the text, please credit it as: *The Belt Equation*, by John Andrew Fredrickson, a Sentient Horizons project, https://beltequation.com/
 

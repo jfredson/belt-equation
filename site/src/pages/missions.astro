@@ -10,7 +10,7 @@ import { longDate } from '../lib/dates';
 import { missions, watching, ended, linked, plain, STATE_WORD, type Mission } from '../lib/missions';
 import { postsAboutMission, postPath } from '../lib/news';
 
-// Organisations are linked at their first mention on the page (tracker pattern rule 4.17). The
+// Organizations are linked at their first mention on the page (tracker pattern rule 4.17). The
 // operator lines are plain text in the file; the links live here, once.
 const ORGS: [string, string][] = [
   ["Idaho National Laboratory", 'https://inl.gov/'],
@@ -157,7 +157,7 @@ const comingUp = missions.coming_up;
 
     <div class="shead"><h2>Ended</h2></div>
     {ended.length === 0 ? (
-      <p class="dim">None yet. A mission moves here when its last milestone has passed, or it is cancelled or lost. Nothing is ever taken off the page.</p>
+      <p class="dim">None yet. A mission moves here when its last milestone has passed, or it is canceled or lost. Nothing is ever taken off the page.</p>
     ) : (
       <ul class="plainlist">{ended.map((m) => <li id={m.id}><a href={m.url} rel="noopener">{m.name}</a> (<span set:html={operators.get(m.id)} />): {plain(m.what)}</li>)}</ul>
     )}
@@ -165,7 +165,7 @@ const comingUp = missions.coming_up;
     <div class="shead"><h2>How this list is kept</h2></div>
     <div class="prose">
       <p>A mission is on this page when four things hold. It goes beyond low Earth orbit, or it tests a way for people to live, work, build or make things off Earth. It is real: it has flown, or it is paid for and being built, with a date its makers have announced. It has something worth watching in the next ten years. And a stranger can follow it, on an official page or an encyclopedia article that is kept up to date.</p>
-      <p>Whether it moves my odds is not one of the tests. I keep about fifteen at a time, so the page stays a short list of what is worth watching and not a catalogue. I choose which missions are on it.</p>
+      <p>Whether it moves my odds is not one of the tests. I keep about fifteen at a time, so the page stays a short list of what is worth watching and not a catalog. I choose which missions are on it.</p>
       <p>Every week, when the steps of my odds are checked against the news (<a href="/radar/">the weekly reading</a>), the missions' dates are checked too. A date that moves keeps its old date beside it, because how plans slip is part of the story. On the days around a launch or a landing, a small daily check looks only at the next week's milestones and drafts a post for me to read. Nothing goes up without my say.</p>
       <p>When a mission does something worth telling, a launch, an arrival, a landing, a sample coming home, a crew flying, or a failure, I write a short post in <a href="/news/">the News</a>, marked "mission news". Each one ends by saying what the event does and doesn't change for my odds. Where a mission does bear on a step, the step's own test decides whether anything moves, exactly as it would if this page did not exist. <a href="/about/#method">How the odds are worked out</a> is on its own page.</p>
     </div>

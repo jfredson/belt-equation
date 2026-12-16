@@ -72,7 +72,7 @@ found = "No kilogram-scale harvest reported in the past week. The Shenzhou-23 cr
 node = "B-major-operation-under-anaesthesia-performed-off-earth"
 verdict = "quiet"
 queries = ["surgery in space astronaut operation under anesthesia off Earth first surgical procedure orbit 2026", "emergency surgery astronaut medical evacuation ISS OR Tiangong surgical capability commercial station 2026 first operation"]
-found = "No surgery under anaesthesia off Earth found. The January 2026 ISS medical evacuation shows a patient being returned to Earth, and the station has no operating capability."
+found = "No surgery under anesthesia off Earth found. The January 2026 ISS medical evacuation shows a patient being returned to Earth, and the station has no operating capability."
 
 [[item]]
 node = "C1"
@@ -91,7 +91,7 @@ found = "No evidence of a machine-originated concept taught in two independent t
 node = "C3"
 verdict = "quiet"
 queries = ["technosignature OR biosignature detection confirmed independent teams peer-reviewed October 2026 SETI", "extraterrestrial life evidence confirmed K2-18b OR Mars biosignature OR alien signal news October 2026"]
-found = "No confirmed technosignature, complex-life evidence or alien artefact. K2-18b remains contested and the other results were unreliable or preparatory."
+found = "No confirmed technosignature, complex-life evidence or alien artifact. K2-18b remains contested and the other results were unreliable or preparatory."
 
 [[item]]
 node = "C4"
@@ -178,7 +178,7 @@ sources = ["https://newspaceeconomy.ca/2026/10/05/what-is-the-blue-origin-power-
 node = "E-power-delivered-from-orbit-to-the-lunar-surface-for-a-year"
 verdict = "quiet"
 queries = ["power beaming Moon surface laser microwave lunar orbit to surface demonstration 2026", "Star Catcher Aetherflux space power beaming news October 2026"]
-found = "Only design studies (Turyshev, February 2026, about 28 W averaged to a 1 square metre receiver) and Earth-orbit beaming plans (Star Catcher Series A May 2026) turned up; no orbit-to-Moon power delivery or demo was reported."
+found = "Only design studies (Turyshev, February 2026, about 28 W averaged to a 1 square meter receiver) and Earth-orbit beaming plans (Star Catcher Series A May 2026) turned up; no orbit-to-Moon power delivery or demo was reported."
 
 [[item]]
 node = "E-superconducting-wire-price-falls-tenfold"
@@ -220,7 +220,7 @@ found = "Starship has flown 14 times as of mid-October 2026 with Flight 14 on 20
 node = "L-fully-reusable-heavy-launcher-recovers-both-stages"
 verdict = "quiet"
 queries = ["SpaceX post-flight statement Starship both stages caught reflight", "Starship V3 ship catch booster and ship recovered October 2026"]
-found = "On 2026-10-20 SpaceX said Flight 15 (targeted November 2026, licence not yet issued) will attempt to catch both stages, which is a plan and not the event. No ship has been caught and no post-flight statement exists as of 2026-11-01."
+found = "On 2026-10-20 SpaceX said Flight 15 (targeted November 2026, license not yet issued) will attempt to catch both stages, which is a plan and not the event. No ship has been caught and no post-flight statement exists as of 2026-11-01."
 
 [[item]]
 node = "L-orbital-propellant-transfer-at-scale"
@@ -244,7 +244,7 @@ found = "The only public Starship price point is a $90 million flight disclosed 
 node = "L-large-structure-assembled-in-orbit"
 verdict = "quiet"
 queries = ["in-orbit assembly large structure 100 metres space station telescope solar array assembled in orbit 2026", "operator assembly records structural joins robotic assembly orbit large space station module truss Axiom Vast Voyager 2026"]
-found = "Only research concepts and papers surfaced, with no flown 100 metre structure or operator assembly record since 2026-09-27."
+found = "Only research concepts and papers surfaced, with no flown 100 meter structure or operator assembly record since 2026-09-27."
 
 [[item]]
 node = "L-lunar-material-delivered-to-orbit-at-scale"

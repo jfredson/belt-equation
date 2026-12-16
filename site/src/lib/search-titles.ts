@@ -8,7 +8,7 @@
 
 export const SEARCH_TITLES: Record<string, { title: string; description?: string }> = {
   '/': {
-    title: 'When will humans colonise space? The odds in my lifetime',
+    title: 'When will humans colonize space? The odds in my lifetime',
   },
   '/tree/': {
     title: 'Space settlement milestones: what has to happen',
@@ -33,10 +33,10 @@ export const SEARCH_TITLES: Record<string, { title: string; description?: string
   // Launch
   '/tree/launch/L-fully-reusable-heavy-launcher-recovers-both-stages/': { title: 'Fully reusable rocket: recovering both Starship stages' },
   '/tree/launch/L-heavy-launcher-100-per-year/': { title: 'Starship launch rate: 100 orbital flights in a year' },
-  '/tree/launch/L-orbital-propellant-transfer-at-scale/': { title: 'Orbital refuelling: 100 tonnes of propellant transferred' },
+  '/tree/launch/L-orbital-propellant-transfer-at-scale/': { title: 'Orbital refueling: 100 tonnes of propellant transferred' },
   '/tree/launch/L-crew-lands-on-moon-in-reusable-lander/': { title: 'Reusable lunar lander: a crew lands on the Moon' },
   '/tree/launch/L-launch-price-below-200-dollars-per-kg/': { title: 'Launch cost per kg: below $200 to low Earth orbit' },
-  '/tree/launch/L-large-structure-assembled-in-orbit/': { title: 'In-space assembly: a 100-metre structure built in orbit' },
+  '/tree/launch/L-large-structure-assembled-in-orbit/': { title: 'In-space assembly: a 100-meter structure built in orbit' },
   '/tree/launch/L-lunar-material-delivered-to-orbit-at-scale/': { title: 'Lunar mining: 100 tonnes of Moon material to orbit' },
   '/tree/launch/L-off-earth-material-delivered-at-scale/': { title: 'Space mining: 100 tonnes a year from the Moon or asteroids' },
   '/tree/launch/L-asteroid-material-delivered-to-orbit-at-scale/': { title: 'Asteroid mining: 100 tonnes delivered to orbit in a year' },
@@ -65,6 +65,7 @@ export const SEARCH_TITLES: Record<string, { title: string; description?: string
   '/tree/drive/D-crew-round-trip-beyond-the-earth-moon-system/': { title: 'Crewed deep space mission beyond the Moon and back' },
   '/tree/drive/D-constant-acceleration-drive-demonstrated/': { title: 'Fast interplanetary engine: high thrust and exhaust speed' },
   '/tree/drive/D-permanent-crewed-site-beyond-the-earth-moon-system/': { title: 'Permanent crewed outpost beyond the Moon' },
+  '/tree/drive/D-crewed-site-in-the-asteroid-belt-or-beyond/': { title: 'Permanent crewed outpost in the asteroid belt or beyond' },
 
   // Biology
   '/tree/biology/B-mammal-born-and-weaned-in-partial-gravity/': { title: 'Reproduction in low gravity: a mammal born and weaned' },
@@ -77,7 +78,7 @@ export const SEARCH_TITLES: Record<string, { title: string; description?: string
   '/tree/biology/B-closed-loop-life-support-year-off-earth/': { title: 'Closed-loop life support: a year of food, water and air' },
   '/tree/biology/B-radiation-resistance-treatment-for-humans/': { title: 'A drug for space radiation resistance' },
   '/tree/biology/B-staple-crop-grown-from-seed-to-harvest-off-earth/': { title: 'Growing food in space: a staple crop from seed to harvest' },
-  '/tree/biology/B-major-operation-under-anaesthesia-performed-off-earth/': { title: 'Surgery in space: a major operation under anaesthesia' },
+  '/tree/biology/B-major-operation-under-anaesthesia-performed-off-earth/': { title: 'Surgery in space: a major operation under anesthesia' },
 
   // Motive
   '/tree/motive/M-paying-customer-for-work-done-in-orbit/': { title: 'In-space services: a paying customer for work in orbit' },
@@ -87,8 +88,8 @@ export const SEARCH_TITLES: Record<string, { title: string; description?: string
   '/tree/motive/M-commercial-insurance-written-on-a-private-lunar-asset/': { title: 'Space insurance: a private lunar asset insured' },
 
   // Regime
-  '/tree/regime/R-crewed-lunar-program-outlives-two-changes-of-president/': { title: 'Moon programme politics: surviving two changes of government' },
-  '/tree/regime/R-crewed-lunar-program-outlives-two-changes-of-backer/': { title: 'Moon programme funding: surviving two changes of backer' },
+  '/tree/regime/R-crewed-lunar-program-outlives-two-changes-of-president/': { title: 'Moon program politics: surviving two changes of government' },
+  '/tree/regime/R-crewed-lunar-program-outlives-two-changes-of-backer/': { title: 'Moon program funding: surviving two changes of backer' },
   '/tree/regime/R-space-funding-holds-through-a-recession/': { title: 'Space budgets in a recession: recovery within three years' },
   '/tree/regime/R-binding-ban-on-debris-creating-anti-satellite-tests/': { title: 'Anti-satellite test ban: a binding treaty among space powers' },
   '/tree/regime/R-off-earth-resource-rights-recognised-by-major-powers/': { title: 'Space mining rights: the Artemis Accords, the US and China' },

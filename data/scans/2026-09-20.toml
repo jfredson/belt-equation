@@ -88,7 +88,7 @@ found = "No kilowatt-scale orbit-to-ground power beam occurred in the window. On
 node = "M-commercial-insurance-written-on-a-private-lunar-asset"
 verdict = "quiet"
 queries = ["commercial insurance lunar asset premium million dollar 2026"]
-found = "No insurer or insured reported a lunar-asset policy in the window; industry coverage describes lunar programmes as a segment of the space insurance market where commercial cover still cannot be structured."
+found = "No insurer or insured reported a lunar-asset policy in the window; industry coverage describes lunar programs as a segment of the space insurance market where commercial cover still cannot be structured."
 
 [[item]]
 node = "W-dog-rapamycin-trial-reports-longer-life"

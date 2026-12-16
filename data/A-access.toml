@@ -211,25 +211,28 @@ rationale = "Resolves whenever either route does; certainty here means the numbe
 
 [[node]]
 id = "A-in-a-role-whose-holders-rotate-off-earth"
-name = "Holding a role whose holders go on off-Earth rotations"
+name = "I complete an off-Earth rotation in a role whose holders rotate off Earth"
 factor = "A"
 kind = "world"
 description = """
 The root of the branch and what the A2 tier requires on the personal side: being employed,
-or contracted, in a role from which people are sent off Earth for months at a time. It does
-not name the employer or the route, because the routes are what the choice points compare."""
+or contracted, in a role from which people are sent off Earth for months at a time, and going
+on such a rotation myself. It does not name the employer or the route, because the routes are
+what the choice points compare."""
 resolution = """
-Employment or contract in a role from which at least one holder has completed an off-Earth
-rotation of a month or more, as recorded by the employer."""
+I complete an off-Earth rotation of a month or more, in a role I hold by employment or
+contract, as recorded by the employer."""
 source = "The employer's record"
 horizon = "root"
 depends_on = ["A-working-in-or-for-the-off-earth-industry", "M-hundred-people-working-off-earth-for-pay"]
 status = "open"
 probability = { baseline = 0.4, moderate = 0.5, strong = 0.65, radical = 0.75, open = 0.8 }
-estimated_on = 2026-09-19
+estimated_on = 2026-12-13
 rationale = "Being in the industry when rotations exist is most of it; the rest is selection, age and timing, which the longer windows ease but do not remove. Personal, sketch-grade until I complete my current training (May 2027)."
 revisions = [
   { date = 2026-09-25, field = "rationale", old = "Wording that named my current career; withdrawn from public copy until May 2027 and kept in the repository's history", new = "Being in the industry when rotations exist is most of it; the rest is selection, age and timing, which the longer windows ease but do not remove. Personal, sketch-grade until I complete my current training (May 2027).", why = "Decided 2026-09-25 (definitions.md decision log): no public surface names my current career until I complete my training in May 2027. Same meaning; no probability or link moved." },
+  { date = 2026-12-13, field = "resolution", old = "Employment or contract in a role from which at least one holder has completed an off-Earth rotation of a month or more, as recorded by the employer.", new = "I complete an off-Earth rotation of a month or more, in a role I hold by employment or contract, as recorded by the employer.", why = "A correction: as written, someone else in the same role going up would have settled the step even if I never left Earth, which is not what the headline asks. The number was always estimated for my own rotation (its reason names selection, age and timing), so the meaning it was estimated for is unchanged. The name and description are reworded to match." },
+  { date = 2026-12-13, field = "probability", old = "0.4 / 0.5 / 0.65 / 0.75 / 0.8", new = "0.4 / 0.5 / 0.65 / 0.75 / 0.8 (re-estimated for the corrected wording, unchanged)", why = "Re-estimated for the corrected criterion, so the yearly score scores the number against the wording it was estimated for. Unchanged, because the number was already for my own rotation." },
 ]
 
 [[node]]
