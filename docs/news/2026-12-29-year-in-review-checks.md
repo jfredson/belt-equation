@@ -1,6 +1,6 @@
 # The year-end post for 2026: sources and checks
 
-The post: `site/src/content/news/2026-12-29-what-2026-did-to-my-odds-and-what-to-watch-in-2027.md`, kind
+The post: `site/src/content/news/2026-12-29-did-2026-make-it-likelier-that-people-will-work-in-the-asteroid-belt.md`, kind
 `year-in-review` (new; see below). Drafted 2026-11-15 by Claude, asked for by John the same day: an
 end-of-year post on each of the five trackers with the year's most important findings and the events to
 watch in 2027, published in the week of 2026-12-28. It is held: merging it deploys it, and its date is
@@ -304,3 +304,29 @@ against the tree as it stands after the change of 2026-12-13. Still held for 202
 
 `python3 scripts/export.py` OK; `python3 scripts/check_news.py` OK (7 posts); every `scripts/test_*.py`
 passes; `npm run build` in `site/` OK (108 pages); `python3 scripts/check_site.py` OK.
+
+### Retitled to ask about people in general (2026-12-16)
+
+John asked for the title to go through the title rules (`sentient-horizons/editorial/title-rules.md`)
+and to be "less about me and more about the average person / humanity's chances". He chose the title
+"SpaceX's Starship reached orbit and astronauts flew around the Moon. Did 2026 make it any likelier
+that people will work in the asteroid belt by 2071?". Earlier notes in this file that quote the old
+title describe the post as it was then.
+
+- The file name, the address and the share card's file name changed with the title, which the title
+  rules allow until a piece is published. Nothing links to the old address.
+- The summary, the opening and the first paragraph under "Where the chance stands" now lead with the
+  chance for the world: `data/headline.json`, tiers, T3, baseline, 0.005, which the home page shows as
+  0.5% beside the words "Human industry reaches beyond Earth and Mars, with or without me". John's own
+  number (A2, 0.0032) is given once as the second, smaller number, with the reason the site counts to
+  2071.
+- T3's test is its list in `data/tiers.toml`: a crewed site in the asteroid belt or farther out, fast
+  transit in routine use, an off-Earth product sold at a profit, and five more. "People living and
+  working in the asteroid belt" is the plain wording for it.
+- The history paragraph still follows the second number, because the story so far records the
+  headline (A2). The post says so. The world's figure on the saved runs was 0.00785 from 2026-10-02 and
+  0.005 from 2026-12-13; the post says only that it fell that day for the same reason, and gives no
+  earlier figure for it, because no public page shows one.
+- "Odds" is gone from the title and the post. The home page still says "These are my odds, in my
+  lifetime", which is John's to change.
+- Not yet done: a cold read of the whole post, and the share copy.
