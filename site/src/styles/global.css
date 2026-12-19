@@ -620,10 +620,10 @@ a.dim:hover { color: var(--accent); }
 .ptable .num-cell { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: 13px; white-space: nowrap; color: var(--text-soft); }
 .run-note { display: block; font-size: 12.5px; line-height: 1.5; color: var(--muted); margin-top: 5px; font-family: var(--serif); }
 
-/* ---- "since the last run", on the home page chain ---- */
-.link-move, .headline-move { font-family: var(--sans); font-size: 12px; color: var(--muted); display: inline-flex; align-items: center; gap: 5px; }
-.link-move.tone-up, .headline-move.tone-up { color: var(--ok); }
-.link-move.tone-down, .headline-move.tone-down { color: var(--no); }
+/* ---- "since the last run", under the home page headline (dropped from the seven link cards 2026-12-19) ---- */
+.headline-move { font-family: var(--sans); font-size: 12px; color: var(--muted); display: inline-flex; align-items: center; gap: 5px; }
+.headline-move.tone-up { color: var(--ok); }
+.headline-move.tone-down { color: var(--no); }
 .headline-move { font-size: 14px; margin: -8px 0 16px; }
 .headline-move a { color: inherit; }
 
