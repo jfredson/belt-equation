@@ -1,6 +1,6 @@
 # The year-end post for 2026: sources and checks
 
-The post: `site/src/content/news/2026-12-29-did-2026-make-it-likelier-that-people-will-work-in-the-asteroid-belt.md`, kind
+The post: `site/src/content/news/2026-12-29-spaceflight-in-2026-and-what-to-watch-in-2027.md`, kind
 `year-in-review` (new; see below). Drafted 2026-11-15 by Claude, asked for by John the same day: an
 end-of-year post on each of the five trackers with the year's most important findings and the events to
 watch in 2027, published in the week of 2026-12-28. It is held: merging it deploys it, and its date is
@@ -330,3 +330,30 @@ title describe the post as it was then.
 - "Odds" is gone from the title and the post. The home page still says "These are my odds, in my
   lifetime", which is John's to change.
 - Not yet done: a cold read of the whole post, and the share copy.
+
+## Made ready for John's read (2026-12-19)
+
+Revised against the cold reader's report of 2026-12-16
+(`timeassembler/docs/drafts/year-end-2026-share-kits/belt-equation-cold-read.md`), after main was merged in
+(the reader-information cleanup and the home card change of 2026-12-19). No source added or dropped.
+
+- **Title:** "The year in review: spaceflight in 2026, and what to watch in 2027" (title rule 8). File, address and
+  card renamed to fit; nothing had linked the old address.
+- **One description of what the 0.5 percent measures,** given once in the second paragraph from the Belt tier's
+  definition in `data/tiers.toml` (tens of thousands off Earth, a crewed site in the belt or farther out, transit
+  fast enough to work there, something made off Earth sold at a profit). The summary uses the same words.
+- **The history is now told in the world figure,** read from the saved runs in `data/snapshots/`: 0.61 percent on
+  2026-09-20 (`2026-09-20-step-27`), 0.785 on 2026-10-02 (`2026-10-02-estimates-ruled`) through 2026-11-15, 0.5 on
+  2026-12-13 (`2026-12-13-drift-review`). The personal figure's fall (0.47 to 0.32) is given beside it. The world
+  figure's fall on 2026-12-13 was not stated before; the cold reader could not find it.
+- **Explained:** how the chance is worked out (20,000 runs, `data/headline.json`), why 2071 (life expectancy, about 85,
+  from the home page), the booster and upper stage, why the seven links' figures do not multiply to the headline
+  (the world setting that makes events rise and fall together, described on the About page since 2026-12-13), and
+  that none of the 2027 missions is itself an event in the tree (no event in `data/*.toml` names any of them).
+- **Cut:** the paragraph counting 48 entries, 12 runs and 41 changes on reflection, the cold reader's first cut.
+- **Late news, 2026-12-19:** Starship Flight 16 is set for 2026-12-20, with backups on 12-21 and 12-22, and will try
+  to catch both halves. A success with SpaceX saying both can fly again would meet the event
+  `L-fully-reusable-heavy-launcher-recovers-both-stages`. The post should not go up before that flight; its Starship
+  bullet and the 2027 Starship item need rewriting from the result.
+- **Checks:** `npm run build` exited 0 (export, news check, build), `scripts/check_site.py` passed, all ten test
+  scripts passed. About 1,800 words of prose, up from about 1,640.
