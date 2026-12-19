@@ -1,6 +1,6 @@
 # The Vast Haven Station post: sources and checks
 
-The post: `site/src/content/news/2026-12-19-vast-proposes-haven-station-to-replace-the-space-station.md`, a
+The post: `site/src/content/news/2026-12-19-vast-wants-to-build-the-station-that-replaces-the-iss-one-module-at-a-time.md`, a
 mission news post on the Haven-1 mission record (`data/missions.toml`, id `haven-1`). Drafted 2026-12-19 at
 John's request ("I'd particularly like to cover the new Vast news"). Not yet published: merging it to `main`
 deploys it.
@@ -79,3 +79,5 @@ spelling, plain language, no betting language, and no mention of the tools used 
   announcement. The closed-loop life support step is linked for "regenerative life support is phased in over
   time". Haven-1's launch is now "the first three months of 2027", from Wikipedia. The Missions page note no
   longer mentions artificial gravity. Every link reopened; build and site check pass.
+
+- Address changed the same day, at John's word, to match the new title: the post is now at /news/2026-12-19-vast-wants-to-build-the-station-that-replaces-the-iss-one-module-at-a-time/, and the old address forwards to it (site/public/_redirects).
