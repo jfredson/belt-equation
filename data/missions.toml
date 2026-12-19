@@ -788,7 +788,7 @@ sources = [
 what = "Vast proposes Haven Station, a much larger station grown out of Haven-1, to NASA as the International Space Station's successor"
 when = "2026-12-15"
 state = "done"
-note = "NASA's call for proposals closed on 2026-12-14, and it plans to choose in spring 2027. The proposal does not mention artificial gravity."
+note = "NASA's call for proposals closed on 2026-12-14, and it plans to choose in spring 2027. Haven Station would be built from many copies of one module."
 sources = [
   { label = "Vast, proposal to NASA, 2026-12-15", url = "https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program" },
   { label = "NASA, the contract's page", url = "https://www.nasa.gov/johnson/jsc-procurement/cldc/" },

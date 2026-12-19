@@ -63,3 +63,19 @@ Every link in the post was opened on 2026-12-19 and answered; the Wikipedia page
 Neil Armstrong Test Facility under those exact names do not exist, so the facility links to NASA's own page
 and Prost to the ESA astronaut group article. The post was checked for a link beside every figure, American
 spelling, plain language, no betting language, and no mention of the tools used to make it.
+
+## Corrected and reworked, 2026-12-19
+
+- Correction, live the same day: the post said no crewed spinning spacecraft had ever flown. Gemini 11 did, in
+  1966, making about 0.00015 of Earth's gravity (Wikipedia, "Gemini 11" and "Artificial gravity", read
+  2026-12-19). Fixed with a dated note at the foot of the post. The spin-gravity step's own description
+  (`B-crewed-spin-gravity-demonstration`, "never flown with people") and the 2026-12-13 scan's wording carry the
+  same slip; they are left for John, since a step's description is part of the method.
+- Reworked at John's word ("I'm not sure that the lack of artificial gravity is the most interesting thing ...
+  it sounds kind of negative"): the post now leads with a station run as a business and with Vast's "one module,
+  built many times", and keeps artificial gravity as a thread to watch at the end. New source used: Vast's
+  "rest on a business that stands on its own", "Continuous production", "a station built by one team in one
+  place will cost less" and "NASA In Space Production Applications companies", all from the 2026-12-15
+  announcement. The closed-loop life support step is linked for "regenerative life support is phased in over
+  time". Haven-1's launch is now "the first three months of 2027", from Wikipedia. The Missions page note no
+  longer mentions artificial gravity. Every link reopened; build and site check pass.
