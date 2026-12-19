@@ -3,7 +3,7 @@ title: "Vast's proposal to replace the International Space Station makes no ment
 date: 2026-12-19
 kind: mission-news
 missions: [haven-1]
-summary: On December 15th, 2026, the private company Vast said it has proposed Haven Station to NASA as the successor to the International Space Station, a station built from many copies of one module and grown out of its small Haven-1 station, which is due to launch in 2027. NASA plans to choose in spring 2027. Vast was founded in 2022 to build spinning stations with artificial gravity, and its proposal does not mention it. No step on the tree moves.
+summary: On December 15th, 2026, the private company Vast said it has proposed Haven Station to NASA as the successor to the International Space Station, a station built from many copies of one module and grown out of its small Haven-1 station, which is due to launch in 2027. NASA plans to choose in spring 2027. Vast was founded in 2022 to build spinning stations with artificial gravity, and its proposal does not mention artificial gravity. No step on the tree moves.
 sources:
   - label: Vast's announcement of December 15th, 2026, "Vast Submits Proposal to NASA's Commercial LEO Destinations (CLD) Program"
     url: https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program
@@ -25,7 +25,7 @@ Vast's announcement describes Haven Station as [a station put together in orbit 
 
 ## Haven-1 comes first
 
-Vast's plan is to learn from small flights before building the large station. A test spacecraft, Haven Demo, [flew in November 2025 and was brought down on purpose in February 2026](https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program). Haven-1, a single module, is next, and it is [due to launch in 2027](https://en.wikipedia.org/wiki/Haven-1). Vast's announcement gives [its progress](https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program): the systems that handle waste, oxygen and cabin pressure are in place and ready to be tested together, and a third hull, built and pressure-tested in five months, is going to [NASA's Neil Armstrong Test Facility](https://www.nasa.gov/armstrong-test-facility/) in Ohio to be tested in conditions like those in space.
+Vast's plan is to learn from small flights before building the large station. A test spacecraft, Haven Demo, [flew in November 2025 and was brought down on purpose in February 2026](https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program). Haven-1, which Vast calls its [crewed space station pathfinder](https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program), the first small station that the bigger one builds on, is next, and it is [due to launch in 2027](https://en.wikipedia.org/wiki/Haven-1). Vast's announcement gives [its progress](https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program): the systems that handle waste, oxygen and cabin pressure are in place and ready to be tested together, and a third hull, built and pressure-tested in five months, is going to [NASA's Neil Armstrong Test Facility](https://www.nasa.gov/armstrong-test-facility/) in Ohio to be tested in conditions like those in space.
 
 Vast also says France and the [European Space Agency](https://www.esa.int/) have agreed to two missions with it, the first of them Haven-1's first crewed mission, on which the European reserve astronaut [Arnaud Prost](https://en.wikipedia.org/wiki/2022_European_Space_Agency_Astronaut_Group) is to fly. Before then, Vast is to run [a private astronaut mission to the International Space Station](https://en.wikipedia.org/wiki/Vast-PAM-1) that NASA awarded it, and two crews are to fly to Haven-1 on SpaceX's [Dragon](https://en.wikipedia.org/wiki/SpaceX_Dragon_2) spacecraft.
 
@@ -37,7 +37,7 @@ Haven Station, as Vast describes it in this proposal, is a laboratory for [micro
 
 That matters here because nobody yet knows whether people can live for years in the weak gravity of the Moon, Mars or an asteroid. One way around that question is a home that spins, and the tree has [a step for a crew living a month in a spinning spacecraft](/tree/biology/B-crewed-spin-gravity-demonstration/). No crewed spinning spacecraft has flown or has a flight date, and this proposal does not add one, so that step does not move.
 
-The proposal bears more on [the step for a hundred people living and working off Earth at the same time, for pay](/tree/motive/M-hundred-people-working-off-earth-for-pay/). That step needs many stations that people work on as a job, and a private station that NASA pays to use is one of them. But a proposal is not a station, and NASA has not chosen anyone, so that step does not move either.
+The proposal bears more on [the step for a hundred people living and working off Earth at the same time, for pay](/tree/motive/M-hundred-people-working-off-earth-for-pay/). That step needs many stations that people work on as a job, and a private station built with NASA's help could be one of them. But a proposal is not a station, and NASA has not chosen anyone, so that step does not move either.
 
 ## What to watch for
 
