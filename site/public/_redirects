@@ -22,3 +22,7 @@
 # start of the story part rather than on the entry.
 /story/  /about/#story  301
 /story   /about/#story  301
+
+# The Vast post was retitled on 2026-12-19, a few hours after it went up, and its address followed.
+/news/2026-12-19-vast-proposes-haven-station-to-replace-the-space-station/  /news/2026-12-19-vast-wants-to-build-the-station-that-replaces-the-iss-one-module-at-a-time/  301
+/news/2026-12-19-vast-proposes-haven-station-to-replace-the-space-station   /news/2026-12-19-vast-wants-to-build-the-station-that-replaces-the-iss-one-module-at-a-time/  301
