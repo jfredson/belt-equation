@@ -36,9 +36,24 @@ export const longDate = (iso: string): string => {
  * year-month-day, which is what makes them sortable and checkable; this is only how the page
  * reads them out.
  */
+// A pointer to one of the project's own files (docs/methodology.md, data/L-launch.toml) means
+// nothing to a reader and leads nowhere they can use. Added 2026-12-19, when John asked for the
+// site to carry information for the reader rather than the project's working notes: a bracketed
+// pointer is dropped, and a sentence that rests on one is dropped whole. The files keep them.
+const FILE_REF = /(?:\b(?:docs|data|scripts)\/[\w./-]+|\b[\w-]+\.(?:md|toml|py)\b)/;
+const withoutFileRefs = (text: string): string => {
+  if (!FILE_REF.test(text)) return text;
+  const unbracketed = text.replace(new RegExp(`\\s*\\([^()]*${FILE_REF.source}[^()]*\\)`, 'g'), '');
+  return unbracketed
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9"“])/)
+    .filter((sentence) => !FILE_REF.test(sentence))
+    .join(' ')
+    .trim();
+};
+
 export const proseDates = (text: string | null | undefined): string => {
   if (!text) return '';
-  return text.replace(
+  return withoutFileRefs(text).replace(
     /(^|[^\w/.-])(\d{4}-\d{2}-\d{2})(?![\w/-]|\.[A-Za-z])/g,
     (_m, before: string, iso: string) => before + longDate(iso),
   );

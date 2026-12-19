@@ -172,14 +172,9 @@ const inTheNews = await postsAbout(node.id); // rule 4.14: computed from the pos
                 </tbody>
               </table>
               <p style="font-size: 15px;">
-                This is what the site says in advance, before the thing happens. When it does, the
-                ledger entry that records it quotes this figure beside what actually followed, so a
-                reader can see whether the prediction held. Worked out at the run
-                {' '}<code>{latestRun?.key}</code> by holding this step at each outcome in turn and
-                playing the whole tree out again, {latestRun?.run.runs.toLocaleString()} times per
-                scenario. That is a throw of the dice, so a move smaller than about
-                {' '}{band(snapshots.noise?.[DEFAULT_SCENARIO])} is inside the noise rather than
-                a finding.
+                This is said in advance, before the event happens. When it does, the entry that records it
+                quotes this figure beside what actually followed, so a reader can see whether the prediction
+                held. Worked out on {latestRun ? longDate(latestRun.date) : ''}; <a href="/about/#method">how</a>.
               </p>
             </>
           ) : (
@@ -200,7 +195,7 @@ const inTheNews = await postsAbout(node.id); // rule 4.14: computed from the pos
             {mentions.map((e) => (
               <li>
                 <a class="wname" href={`/about/#${e.id}`}>{proseDates(e.title)}</a>
-                <span class="wworth">{e.date}</span>
+                <span class="wworth">{longDate(e.date)}</span>
                 <span class="wno">
                   {ledger.kinds.find((k) => k.key === e.kind)?.label ?? e.kind}
                   {e.checked_against.includes(node.id)
@@ -231,15 +226,15 @@ const inTheNews = await postsAbout(node.id); // rule 4.14: computed from the pos
         <>
           <h2>The last {lastChecks.length === 1 ? 'check' : `${lastChecks.length} checks`}</h2>
           <p style="font-size: 15px;">
-            Once a week the tree is read against the news, node by node, against the test above. Open a line to
-            see what that week held. Every check ever made on this node is on <a href="/radar/">the Radar page</a>.
+            Once a week each event in the tree is read against the news and the test above. Open a line to
+            see what that week held. Every check ever made on this event is on <a href="/radar/">the Radar page</a>.
           </p>
           <ul class="checks">
             {lastChecks.map((c) => (
               <li>
                 <details>
                   <summary>
-                    <span class="check-date">{c.date}</span>
+                    <span class="check-date">{longDate(c.date)}</span>
                     <span class={`badge v-${c.verdict}`}>{c.picked_up ? 'Ruled' : verdictLabel[c.verdict]}</span>
                     {c.test && <span class="badge v-test">Test record</span>}
                   </summary>
@@ -262,36 +257,22 @@ const inTheNews = await postsAbout(node.id); // rule 4.14: computed from the pos
         </>
       )}
 
-      {node.watch.length > 0 && (
-        <p class="dim" style="font-size: 14.5px;">
-          <strong>Extra search terms the weekly scan uses for this node:</strong> {node.watch.join(', ')}.
-        </p>
-      )}
-
       {node.revisions.length > 0 && (
         <>
-          <h2>Revisions</h2>
+          <details class="fold">
+          <summary><h2>Earlier versions of this estimate</h2></summary>
           <table class="ptable">
-            <thead><tr><th>Date</th><th>Field</th><th>From</th><th>To</th><th>Why</th></tr></thead>
+            <thead><tr><th>Date</th><th>What changed, and why</th></tr></thead>
             <tbody>
               {node.revisions.map((r) => (
                 <tr>
-                  <td class="dim">{r.date}</td>
-                  <td>{r.field}</td>
-                  <td class="dim">{typeof r.old === 'object' ? JSON.stringify(r.old) : String(r.old ?? '')}</td>
-                  <td>{typeof r.new === 'object' ? JSON.stringify(r.new) : String(r.new ?? '')}</td>
+                  <td class="dim" style="white-space: nowrap;">{longDate(r.date)}</td>
                   <td>{proseDates(r.why)}</td>
                 </tr>
               ))}
             </tbody>
           </table>
-        </>
-      )}
-
-      {node.notes && (
-        <>
-          <h2>Notes</h2>
-          <p set:html={inline(proseDates(node.notes))} />
+          </details>
         </>
       )}
       {node.verify.length > 0 && (
@@ -306,23 +287,10 @@ const inTheNews = await postsAbout(node.id); // rule 4.14: computed from the pos
         Think this estimate is wrong?
         <a href={disagree} rel="noopener">Here's how to tell me</a>, and
         <a href="/feedback/">what happens next</a>.
-        The record itself is <a href={recordUrl(node)} rel="noopener"><code>data/{node.file}</code></a> in the public repository.
       </p>
     </div>
 
     <aside class="record-aside">
-      <div class="rail">
-        <h4>The record</h4>
-        <dl>
-          <dt>Id</dt><dd><code>{node.id}</code></dd>
-          <dt>Link</dt><dd><a href={factor.path}>{factor.name}</a></dd>
-          <dt>Kind</dt><dd>{kindLabel[node.kind]}</dd>
-          <dt>Timing</dt><dd>{horizonLabel[node.horizon]}</dd>
-          <dt>Status</dt><dd>{statusLabel[node.status]}</dd>
-          {node.choice_group && <><dt>Fork</dt><dd>{node.choice_group}</dd></>}
-        </dl>
-      </div>
-
       <div class="rail">
         <h4>Depends on</h4>
         {node.depends_on.length === 0 && node.depends_on_any.length === 0 ? (

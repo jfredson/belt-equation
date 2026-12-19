@@ -2,6 +2,10 @@
 
 Every change to the tree, the definitions, or the headline numbers, with absolute dates. Newest first.
 
+## 2026-12-19
+
+- The site now carries information for the reader rather than the project's working notes (asked for by John). Removed from reader pages: the "since the last run" line on each of the seven home page cards and on each link page; the record box of ids and file names on every event page, its pointer to the data file, its working notes and its list of the weekly check's search terms; raw event ids under every step on the link pages; the run names (such as 2026-12-13-scan) wherever a date says the same thing; pointers to the project's own files inside quoted text, and any sentence that rested on one; the weekly check's search terms on the Radar page; and the home page's second status line, the formula line, the letter before each link name and the footer line about the run. On the link pages, "What would move this" now gives each event's yes and no figure plainly, with one sentence about the margin of error in place of a caveat on every row. The definition of the "lives off Earth" rung is reworded without the internal label A2; its meaning is unchanged. Chart dates no longer print on top of each other. No number moved.
+
 ## 2026-12-13
 
 - Weekly scan (scheduled task, 2026-12-13): 64 nodes read, 0 moved, 0 resolved, 0 flagged for John; record at data/scans/2026-12-13.toml. Monthly scope, every eligible step read. The death of Ethel Caterham, the world's oldest living person, on 2026-12-10 aged 117 was read against the step for a life past 122 and is in the ledger as a held-steady entry; no number moved. On the Missions page, Europa Clipper's Earth flyby of 2026-12-03 is marked done. 3 discoveries in the solar system: BepiColombo becomes the first mission with two spacecraft orbiting Mercury (ESA, 2026-12-09), a core piece of ATP and the phosphorus bonds of DNA and RNA found in asteroid Bennu's samples (NASA, 2026-12-11), and a never-before-seen filament at the edge of the heliosphere seen by IMAP (NASA, 2026-12-08).

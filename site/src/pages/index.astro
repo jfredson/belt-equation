@@ -121,28 +121,14 @@ const contact = factorByLetter('C');
         <p class={`headline-move tone-${direction(current.headlineMove).tone}`} data-bind-class="headlineMove">
           <span aria-hidden="true" data-bind="headlineArrow">{direction(current.headlineMove).arrow}</span>
           <span>
-            <span data-bind="headlineMove">{movePoints(current.headlineMove)}</span> since the last run of the tree, on {longDate(move.to_date)}.
+            <span data-bind="headlineMove">{movePoints(current.headlineMove)}</span> at the last update, on {longDate(move.to_date)}.
             {structuralMove
-              ? ' The tree itself changed between those two runs, so they are not measuring quite the same thing.'
+              ? ' The list of events itself changed at that update, so the two numbers do not measure quite the same thing.'
               : ''}
             {' '}<a href="/about/#story">See what changed{movedEntries ? ` (${movedEntries} entr${movedEntries === 1 ? 'y' : 'ies'})` : ''}</a>.
           </span>
         </p>
       )}
-      <p class="scan-strip">
-        <span class="strip-dot" aria-hidden="true"></span>
-        {latestScan ? (
-          <span>
-            Last checked {longDate(latestScan.date)}: {scanSummary(latestScan)}{loneMover ? <>: <a href={loneMover.path}>{loneMover.node_name}</a></> : ''}.
-            {' '}<a href="/radar/">See the week's reading</a>.
-            {latestScan.test && <span class="strip-test">This one is a hand-made test record; no real scan has run yet.</span>}
-          </span>
-        ) : (
-          <span>
-            No reading has run yet. <a href="/radar/">How the week's reading works</a>.
-          </span>
-        )}
-      </p>
       <div class="ctas">
         <a class="btn" href="#chain">Why so low?</a>
         <a class="btn ghost" href="#who">Who is asking</a>
@@ -153,7 +139,6 @@ const contact = factorByLetter('C');
     <div class="dial" id="dial">
       <div class="dial-head">
         <span class="dial-label">How long do I get?</span>
-        <span class="dial-hint">the W in the equation</span>
       </div>
       <div class="dial-row" role="group" aria-label="Choose how long I live">
         {scenarios.map((s) => (
@@ -237,7 +222,7 @@ const contact = factorByLetter('C');
         const pct = p === null ? 0 : Math.max(2, Math.round(p * 100));
         return (
           <a class="link" href={f?.path ?? '/tree/'} data-link={l.letter}>
-            <span class="link-top"><span class="link-num">{String(i + 1).padStart(2, '0')}</span><span class="link-letter">{l.letter} · {f?.name ?? ''}</span></span>
+            <span class="link-top"><span class="link-num">{String(i + 1).padStart(2, '0')}</span><span class="link-letter">{f?.name ?? ''}</span></span>
             <span class="link-title">{l.title}</span>
             <span class="link-sub">{l.sub}</span>
             <span class="link-foot">
@@ -258,17 +243,6 @@ const contact = factorByLetter('C');
       </p>
     </div>
 
-    <p class="equation-line" aria-label="The equation">
-      In the notation of the numbers page:
-      <span class="term">P</span><span class="op">=</span>
-      {equationFactors.map((f, i) => (
-        <>
-          <a class="term" href={f.path} title={f.name}>{f.letter}</a>
-          {i < equationFactors.length - 1 && <span class="op">×</span>}
-        </>
-      ))}
-      {contact && <a class="beside" href={contact.path}>with C beside it, never multiplied in</a>}
-    </p>
   </section>
 
   <section class="section moves">
@@ -288,10 +262,7 @@ const contact = factorByLetter('C');
   </section>
 
   <p class="dim home-meta">
-    {numbers.available
-      ? `Numbers from the run of ${longDate(numbers.computed_on)}, ${numbers.runs.toLocaleString()} play-throughs of the tree per scenario.${numbers.review_status ? ' ' + numbers.review_status : ''}`
-      : `The numbers wait on the first probabilities: ${numbers.reason}`}
-    <span class="sep">|</span><a href="/about/#method">How the numbers are computed</a><span class="sep">|</span><a href="/about/#story">What has changed</a>
+    <a href="/about/#method">How the numbers are computed</a><span class="sep">|</span><a href="/about/#story">What has changed</a>
   </p>
 
   <script type="application/json" id="home-scenarios" set:html={JSON.stringify({ scenarios, links: LINKS.map((l) => ({ letter: l.letter, short: l.short })) })}></script>
