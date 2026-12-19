@@ -95,7 +95,7 @@ requires = ["T3", "A-in-a-role-whose-holders-rotate-off-earth"]
 [[access_tier]]
 key = "A3"
 name = "Lives off Earth"
-definition = "Permanent residence at an off-world site. Reported beside the headline as the stretch. Requires A2 plus a site that accepts permanent residents; the choice to stay is a future choice point, not a world event."
+definition = "Permanent residence at an off-world site. Reported beside the headline as the stretch. It needs everything the rotation rung needs, plus a site that accepts permanent residents. Whether I would choose to stay is my own decision for later, not something that happens to the world."
 requires = ["A2", "R-off-earth-site-accepts-permanent-residents"]
 # Requiring A2 is a limit of the one route the access branch models (work a rotation, then stay), not
 # of what living off Earth means; moving straight to an off-Earth site is another route. Recorded in

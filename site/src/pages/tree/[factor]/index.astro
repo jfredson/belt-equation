@@ -1,4 +1,5 @@
 ---
+import { longDate } from '../../../lib/dates';
 import Base from '../../../layouts/Base.astro';
 import HistoryChart from '../../../components/HistoryChart.astro';
 import { proseDates } from '../../../lib/dates';
@@ -57,7 +58,7 @@ const nodeById = (id: string) => tree.nodes.find((n) => n.id === id)!;
       <p class="dim" style="font-size: 14px;">My whole timeline rests on this one. For the wider question of when medicine starts outrunning ageing, see <a href="https://outrunningageing.com" rel="noopener">Outrunning Ageing</a>.</p>
     )}
     <p class="dim" style="font-size: 14px;">
-      {nodes.length} events, {factor.with_probability} with a number{factor.resolved ? `, ${factor.resolved} already happened` : ''}.
+      {nodes.length} events{factor.resolved ? `, ${factor.resolved} already happened` : ''}.
       {isContact
         ? ` These ${countWord(nodes.length)} follow the same rules as every other event, but no milestone needs them and the headline number never multiplies them in.`
         : ' Listed by how soon they could be decided: the ones that could go either way by 2031 first, then the ones that take a decade or two, then the ones that play out over the whole window.'}
@@ -70,8 +71,8 @@ const nodeById = (id: string) => tree.nodes.find((n) => n.id === id)!;
         series={linkSeries}
         labels={Object.fromEntries(tree.scenarios.map((s) => [s.key, s.name.split(',')[0]]))}
         highlight={DEFAULT_SCENARIO}
-        title={`How often this link has held, run by run`}
-        caption={`This link holds when every one of the ${gateNodes.length} step${gateNodes.length === 1 ? '' : 's'} the headline needs from ${factor.name.toLowerCase()} holds in the same play-through. Drawn from the runs saved in the repository.${linkMove ? ` Since the last run: ${movePoints(linkMove[DEFAULT_SCENARIO])} by 2071.` : ''}`}
+        title={`How often this link has held, over time`}
+        caption={`This link holds when ${gateNodes.length === 1 ? 'the one step' : gateNodes.length === 2 ? 'both steps' : `all ${countWord(gateNodes.length)} steps`} the headline needs from ${factor.name.toLowerCase()} ${gateNodes.length === 1 ? 'happens' : 'happen together'}, in the same imagined future.`}
         height={200}
       />
     </section>
@@ -85,27 +86,18 @@ const nodeById = (id: string) => tree.nodes.find((n) => n.id === id)!;
     {watchRows.length > 0 ? (
       <>
         <p class="dim" style="font-size: 14.5px; margin-top: 0;">
-          The headline stands at {odds(headlineNow)} by 2071. If one of these settled tomorrow and
-          nothing else changed, the whole tree is played out again and the headline lands where the
-          figure says. This is the site saying in advance what a milestone is worth, before it
-          happens: when one of them lands, the entry that records it quotes what was predicted here.
-          {snapshots.noise && (
-            <> These come from playing the tree out {snapshots.latest?.run.runs.toLocaleString()} times
-            per scenario, which is a throw of the dice: anything smaller than about
-            {' '}{band(snapshots.noise[DEFAULT_SCENARIO])} is inside the
-            noise, so read the order rather than the last decimal.</>
-          )}
+          The headline stands at {odds(headlineNow)} by 2071. Each line says where it would land if
+          that one event settled tomorrow, yes or no, and nothing else changed. The figures come from
+          a simulation, so differences smaller than about {band(snapshots.noise?.[DEFAULT_SCENARIO])} are
+          within its own uncertainty. When one of these events does happen, the entry that records it
+          quotes the figure predicted here.
         </p>
         <ul class="watchlist">
           {watchRows.map(({ node, worth: w }) => (
             <li>
               <a class="wname" href={node.path}>{node.name}</a>
-              <span class="wworth">{worthOf(w!.if_yes[DEFAULT_SCENARIO], snapshots.noise?.[DEFAULT_SCENARIO])} if yes</span>
-              <span class="wno">
-                {odds(headlineNow)} today · {odds(w!.headline_if_yes[DEFAULT_SCENARIO])} if it happened ·
-                {' '}{odds(w!.headline_if_no[DEFAULT_SCENARIO])} if it turned out no
-                {' '}({worthOf(w!.if_no[DEFAULT_SCENARIO], snapshots.noise?.[DEFAULT_SCENARIO])})
-              </span>
+              <span class="wworth">{odds(w!.headline_if_yes[DEFAULT_SCENARIO])} if it happens</span>
+              <span class="wno">{odds(w!.headline_if_no[DEFAULT_SCENARIO])} if it never does</span>
             </li>
           ))}
         </ul>
@@ -140,7 +132,7 @@ const nodeById = (id: string) => tree.nodes.find((n) => n.id === id)!;
         {ledgerHere.map((e) => (
           <li>
             <a class="wname" href={`/about/#${e.id}`}>{proseDates(e.title)}</a>
-            <span class="wworth">{e.date}</span>
+            <span class="wworth">{longDate(e.date)}</span>
             <span class="wno">{ledger.kinds.find((k) => k.key === e.kind)?.label ?? e.kind}</span>
           </li>
         ))}
@@ -168,13 +160,12 @@ const nodeById = (id: string) => tree.nodes.find((n) => n.id === id)!;
                 <li style={`padding-left: ${r.depth * 18}px;`}>
                   <div>
                     <a class="nname" href={n.path}>{n.name}</a>
-                    <span class="nid">{n.id}</span>
-                  </div>
+                          </div>
                   <div class="nprob">
                     {n.status === 'resolved-yes'
                       ? <span>happened<small>{n.resolved_on ?? ''}</small></span>
                       : n.probability
-                        ? <span>{percent(n.probability[baseline.key])}<small>{baseline.key} scenario</small></span>
+                        ? <span>{percent(n.probability[baseline.key])}<small>by {baseline.window_year}</small></span>
                         : <span class="dim">no number yet</span>}
                   </div>
                 </li>
@@ -196,7 +187,6 @@ const nodeById = (id: string) => tree.nodes.find((n) => n.id === id)!;
         <li>
           <div>
             <a class="nname" href={n.path}>{n.name}</a>
-            <span class="nid">{n.id}</span>
           </div>
           <div class="nprob">
             {n.kind === 'choice'
@@ -206,7 +196,7 @@ const nodeById = (id: string) => tree.nodes.find((n) => n.id === id)!;
                 : n.status === 'resolved-no'
                   ? <span>did not happen<small>{n.resolved_on ?? ''}</small></span>
                   : n.probability
-                    ? <span>{percent(n.probability[baseline.key])}<small>{baseline.key} scenario, as of {n.estimated_on}</small></span>
+                    ? <span>{percent(n.probability[baseline.key])}<small>by {baseline.window_year}</small></span>
                     : <span class="dim">no number yet</span>}
           </div>
           <div class="chips">

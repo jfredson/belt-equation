@@ -8,6 +8,7 @@
 // they were taken in and the chart says so, because a chart that crushes both runs into one
 // column would hide the very thing it is there to show.
 import type { SnapshotPoint } from '../lib/tree';
+import { longDate } from '../lib/dates';
 
 interface Props {
   /** One line per key: the scenario key, or any other name. */
@@ -71,6 +72,29 @@ const lines = keys.map((k) => {
 const lead = lines.find((l) => l.lead) ?? lines[0];
 const rest = lines.filter((l) => l !== lead);
 const single = lead && lead.marks.length < 2;
+
+// Dates along the bottom, written as a reader says them ("Sep 19, 2026"), and thinned so that no
+// two sit closer than about a label's width: several updates in one week used to print on top of
+// each other (2026-12-19).
+const SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const shortDate = (iso: string) => {
+  const [y, m, d] = iso.split('-').map(Number);
+  return m ? `${SHORT[m - 1]} ${d}, ${y}` : iso;
+};
+const candidates = (byDate ? dates : runKeys).map((d, i) => ({
+  x: PAD.left + (xMax === xMin ? plotW / 2 : (((byDate ? day(d) : i) - xMin) / (xMax - xMin)) * plotW),
+  text: shortDate(byDate ? d : (series[keys[0]]?.find((p) => p.key === d)?.date ?? d)),
+}));
+const MIN_GAP = 110;
+const axisLabels: { x: number; text: string }[] = [];
+candidates.forEach((c, i) => {
+  const last = i === candidates.length - 1;
+  const prev = axisLabels[axisLabels.length - 1];
+  if (!prev || c.x - prev.x >= MIN_GAP) axisLabels.push(c);
+  else if (last && axisLabels.length > 1) axisLabels[axisLabels.length - 1] = c;
+  else if (last) axisLabels.push(c);
+});
+if (axisLabels.length === 2 && axisLabels[1].x - axisLabels[0].x < MIN_GAP) axisLabels.pop();
 ---
 
 <figure class="chart">
@@ -103,7 +127,7 @@ const single = lead && lead.marks.length < 2;
             const dot = (
               <>
                 <circle class="chart-dot" cx={m.cx} cy={m.cy} r={l.marks.length < 2 ? 5 : 4} />
-                <title>{`${m.date}, run ${m.key}: ${(m.value * 100).toFixed(m.value < 0.1 ? 1 : 0)}%`}</title>
+                <title>{`${longDate(m.date)}: ${(m.value * 100).toFixed(m.value < 0.1 ? 1 : 0)}%`}</title>
               </>
             );
             return href ? <a href={href} class="chart-mark">{dot}</a> : <g class="chart-mark">{dot}</g>;
@@ -111,11 +135,9 @@ const single = lead && lead.marks.length < 2;
         </g>
       ))}
 
-      {(byDate ? dates : runKeys).map((d, i) => {
-        const x = PAD.left + (xMax === xMin ? plotW / 2 : ((byDate ? day(d) : i) - xMin) / (xMax - xMin) * plotW);
-        const text = byDate ? d : (series[keys[0]].find((p) => p.key === d)?.date ?? d);
-        return <text class="chart-axis" x={x} y={H - 12} text-anchor="middle">{text}</text>;
-      })}
+      {axisLabels.map((t, i) => (
+        <text class="chart-axis" x={t.x} y={H - 12} text-anchor={i === 0 ? 'start' : i === axisLabels.length - 1 ? 'end' : 'middle'}>{t.text}</text>
+      ))}
     </svg>
   )}
 

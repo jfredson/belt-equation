@@ -25,7 +25,7 @@ const found = scans.discoveries.slice(0, FOUND_SHOWN);
 const lastPass = scans.last_discovery_pass;
 
 const description = latestScan
-  ? `The Belt Equation's weekly scan: ${scanSummary(latestScan)} on ${longDate(latestScan.date)}. Every node checked, what was searched, what was found, and the verdict.`
+  ? `The Belt Equation's weekly scan: ${scanSummary(latestScan)} on ${longDate(latestScan.date)}. Every event checked, what was found, and the verdict.`
   : "The Belt Equation's weekly scan of the tree against the news. The first scan has not run yet.";
 ---
 
@@ -35,15 +35,14 @@ const description = latestScan
     <h1>Sixty tests, checked against the news every Sunday</h1>
     {latestScan && <p class="reading-count-line">Latest scan, <a href="#latest-scan">{longDate(latestScan.date)}</a>: {scanCountLine(latestScan)}</p>}
     <p class="lede">
-      Every node in the tree carries a test that says exactly what would count as it having happened. Once a
-      week a fresh session searches for what the world did against each of those tests and writes down what it
-      found, whether or not anything moved.
+      Every event in the tree carries a test that says exactly what would count as it having happened. Once a
+      week the news is searched against each of those tests, and what turned up is written down here, whether
+      or not anything moved.
     </p>
     <p class="dim" style="font-size: 14px;">
-      The scan may change a number by a small amount with a public source behind it, and may mark a node as
-      having happened when two independent records agree. Anything beyond that, it leaves for me and says so.
-      Each record is a file in the repository, written once and never edited; the site refuses to build if one
-      of them does not add up.
+      The weekly check may change a number by a small amount with a public source behind it, and may mark an
+      event as having happened when two independent records agree. Anything beyond that waits for me, and the
+      check says so. Each week's record is kept as it was written and never edited afterward.
     </p>
   </section>
 
@@ -54,7 +53,7 @@ const description = latestScan
         <span>sources last read {longDate(lastPass.date)}</span>
       </div>
       <p class="dim" style="font-size: 14px;">
-        Since 27 October 2026 the scan also reads a fixed list of {lastPass.sources} primary sources (the Minor Planet
+        Since October 27th, 2026, the weekly check also reads a fixed list of {lastPass.sources} primary sources (the Minor Planet
         Center, the observatories, the space agencies, the week's planetary science papers) for discoveries and
         firsts in our own solar system: a new body, a first image, a first measurement, a mission arriving
         somewhere. None of it moves a number. Each find is written down here, and the ones worth a story get a
@@ -77,16 +76,13 @@ const description = latestScan
                   ? <>Touches <a href={d.node.path}>{d.node.name}</a>.</>
                   : <span class="dim">Touches no step of the tree.</span>}
               </p>
-              <span class="dim found-meta">
-                {d.via ? `Surfaced by ${d.via}; ` : ''}from the pass of {longDate(d.scan_date)}, record <code>data/scans/{d.scan_file}</code>{d.test ? ', a test record' : ''}.
-              </span>
             </li>
           ))}
         </ul>
       )}
       {scans.counts.discoveries > FOUND_SHOWN && (
         <p class="dim" style="font-size: 14px;">
-          The newest {FOUND_SHOWN} of {scans.counts.discoveries}; the rest are in the records under <code>data/scans/</code>.
+          The newest {FOUND_SHOWN} of {scans.counts.discoveries}.
         </p>
       )}
     </section>
@@ -98,7 +94,6 @@ const description = latestScan
         <h3>No scan yet</h3>
         <p>
           The first weekly scan has not run. When it does, this page fills with what it read and what it found.
-          The procedure it follows is in the repository, at <code>docs/scan-procedure.md</code>.
         </p>
       </div>
     </section>
@@ -115,7 +110,7 @@ const description = latestScan
         <div class="callout test-callout">
           <h3>This is a test record, not a real scan</h3>
           <p>
-            Nothing in it happened. It was written by hand so that this page, the home page and the node pages
+            Nothing in it happened. It was written by hand so that this page, the home page and the event pages
             had something to show before the first real scan ran. No number in the tree was changed on the
             strength of it, and every source it lists is an example address that goes nowhere.
           </p>
@@ -126,11 +121,9 @@ const description = latestScan
         <div class="scan-facts">
           <p class="scan-line">{scanSummary(latestScan)}.</p>
           <p class="dim scan-meta">
-            {latestScan.searches} searches across {latestScan.nodes_checked} node{latestScan.nodes_checked === 1 ? '' : 's'},
-            read against the tree as it stood that day (<a href={`https://github.com/jfredson/belt-equation/tree/${latestScan.commit_before}`} rel="noopener">this version</a>). The run finished {ranAtLabel(latestScan)}.
-            The record is <code>data/scans/{latestScan.file}</code>.
+            {latestScan.searches} searches across {latestScan.nodes_checked} event{latestScan.nodes_checked === 1 ? '' : 's'}.
           </p>
-          <p class="reading-tally">Checks marked Nothing new start closed; open one to see the full note, its searches and its sources.</p>
+          <p class="reading-tally">Checks marked Nothing new start closed; open one to see the full note and its sources.</p>
         </div>
       </div>
 
@@ -139,7 +132,7 @@ const description = latestScan
           <h3>Waiting on me</h3>
           <p class="dim">
             {plainCount(waiting.length)} thing{waiting.length === 1 ? '' : 's'} the scan found and was not allowed to act on by
-            itself. Each stays on this list until a later scan checks that node again, or a ledger entry picks it up.
+            itself. Each stays on this list until a later scan checks that event again, or I settle it.
           </p>
           <ul class="waiting-list">
             {waiting.map((w) => (
@@ -175,7 +168,7 @@ const description = latestScan
       {older.map((scan) => (
         <details class="old-scan">
           <summary>
-            <span class="old-date">{scan.date}</span>
+            <span class="old-date">{longDate(scan.date)}</span>
             <span class="old-sum">{scanSummary(scan)}</span>
             {scan.test && <span class="badge v-test">Test record</span>}
           </summary>
@@ -188,7 +181,7 @@ const description = latestScan
   <p class="dim home-meta">
     {readings.length === 0
       ? 'No scan has run yet.'
-      : `${readings.length} scan${readings.length === 1 ? '' : 's'} on the record, ${scans.counts.items} node check${scans.counts.items === 1 ? '' : 's'} in all${scans.counts.test_scans ? `, ${scans.counts.test_scans} of them a hand-made test record` : ''}${scans.counts.discoveries ? `, ${scans.counts.discoveries} ${scans.counts.discoveries === 1 ? 'discovery' : 'discoveries'} in the solar system` : ''}.`}
+      : `${readings.length} scan${readings.length === 1 ? '' : 's'} on the record, ${scans.counts.items} event check${scans.counts.items === 1 ? '' : 's'} in all${scans.counts.test_scans ? `, ${scans.counts.test_scans} of them a hand-made test record` : ''}${scans.counts.discoveries ? `, ${scans.counts.discoveries} ${scans.counts.discoveries === 1 ? 'discovery' : 'discoveries'} in the solar system` : ''}.`}
     <span class="sep">|</span><a href="/tree/">The tree</a><span class="sep">|</span><a href="/about/#story">What has changed</a>
   </p>
 </Base>

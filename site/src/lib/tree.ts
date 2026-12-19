@@ -443,7 +443,7 @@ export function movePoints(delta: number | null | undefined, places = 1): string
  *  too small to tell rather than rounded to "unchanged", which would claim more than is known. */
 export function worthOf(delta: number | null | undefined, noise: number | null | undefined): string {
   if (delta === null || delta === undefined) return 'not yet worked out';
-  if (Math.abs(delta) <= (noise ?? 0)) return 'too small to tell apart from chance';
+  if (Math.abs(delta) <= (noise ?? 0)) return 'within the margin of error';
   return movePoints(delta);
 }
 

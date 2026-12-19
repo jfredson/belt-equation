@@ -9,6 +9,15 @@
 import { datedPosts, postPath } from '../lib/news';
 import HistoryChart from './HistoryChart.astro';
 import { longDate, proseDates } from '../lib/dates';
+// A run's saved name (2026-12-13-scan) said as a reader would: its date, and what kind of update it was.
+const runDay = (key: string | null | undefined) => (key && /^\d{4}-\d{2}-\d{2}/.test(key) ? longDate(key.slice(0, 10)) : '');
+const runKind = (key: string) => {
+  const rest = key.slice(11);
+  if (rest === 'scan') return 'weekly check';
+  if (rest === 'first-run') return 'first calculation';
+  if (rest === 'second-run') return 'second calculation';
+  return 'revised estimates';
+};
 import {
   tree, ledger, snapshots, odds, movePoints, direction, band,
   linkShort, factorByLetter, DEFAULT_SCENARIO,
@@ -167,7 +176,7 @@ const totalEntries = ledger.count;
                 <p class="dim"><strong>It happened on:</strong> {longDate(e.occurred_on)}. Written into this record on {longDate(e.date)}.</p>
               )}
               {e.source && <p class="dim"><strong>Settled by:</strong> {proseDates(e.source)}</p>}
-              <p class="dim">It landed in the run <code>{e.snapshot}</code>.</p>
+              {e.snapshot && <p class="dim">It entered the numbers in the update of {runDay(e.snapshot)}.</p>}
 
               {e.node_changes.length > 0 && (
                 <table class="ptable">
@@ -212,7 +221,9 @@ const totalEntries = ledger.count;
                     which is the whole of what it did to the number.
                   </p>
                 ) : e.attributed ? (
-                  <p>{proseDates(e.not_separable_why)}</p>
+                  <p>{e.not_separable_why.startsWith('This entry cannot be undone from the record:')
+                    ? 'This entry names events, but it did not change the number on any of them, so it has no effect of its own to separate out.'
+                    : proseDates(e.not_separable_why)}</p>
                 ) : (
                   <p class="dim">
                     Not yet worked out. The run this entry landed in has not had its attribution
@@ -227,7 +238,7 @@ const totalEntries = ledger.count;
                   <p>
                     Before it happened, the site said in advance what it would be worth:
                     {' '}<span data-watch={e.id}>{movePoints(e.watch.predicted?.[DEFAULT_SCENARIO])}</span> on
-                    the headline, recorded at the run <code>{e.watch.predicted_at}</code>.
+                    the headline, as worked out on {runDay(e.watch.predicted_at)}.
                     {e.watch.path && <> The step it belongs to is <a href={e.watch.path}>{e.watch.name}</a>.</>}
                   </p>
                 </div>
@@ -295,23 +306,23 @@ const totalEntries = ledger.count;
   <section class="section narrow-wide" id="runs">
     <div class="shead">
       <h2>Run by run</h2>
-      <span>what each play-through of the tree moved in total</span>
+      <span>how far each update moved the headline in total</span>
     </div>
     <p class="dim" style="font-size: 14.5px;">
-      Contributions do not add up to a run's whole move, and the difference is shown rather than
-      hidden. Changes made in the same run interact with each other, and some changes (a
+      Contributions do not add up to an update's whole move, and the difference is shown rather than
+      hidden. Changes made in the same update interact with each other, and some changes (a
       requirement moved between tiers, a change to how the tree is played out) cannot be undone
       one at a time. What is left over is the honest remainder.
     </p>
     <table class="ptable">
       <thead>
-        <tr><th>Run</th><th>The whole run moved</th><th>Pinned on entries</th><th>Left over</th></tr>
+        <tr><th>Update</th><th>The whole update moved</th><th>Pinned on entries</th><th>Left over</th></tr>
       </thead>
       <tbody>
         {ledger.runs.map((r) => (
           <tr>
             <td>
-              <code>{r.key}</code>
+              {runDay(r.key)}<span class="dim">, {runKind(r.key)}</span>
               {structuralRuns.has(r.key) && <span class="chip" style="margin-left: 8px;">the tree itself changed</span>}
             </td>
             <td class="num-cell" data-run-total={r.key}>{r.total_move ? movePoints(r.total_move[DEFAULT_SCENARIO]) : 'the first run'}</td>
@@ -328,8 +339,8 @@ const totalEntries = ledger.count;
       </p>
     )}
     <p class="dim" style="font-size: 14px;">
-      Each run is saved whole in the public repository, under <code>data/snapshots/</code>, so
-      any figure on this page can be checked against the run that produced it.
+      Each update is saved whole in the <a href="https://github.com/jfredson/belt-equation" rel="noopener">public record of the project</a>, so
+      any figure on this page can be checked against the calculation that produced it.
     </p>
   </section>
 
