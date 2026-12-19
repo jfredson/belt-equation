@@ -35,10 +35,12 @@ Vast began with a larger aim. Its [founding announcement in September 2022](http
 
 Haven Station, as Vast describes it in this proposal, is a laboratory for [microgravity science](https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program), the research done in weightlessness that NASA carries out on the International Space Station today. The announcement does not mention artificial gravity at all, so it says nothing either way about whether Vast still means to build it later.
 
-That matters here because nobody yet knows whether people can live for years in the weak gravity of the Moon, Mars or an asteroid. One way around that question is a home that spins, and the tree has [a step for a crew living a month in a spinning spacecraft](/tree/biology/B-crewed-spin-gravity-demonstration/). No crewed spinning spacecraft has flown or has a flight date, and this proposal does not add one, so that step does not move.
+That matters here because nobody yet knows whether people can live for years in the weak gravity of the Moon, Mars or an asteroid. One way around that question is a home that spins, and the tree has [a step for a crew living a month in a spinning spacecraft](/tree/biology/B-crewed-spin-gravity-demonstration/). Only one crew has ever spun a spacecraft to make gravity: on [Gemini 11 in 1966](https://en.wikipedia.org/wiki/Gemini_11), two astronauts spun their capsule and a rocket stage tied to it by a tether, and made [about 0.00015 of Earth's gravity](https://en.wikipedia.org/wiki/Artificial_gravity), far short of the sixth the step asks for. This proposal does not add a spinning spacecraft, so that step does not move.
 
 The proposal bears more on [the step for a hundred people living and working off Earth at the same time, for pay](/tree/motive/M-hundred-people-working-off-earth-for-pay/). That step needs many stations that people work on as a job, and a private station built with NASA's help could be one of them. But a proposal is not a station, and NASA has not chosen anyone, so that step does not move either.
 
 ## What to watch for
 
 NASA's choice, [planned for spring 2027](https://www.nasa.gov/johnson/jsc-procurement/cldc/), and [Haven-1's launch](https://en.wikipedia.org/wiki/Haven-1), also due in 2027. The [Missions page](/missions/#haven-1) follows both.
+
+*Corrected December 19th, 2026:* I first wrote here that no crewed spinning spacecraft had ever flown. [Gemini 11](https://en.wikipedia.org/wiki/Gemini_11) did, in 1966, though the gravity it made was tiny.
