@@ -88,7 +88,7 @@ const contact = tree.factors.find((f) => f.letter === 'C');
           <span class="fletter">{f.letter}</span>
           <h3>{f.name}</h3>
           <p>{f.meaning}</p>
-          <p class="fcount">{f.node_count} events · {f.with_probability} with a number{f.resolved ? ` · ${f.resolved} already happened` : ''}</p>
+          <p class="fcount">{f.node_count} events{f.resolved ? ` · ${f.resolved} already happened` : ''}</p>
         </a>
       ))}
       {contact && (
@@ -96,7 +96,7 @@ const contact = tree.factors.find((f) => f.letter === 'C');
           <span class="fletter">Beside the chain</span>
           <h3>{contact.name}</h3>
           <p>{contact.meaning}</p>
-          <p class="fcount">{contact.node_count} events · {contact.with_probability} with a number · never multiplied in</p>
+          <p class="fcount">{contact.node_count} events · never multiplied in</p>
         </a>
       )}
     </div>

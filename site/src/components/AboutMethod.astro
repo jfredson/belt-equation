@@ -59,11 +59,10 @@ const REPO = 'https://github.com/jfredson/belt-equation/blob/main';
       them.
     </p>
     <table class="ptable">
-      <thead><tr><th>Key</th><th>Scenario</th><th>Window closes</th></tr></thead>
+      <thead><tr><th>Scenario</th><th>Window closes</th></tr></thead>
       <tbody>
         {tree.scenarios.map((s) => (
           <tr>
-            <td><code>{s.key}</code></td>
             <td>{s.name}</td>
             <td>{scenarioWindow(s)}</td>
           </tr>

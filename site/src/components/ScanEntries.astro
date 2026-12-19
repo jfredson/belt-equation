@@ -27,8 +27,8 @@ const groups: { letter: string; link: string; name: string; path: string; items:
 {groups.map((g) => (
   <div class="link-group">
     <div class="link-head">
-      <h3><span class="dim">Category: </span>{g.link}</h3>
-      <span class="dim"><a href={g.path}>{g.letter}, {g.name}</a> · {g.items.length} event{g.items.length === 1 ? '' : 's'} read</span>
+      <h3>{g.link}</h3>
+      <span class="dim"><a href={g.path}>{g.name}</a> · {g.items.length} event{g.items.length === 1 ? '' : 's'} read</span>
     </div>
     <div class="reading-rows">
       {g.items.map((item) => {
@@ -50,18 +50,12 @@ const groups: { letter: string; link: string; name: string; path: string; items:
               {item.for_john && <p class="card-john"><strong>For me:</strong>{' '}{proseDates(item.for_john)}</p>}
               {item.picked_up && <p class="card-john dim">Taken off my list on {longDate(item.picked_up.on)}, by {item.picked_up.how}.</p>}
               {post && <p class="card-john">In the news: <a href={postPath(post)}>{post.data.title}</a>.</p>}
-              {item.ledger && (
-                item.ledger.path
-                  ? <p class="row-link"><a href={item.ledger.path}>The ledger entry for this</a></p>
-                  : <p class="row-link dim">Ledger entry <code>{item.ledger.id}</code>, not written yet</p>
+              {item.ledger?.path && <p class="row-link"><a href={item.ledger.path}>The change this led to</a></p>}
+              {item.sources.length > 0 && (
+                <p class="row-link dim">Sources: {item.sources.map((s, i) => (
+                  <>{i > 0 ? ', ' : ''}<a href={s} rel="noopener nofollow">{(() => { try { return new URL(s).hostname.replace(/^www\./, ''); } catch { return 'source'; } })()}</a></>
+                ))}</p>
               )}
-              <div class="row-searches">
-                <p>{item.queries.length} search{item.queries.length === 1 ? '' : 'es'}{item.sources.length > 0 ? `, ${item.sources.length} source${item.sources.length === 1 ? '' : 's'}` : ''}:</p>
-                <ul>
-                  {item.queries.map((q) => <li>{q}</li>)}
-                  {item.sources.map((s) => <li><a href={s} rel="noopener nofollow">{s}</a></li>)}
-                </ul>
-              </div>
               <p class="row-link"><a href={item.path}>Go to the event's page</a></p>
             </div>
           </details>
