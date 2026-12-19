@@ -81,3 +81,9 @@ spelling, plain language, no betting language, and no mention of the tools used 
   longer mentions artificial gravity. Every link reopened; build and site check pass.
 
 - Address changed the same day, at John's word, to match the new title: the post is now at /news/2026-12-19-vast-wants-to-build-the-station-that-replaces-the-iss-one-module-at-a-time/, and the old address forwards to it (site/public/_redirects).
+- Added the same day, at John's word: Vast's Haven-1 page (https://www.vastspace.com/haven-1, read 2026-12-19)
+  says Haven-1 will be in orbit for three years with four crewed missions, "and we will be testing the
+  capabilities of artificial gravity in between these missions." Older weekly readings (2026-10-04 to
+  2026-11-01) recorded Vast giving a spinning station as a goal for the 2030s, once 2035; no page Vast
+  serves today says so (its home, Roadmap, Haven-1 and Haven Station pages were read), so the post does not
+  use it.
