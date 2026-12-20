@@ -25,7 +25,7 @@
 # him to change; `why_draft = true` until he has. The mark is private: the page stopped showing it on
 # 2026-10-27 (John: a note addressed to him must never be on the public site).
 
-checked = "2026-12-13"
+checked = "2026-12-19"
 
 # ---------------------------------------------------------------- the Moon
 
@@ -758,7 +758,7 @@ why_draft = true
 steps = []
 step_note = "Not directly. The nearest step is a hundred people living and working off Earth at once, for pay, which needs many stations like it."
 step_near = "M-hundred-people-working-off-earth-for-pay"
-checked = "2026-12-13"
+checked = "2026-12-19"
 
 [[mission.milestone]]
 what = "Launches"
@@ -782,6 +782,16 @@ note = "Vast describes a two-week stay; Wikipedia says up to thirty days."
 sources = [
   { label = "Wikipedia, Vast-1", url = "https://en.wikipedia.org/wiki/Vast-1" },
   { label = "Vast, Haven-1", url = "https://www.vastspace.com/haven-1" },
+]
+
+[[mission.milestone]]
+what = "Vast proposes Haven Station, a much larger station grown out of Haven-1, to NASA as the International Space Station's successor"
+when = "2026-12-15"
+state = "done"
+note = "NASA's call for proposals closed on 2026-12-14, and it plans to choose in spring 2027. Haven Station would be built from many copies of one module."
+sources = [
+  { label = "Vast, proposal to NASA, 2026-12-15", url = "https://www.vastspace.com/updates/vast-submits-proposal-to-nasas-commercial-leo-destinations-cld-program" },
+  { label = "NASA, the contract's page", url = "https://www.nasa.gov/johnson/jsc-procurement/cldc/" },
 ]
 
 # ---------------------------------------------------------------- next in line, and left out

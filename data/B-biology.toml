@@ -94,8 +94,9 @@ name = "A crew lives for a month in a spinning spacecraft that produces artifici
 factor = "B"
 kind = "world"
 description = """
-Artificial gravity by spinning has been proposed since the 1950s and never flown with people.
-A month-long crewed demonstration at any useful gravity level settles the practical questions
+Artificial gravity by spinning has been proposed since the 1950s and tried with people only once:
+on Gemini 11 in 1966, two astronauts spun their capsule and a rocket stage tied to it by a tether
+and made about 0.00015 of Earth's gravity, far too little to live in. A month-long crewed demonstration at any useful gravity level settles the practical questions
 (motion sickness, docking, structural behavior) that keep it a paper idea, and is the first
 step on the habitat route that sidesteps the partial-gravity question entirely."""
 resolution = """
@@ -110,9 +111,11 @@ depends_on = []
 status = "open"
 probability = { baseline = 0.7, moderate = 0.75, strong = 0.8, radical = 0.9, open = 0.92 }
 estimated_on = 2026-09-08
-rationale = "Proposed since the 1950s, never flown, but private station builders now plan it and the engineering is modest; the risk is that nobody funds a month-long test when partial gravity on the Moon is available instead."
+rationale = "Proposed since the 1950s and tried with people only once, briefly and at a tiny fraction of Earth's gravity (Gemini 11, 1966), but private station builders now plan it and the engineering is modest; the risk is that nobody funds a month-long test when partial gravity on the Moon is available instead."
 revisions = [
   { date = 2026-09-19, field = "resolution", old = "people aboard, any rotation rate, no health report", new = "the crew living in the rotating section throughout, at a reported rotation rate of 6 revolutions per minute or less, with crew health reported by the operator", why = "Step 27 outside-model review, items 6 and 41 (docs/reviews/2026-09-19-rulings.md): the demonstration has to prove people can live there, not only that the structure spins, and a station with a spinning module the crew visits would otherwise have counted; 6 rpm is the upper end of what the adaptation literature treats as tolerable. Decided 2026-09-19." },
+  { date = 2026-12-19, field = "description", old = "proposed since the 1950s and never flown with people", new = "proposed since the 1950s and tried with people only once, on Gemini 11 in 1966, at about 0.00015 of Earth's gravity", why = "Correction of fact: Gemini 11 spun with its crew in 1966 and made about 0.00015 g (Wikipedia, 'Gemini 11' and 'Artificial gravity', read 2026-12-19); found while correcting the same slip in a news post the same day. Words only: criterion and probabilities unchanged." },
+  { date = 2026-12-19, field = "rationale", old = "Proposed since the 1950s, never flown", new = "Proposed since the 1950s and tried with people only once, briefly and at a tiny fraction of Earth's gravity (Gemini 11, 1966)", why = "Correction of fact: Gemini 11 spun with its crew in 1966 and made about 0.00015 g (Wikipedia, 'Gemini 11' and 'Artificial gravity', read 2026-12-19); found while correcting the same slip in a news post the same day. Words only: criterion and probabilities unchanged." },
 ]
 
 [[node]]
