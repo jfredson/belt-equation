@@ -357,3 +357,257 @@ Revised against the cold reader's report of 2026-12-16
   bullet and the 2027 Starship item need rewriting from the result.
 - **Checks:** `npm run build` exited 0 (export, news check, build), `scripts/check_site.py` passed, all ten test
   scripts passed. About 1,800 words of prose, up from about 1,640.
+
+
+## Refresh of 2026-12-20
+
+`origin/main` was merged into this branch first (16 commits: the Vast post and its fixes, the
+spin-gravity step's Gemini 11 correction, the held-news folder; no conflicts). The post is still dated
+2026-12-29 and held. Starship Flight 16 had not flown when this refresh was done (the afternoon of
+2026-12-20, Pacific); Wikipedia's list of Starship launches still read "scheduled for no earlier than
+December 20, 2026".
+
+### The site's own numbers, read again from `data/` on main
+
+- The world figure: `data/headline.json`, tiers, T3, baseline, 0.005, shown as 0.5 percent. The post
+  says 0.5 percent. Unchanged.
+- The personal figure: `data/headline.json`, headline (A2), baseline, 0.0032. The post says 0.32
+  percent. Unchanged.
+- The history the post tells, from `data/snapshots/` (T3, baseline): 0.0061 on 2026-09-20
+  (`2026-09-20-step-27`), 0.00785 on 2026-10-02 (`2026-10-02-estimates-ruled`) and in every run to
+  2026-11-15, 0.005 in both runs of 2026-12-13. The post's 0.61, 0.79 and 0.5 match.
+- The weakest link, from the chain in `data/snapshots/2026-12-13-scan.json` (baseline): fast ships (D)
+  0.03395, a reason to go (M) 0.05495. The post's 3.4 and 5.5 percent match.
+- Both halves of the rocket back: still 0.95 (`data/L-launch.toml`), status open.
+- Readings: the last is still 2026-12-13 (`data/headline.json`, `last_reading`); no scan record for
+  2026-12-20 yet. 15 scan records; the post's 404 checks to 2026-12-13 still stands. If a reading is
+  filed on 2026-12-20 or 2026-12-27, the count and the end date in "Across 404 of those checks from
+  September 19th to December 13th" change; recount from `data/scans/` in the week of 2026-12-28.
+- The story so far: 48 entries (`data/ledger.toml`). The post no longer gives the count.
+- The yearly review: still due 2027-01-03 (`docs/roadmap.md`, step 18). Nothing it was holding has
+  been settled sooner: no commit on main since 2026-12-13 changes the Belt tier's test, the computing
+  proposal or the year of food made on site.
+
+### Dates, each source opened on 2026-12-20
+
+- Haven-1: Vast's page, "targeted to launch in 2027", with progress notes to 2026-12-08; Wikipedia,
+  "planned to be launched in the first quarter of 2027". The post says 2027. Unchanged.
+- Artemis III: NASA's page, "LAUNCH 2027", crewed demonstration; Wikipedia, "Planned for 2027",
+  infobox "NET June 2027", body "late 2027". The post says "planned for 2027". Unchanged.
+- AstroForge DeepSpace-2: **changed.** The mission page now says only "Launching in the fourth quarter
+  of 2026" (no longer also 2027), rendezvous with a near-Earth asteroid and "high-resolution imagery";
+  its target box says a near-Earth metallic, M-type asteroid. The company's home page says "LAUNCHING
+  MARCH 2027" and calls DeepSpace-2 "The first ever commercial mission to land on a body outside of the
+  planetary gravity well". Wikipedia says it rides on Intuitive Machines' IM-3, no earlier than the
+  first quarter of 2027, and will "land/dock" with the asteroid. See "Changes in meaning" below.
+- Chang'e 7: Wikipedia, launch "2027 (planned)"; the AP report via News4JAX still loads. Unchanged.
+- Tianwen-2: Wikipedia, departure 24 April 2027, capsule separation and landing 29 November 2027;
+  arrival 4 July 2026 there, 1 July in CGTN's report, which the post follows. Xinhua's report of the
+  first sample, 2026-12-05, loads. Unchanged.
+- The five Moon landers: Wikipedia, 2026 in spaceflight, "all these missions were eventually delayed
+  into 2027"; "The only lunar mission of 2026 was the crewed flyby performed by Artemis II". Unchanged.
+- Hera's pictures: ESA's release of 2026-11-25 ("stadium-sized asteroid crater") and of 2026-11-11
+  ("has arrived at its target asteroids") both load; Wikipedia, arrival November 2026. Unchanged.
+- Europa Clipper: Wikipedia gives the Earth flyby of 2026-12-03 ("allowed the spacecraft to fly by
+  Earth on December 3, 2026, gaining additional speed"). It is on the Missions page and not in the
+  post; nothing to change.
+- Lucy: NASA's page, "Next flyby Aug. 11, 2027", Eurybates. ESCAPADE: Wikipedia, Mars orbit September
+  2027. MMX: DLR, "will reach Mars in the second half of 2027". All unchanged.
+
+### Every link opened on 2026-12-20
+
+All 65 addresses in the post (body and sources) were fetched. 63 answered 200. The two Spaceflight Now
+reports refuse automated fetches (403) and were opened in the browser pane: the Moon-base report
+gives "$20 billion over the next seven years ... near the lunar south pole" and landings in 2028; the
+LandSpace report loads under its own title. Facts re-read on the page for each quoted or dated claim:
+Astronomy ("already shifted focus", "self-growing city"), Space.com (Musk's "I think, not take any
+chances with the ship and just kind of leave it for public display", 2026-11-18), the Motley Fool
+transcript ("refly the second stage by early next year", "We'll attempt an on-orbit refueling early
+next year"), CBS ("the first such recovery of a Starship from orbit"), Astronomy on China ("China's
+first successful recovery of an orbital-class booster", 2026-07-10), OPB/NPR (New Glenn explodes on
+the pad), NASA on Artemis II (launched 2026-04-01, splashdown 2026-04-10), the Lucy blog ("the first
+spacecraft to enter" the Trojans), JAXA (MMX launch result), CGTN ("Since reaching the asteroid on July
+1"), EarthSky (the third country, after the US and Japan, in an embedded post on its page), Universe
+Today (SpaceX acquires xAI, 2026-02-03). One new link, Wikipedia on Apollo 17, opened and loads.
+
+### Changes in meaning made today
+
+1. **DeepSpace-2.** Before: "Some time in 2027 ... says its next one, DeepSpace-2, will fly out to a
+   metal-rich asteroid and photograph it." After: "March 2027 ... will launch in March 2027 and fly out
+   to a metal-rich asteroid. The mission's page says the spacecraft will photograph the asteroid, and
+   the company's home page, which gives the March date, says it will land on it." The bullet moved up
+   to follow the early-2027 Starship item, so the list stays in date order. Reason: AstroForge's own
+   pages now give March 2027 and two different aims; the post had only one of them.
+2. **Apollo 17** gets its own link (it was named inside the Artemis II link). No change in meaning.
+
+### Starship Flight 16: which sentences change, and the wording for each result
+
+Flight 16 was set for 2026-12-20, backups 12-21 and 12-22, and was to repeat Flight 15 and try to
+catch both halves. The tree's event is `L-fully-reusable-heavy-launcher-recovers-both-stages`, at 95
+percent by 2071, status open. Its test, in `data/L-launch.toml`: on one flight that reached orbit, both
+stages physically retrieved (caught or landed), **confirmed by the operator as able to fly again
+without structural rebuild**, and confirmed by independent observation. A catch alone does not meet
+it; SpaceX's statement that both can fly again is needed.
+
+If a reading marks the event met, the headline is recomputed. A trial on a copy of the data with the
+event certain gave the world figure 0.5 to 0.6 percent and the personal figure 0.3 to 0.4 percent
+across seeds, the same spread as the tree as it stands, so the change is smaller than the noise of the
+runs and the shown figures probably stay 0.5 and 0.32. Use whatever `data/headline.json` says after
+the reading, and do not publish a new figure that the reading has not recorded.
+
+The sentences that depend on the result, as they stand in the post today:
+
+- S1, summary: "SpaceX's Starship reached orbit and its launch tower caught the rocket's upper stage,
+  ..." and "None of it moved my estimate of the chance that ... That chance stands at 0.5 percent, and
+  every change to it since September came from rethinking my own reasoning."
+- S2, opening paragraph 1: "and in November its launch tower caught the rocket's upper stage as it came
+  home, the first time any part of a Starship has been brought back from orbit."
+- S3, opening paragraph 2: "I put the chance of all that at 0.5 percent, and none of the year's news
+  moved it. Every change to the estimate since I started the site in September came from checking and
+  rethinking my own reasoning, not from the news. That is the main thing the year showed: what would
+  move the estimate is not a launch or a landing but things further down the road, ..."
+- S4: "Across 404 of those single-event checks from September 19th to December 13th, none found an
+  event's test met or a reason to change an estimate."
+- S5, Starship bullet heading: "Starship flew four times, and its upper stage came home."
+- S6: "No booster was recovered on any of the four flights."
+- S7: "Before the catch I already put the chance of that event by 2071 at 95 percent. The catch brought
+  back only one half, so the event has not happened yet (the post on the catch)."
+- S8, closing lines of the world section: "Of the year's news, Starship's flights came nearest to
+  meeting an event's test: the event asks for both halves of the rocket back from one flight, and
+  Starship brought back one. Even so, none of the year's news met any event's test."
+- S9, "Coming up" introduction: "Only two items below could change my estimates: my yearly review, and
+  a Starship flight that brings both halves home and so meets an event's test."
+- S10, the early-2027 Starship item: "so a different one is likely to be the first to fly twice" and "A
+  flight that brings both halves home, with SpaceX confirming both can fly again, would meet the event
+  about the rocket coming home whole."
+
+**Case A1: both halves caught, and SpaceX says both can fly again (the test is met).** The post's main
+claim changes, because a world event has met a test. This is a change to John's stated view, so the
+draft below goes to him with the post and is not put in without his yes.
+- S1: "SpaceX's Starship reached orbit, its launch tower caught the rocket's upper stage, and in December
+  it brought both halves home from one flight; ..." and "That chance stands at [figure] percent. The
+  December flight met one of the events I count, but I had already put that event at 95 percent, so it
+  [left the chance where it was / moved it from 0.5 to X]. Every other change since September came
+  from rethinking my own reasoning."
+- S2: add "On December [N]th, Flight 16 brought both halves home from one flight, the first time a
+  rocket this size has done so."
+- S3: "I put the chance of all that at [figure] percent. One event of the year met a test in the tree:
+  Starship bringing both halves home. I had already counted on it, at 95 percent, so it [barely moved
+  / did not move] the estimate. Every other change since I started the site in September came from
+  checking and rethinking my own reasoning. That is the main thing the year showed: what would move the
+  estimate is not a launch or a landing but later events, ..." (rest unchanged).
+- S4: "Across [N] of those checks from September 19th to [date], one found an event's test met:
+  Starship's, in December. None found a reason to change an estimate."
+- S5: "Starship flew five times, and in December both halves came home."
+- S6: "The booster was lost on each of the first four flights; on Flight 16, on December [N]th, both
+  halves were caught, and SpaceX said both can fly again."
+- S7: "Before the catches I already put the chance of that event by 2071 at 95 percent, and Flight 16
+  met it (the post on the flight)." Link the Flight 16 post if one is published.
+- S8: "Starship's December flight met one event's test: both halves of the rocket back from one flight,
+  ready to fly again. None of the rest of the year's news met any event's test."
+- S9: "Only one item below could change my estimates: my yearly review. The rest are steps toward events
+  further in the future."
+- S10: drop "A flight that brings both halves home ... coming home whole." Keep the reflight and
+  refueling sentences, and add "A first reflight of a caught stage is the next thing to watch."
+
+**Case A2: both halves caught, but SpaceX has not yet said both can fly again by publication.** The test
+is not met yet, so the main claim survives.
+- S2: add "On December [N]th, Flight 16 caught both halves, the first time it has brought both home from
+  one flight."
+- S5: "Starship flew five times, and in December both halves came home."
+- S6: "The booster was lost on each of the first four flights, and caught on the fifth."
+- S7: "Before the catches I already put the chance of that event by 2071 at 95 percent. Flight 16 has
+  not met it yet,
+  because the test also needs SpaceX to say that both halves can fly again, and it had not said so by
+  the time of writing (the post on the catch)."
+- S8: "Of the year's news, Starship's flights came nearest to meeting an event's test: in December they
+  brought both halves of the rocket back from one flight, but the test also asks SpaceX to say both can
+  fly again. So none of the year's news met any event's test." S1 to S4 unchanged. S10: "A statement from SpaceX that both halves of Flight 16 can fly again,
+  or a flight that brings both home and says so, would meet the event about the rocket coming home
+  whole."
+
+**Case B: one half caught.**
+- B-upper (the upper stage caught again, booster lost): S5 "Starship flew five times, and its upper stage
+  came home twice." S6 "No booster was recovered on any of the five flights." Add to the bullet: "Flight
+  16, on December [N]th, caught the upper stage again." In S7 and S8, "brought back only one half" and
+  "brought back one" stay true. Everything else unchanged.
+- B-booster (booster caught, upper stage lost): S5 "Starship flew five times, and both halves came home,
+  though not on the same flight." S6 "No booster was recovered on the first four flights; Flight 16's
+  was caught on December [N]th, but its upper stage was lost." S7: "No flight has brought back both
+  halves, so the event has not happened yet." S8: "...the event asks for both halves of the rocket back
+  from one flight, and each Starship flight brought back one at most." Everything else unchanged.
+
+**Case C: neither half caught, or the rocket lost.** S5 "Starship flew five times, and its upper stage
+came home once." S6 "No booster was recovered on any of the five flights, and Flight 16, on December
+[N]th, [brought back neither half / was lost before reaching orbit]." Everything else unchanged. A loss
+changes no estimate in the post; any change would come from a reading and wait for John.
+
+**Case D: delayed past 2026-12-22.**
+- If it flies between 2026-12-23 and the day of publishing, use A1, A2, B or C with the date.
+- If it has not flown by publishing: S5 and S6 stay. Add to S10, after the refueling sentence: "The next
+  flight, Flight 16, was set for December 20th and [has slipped to (date) / has no new date yet]; it is
+  to try to catch both halves." John decides whether the post waits for the flight, since the
+  2026-12-19 note said to publish after it.
+
+### Rules checked on the whole post (2026-12-20)
+
+- Betting words: none of "bet", "wager", "win", "lose", "pay out" or "gamble" about John's estimate.
+  "Lost" appears twice for real events (AstroForge lost Odin; TechCrunch's headline in the sources).
+- "Odds": does not appear in the post, in John's voice or otherwise. (The home page still says "These are
+  my odds, in my lifetime"; that is outside this post and John's to change.)
+- The tracker by name: "The Belt Equation" once, linked; never "my tracker".
+- American spelling: none of -ise, -our, -tre, "tonnes", "metres", "programme" found; "refueling",
+  "centers" and "metric tons" already American.
+- Links on named things: every named project, mission, company, agency and person is linked at its first
+  mention. Fixed today: Apollo 17. Not linked, and left so: Jupiter, Mars, the Moon, China, Japan, the
+  United States (places, not projects); Odin is linked through Wikipedia's AstroForge article.
+- Plain language: the cold read and the fixes from it are below.
+
+### Length (rule 4.19)
+
+Rule 4.19 as amended on 2026-12-18 lets a year in review run past the 400 to 800 words of a news post,
+"because it covers a year and looks ahead to the next one", and notes the first drafts ran about 1,100
+to 1,750 words. Counted today, link addresses removed: the body was 1,815 words before the cold-read
+fixes and is **1,957 words** after them (opening 248, where the chance stands 604, the world 572, coming
+up 533), plus a summary of 119 words. The trim of
+2026-12-11 brought it to about 1,360; the cold-read rewrite of 2026-12-19 added most of the difference
+(how the chance is worked out, why 2071, the history in the world figure, why the links do not
+multiply). This is over the drafts' range and well over 1,400. Proposed cuts, not made, about 440
+words in all, each keeping the post's claims:
+
+1. The paragraph on the seven links and why the two lowest do not multiply to the headline (about 110
+   words). Keep one sentence: "The least likely of the things that all have to go right is ships fast
+   enough to make the trip routine, at 3.4 percent by 2071." The multiplication point is on the About
+   page, which the post links.
+2. The paragraph on how the computer plays the future out (about 60 words of the first paragraph under
+   "Where the chance stands"): keep the tree, the tests and the estimates, and link "how it is worked
+   out" to the About page.
+3. The yearly review item (about 170 words): name the three questions in one sentence each, without the
+   xAI history and the solar-cell event (saves about 80 words).
+4. The Plans-slipped bullet: drop New Glenn's pad explosion (about 25 words), which bears on no event.
+5. The small-bodies bullet: drop Lucy and MMX here (about 50 words), since both reappear under 2027.
+6. The 2027 arrivals bullet and the Tianwen-2 bullet: merge into one bullet of dated arrivals and
+   departures (saves about 40 words).
+7. The early-2027 Starship item: drop the display remark and its source (about 35 words), unless John
+   wants it kept as the reason a different stage flies first.
+
+Cuts 1 to 7 come to about 470 words of today's text (cut 1 is now about 130, since the cold read
+lengthened it), which would bring the body to about 1,490 words; cutting the history paragraph to one
+sentence as well (about 60 words) would bring it near 1,430.
+
+### The cold read, and what changed from it (2026-12-20)
+
+A reader who had not written the post read it as a lay reader and listed 17 plain-language faults. Fixed,
+with no fact or claim changed: the multiplying sentence (now says the overall chance is higher than the
+two links multiplied, and why); the sentence on how the computer plays out the future (no "drawing";
+"all of that" now "all four things listed above"); "the chance for the world" and "my own" (now the
+chance, and "the second number, the chance that I am out there working when it happens"); "my test"
+(now "the written test"); why the fast-ships link counts the crewed site; the 404 checks (now
+"single-event checks", so they don't read as 404 weekly readings); "comes closest" (now says what was
+met and what was not); "the question" (now The Belt Equation's question, split in three); why the
+catch left the 95 percent event unmet; "With it goes"; "move a number"; the summary's "every event";
+"later events"; "run the tree"; two long sentences split (Tianwen-2, Lucy and MMX); "the asteroid NASA
+struck" (now "deliberately crashed a spacecraft into"); "recovered from orbit" (now "any part of a
+Starship ... brought back from orbit", which is what CBS says); "Third, a fresh estimate for" (now "of
+the chance of"). Not taken: a gloss on low orbit ("a few hundred miles up"), which would add a fact, and
+wording that used "odds".
