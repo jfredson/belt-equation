@@ -4,6 +4,7 @@ Every change to the tree, the definitions, or the headline numbers, with absolut
 
 ## 2026-12-20
 
+- The step "A non-human mind produces knowledge beyond us" gets a fourth claim to check: Levent Alpöge's Lean proof of the Riemann hypothesis, released on 2026-11-20 and found, by his own account, working with Claude. The Lean FRO and the Mathlib Initiative certified the statement and the proof on 2026-11-21. It does not settle the step: there is no peer-reviewed record yet, and so far the record says Alpöge and Claude found the key ideas together. The weekly scan of 2026-12-06 had flagged it, but that scan's record was lost when its push was refused (no 2026-12-06 record exists); the weekly scan's instructions now send a refused record to its fallback branch. **No number moved.**
 - The method notes name no tools (John, 2026-12-20: "Yes, on all three", for this site, The Upgrade Tree and Outrunning Ageing). The About page says the numbers were first drafted "by an AI assistant", and the reasons, notes and dated changes on the events and in the ledger that said a number or a wording was proposed or drafted by the assistant now call it "the AI assistant" instead of naming it (68 places). Who proposed and who decided is unchanged, and no number, test, date or source moved. Where an AI model is what a weekly scan reports on, it is still named.
 
 ## 2026-12-19
