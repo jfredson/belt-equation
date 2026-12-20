@@ -476,7 +476,7 @@ performed off Earth (a settlement-tier requirement); and a space traffic authori
 enforcement among the major powers (a Slow-Expanse requirement). Beside the chain: a regulator
 accepting a biological measure of aging as a trial endpoint (under the first approved aging
 drug), and a megawatt of heat rejected for thirty days in vacuum, which gates nothing. Each new
-step's first probability was proposed by Claude and accepted by me on 2026-09-20. Adding a
+step's first probability was proposed by the AI assistant and accepted by me on 2026-09-20. Adding a
 requirement can only lower the tiers that need it, so the runs on either side of this entry are
 not measuring the same tree; Astra's proposals for a child raised to eighteen, a food-share
 rung and a hundred-tonne lunar production rung were declined as covered."""
@@ -578,7 +578,7 @@ The treaty was a requirement of the Full Expanse as a sign that orbit is treated
 than fought over. GPT-6 Astra argued that a treaty is a diplomatic milestone, not something a Full
 Expanse cannot exist without, and covers neither wartime attacks nor accidental debris. I decided
 on 2026-09-25 that it leaves the top tier and stays in the tree as a step that gates no tier, like
-the megawatt radiator. Claude also proposed moving the space traffic authority from the Belt tier
+the megawatt radiator. The AI assistant also proposed moving the space traffic authority from the Belt tier
 into its place, which would have raised the headline; I declined that, so the authority stays a
 requirement of the Belt, as decided on 2026-09-19. Only the top tier moved, slightly up."""
 snapshot = "2026-09-25-methodology-pass"
@@ -610,7 +610,7 @@ proposal (docs/proposal-function-over-route-2026-09-25.md), I approved on 2026-0
 lunar material at scale now depends on a new step, a hundred kilowatts at one lunar site
 through a year from any source, with the reactor, polar solar with storage and power from
 orbit as its three routes. The two new routes and the new step carry first estimates from
-Claude that I have not yet accepted or moved. The reactor itself is unchanged and still tracked."""
+the AI assistant that I have not yet accepted or moved. The reactor itself is unchanged and still tracked."""
 snapshot = "2026-09-25-sweep-function-over-route"
 run_note = "docs/runs/2026-09-25-function-over-route.md"
 
@@ -628,7 +628,7 @@ candidate 3 of the function-over-route proposal (docs/proposal-function-over-rou
 I approved on 2026-09-25, the step now reads: a crewed lunar program, government or
 commercial, keeps flying across two changes of its principal backer. Because the old step had
 published numbers, it is retired and replaced rather than renamed, and lunar material at scale
-points at the new one. Claude re-estimated it a few points up, 0.75 to 0.78 by 2071, since the
+points at the new one. The AI assistant re-estimated it a few points up, 0.75 to 0.78 by 2071, since the
 government route still carries almost all of it; I have not yet accepted or moved the new numbers."""
 snapshot = "2026-09-25-sweep-function-over-route"
 run_note = "docs/runs/2026-09-25-function-over-route.md"
@@ -648,7 +648,7 @@ source that weighs no more than a hundred tonnes, one kilogram for each kilowatt
 drive's own record gives as the practical requirement. The grid fusion plant and a new
 fission-electric route sit under it. Because the new step carries the weight gap, the drive's own
 conditional was re-estimated up so the fusion route alone gives about the same chance as before.
-The new numbers are Claude's first estimates, which I have not yet accepted or moved. This touches only the top
+The new numbers are the AI assistant's first estimates, which I have not yet accepted or moved. This touches only the top
 tier, not the headline."""
 snapshot = "2026-09-25-sweep-function-over-route"
 run_note = "docs/runs/2026-09-25-function-over-route.md"
@@ -667,7 +667,7 @@ function-over-route proposal (docs/proposal-function-over-route-2026-09-25.md), 
 on 2026-09-25, the step now reads: a crew travels beyond the Earth-Moon system, at least five
 million kilometers from Earth, and returns. Mars is named as the likeliest way it happens, not
 the requirement. The Mars step had published numbers, so it is retired and replaced rather than
-renamed. Claude re-estimated the widened step a few points up (0.45 to 0.52 by 2071); I have
+renamed. The AI assistant re-estimated the widened step a few points up (0.45 to 0.52 by 2071); I have
 not yet accepted or moved the new numbers."""
 snapshot = "2026-09-25-sweep-function-over-route"
 run_note = "docs/runs/2026-09-25-function-over-route.md"
@@ -687,7 +687,7 @@ the review a tier change needs, the tier's words now read "transit fast enough t
 there to work", and its test is a new step: three missions in one year, crewed or cargo, reaching
 the asteroid belt within twelve months of leaving Earth, by any propulsion. Routine nuclear
 propulsion and a new step for megawatt solar-electric propulsion in routine use sit under it as
-routes. The new numbers are Claude's first estimates, which I have not yet accepted or moved. The step names the
+routes. The new numbers are the AI assistant's first estimates, which I have not yet accepted or moved. The step names the
 Belt, so a world whose fast ships go only to Mars does not meet it."""
 snapshot = "2026-09-25-sweep-function-over-route"
 run_note = "docs/runs/2026-09-25-function-over-route.md"
@@ -704,7 +704,7 @@ supply it as well as the Moon; this is the link the introduction essay says gate
 Under candidate 7 of the function-over-route proposal (docs/proposal-function-over-route-2026-09-25.md),
 I approved on 2026-09-25, the product step now depends on a new either-route step, a
 hundred tonnes a year from the Moon or from an asteroid, with a new asteroid route beside the
-lunar one. The asteroid route carries a first estimate from Claude, which I have not yet accepted or moved. The
+lunar one. The asteroid route carries a first estimate from the AI assistant, which I have not yet accepted or moved. The
 Belt tier itself still lists lunar material at scale by name, so this change lifts the product
 step without moving the headline; whether the tier should list the either-route step instead is
 a question for me."""
@@ -759,12 +759,12 @@ kind = "revision"
 title = "Solar panels with storage keeping a lunar polar site powered for a year was raised when I checked the first estimates: every south-pole base plan starts on solar"
 body = """
 The function-over-route pass of 2026-09-25 added this step as a second way to get power through
-the lunar night, with a first estimate from Claude of 0.55 by 2071, well under the lunar
-reactor's 0.70. Reviewing the pass's eleven first estimates with me on 2026-10-02, Claude
+the lunar night, with a first estimate from the AI assistant of 0.55 by 2071, well under the lunar
+reactor's 0.70. Reviewing the pass's eleven first estimates with me on 2026-10-02, the AI assistant
 argued that fifteen points under the reactor was too cautious, since every plan for a base at
 the Moon's south pole starts on solar power and the reactor is the part that keeps slipping,
 and proposed 0.65. I accepted. The step stays below the reactor in every window because the
-reactor is still the planned answer. The figures for the four longer windows are Claude's,
+reactor is still the planned answer. The figures for the four longer windows are the AI assistant's,
 scaled to keep the same shape. The other nine first estimates of the pass were accepted as set."""
 nodes = ["E-solar-with-storage-powers-a-lunar-polar-site-for-a-year"]
 snapshot = "2026-10-02-estimates-ruled"
@@ -777,12 +777,12 @@ kind = "revision"
 title = "Megawatt solar-electric propulsion becoming routine was raised when I checked the first estimates: it is further along than nuclear propulsion and needs no reactor approvals"
 body = """
 The function-over-route pass of 2026-09-25 added this step as a second route to fast transit,
-with a first estimate from Claude set level with routine nuclear propulsion at 0.40 by 2071.
-Reviewing the pass's eleven first estimates with me on 2026-10-02, Claude argued that level
+with a first estimate from the AI assistant set level with routine nuclear propulsion at 0.40 by 2071.
+Reviewing the pass's eleven first estimates with me on 2026-10-02, the AI assistant argued that level
 was too cautious: electric thrusters fly every day, megawatt solar spacecraft are funded, and
-no reactor has to be approved for launch. Claude proposed 0.50 and I accepted. In the two
+no reactor has to be approved for launch. The AI assistant proposed 0.50 and I accepted. In the two
 longest windows the step stays just under nuclear propulsion, because solar power weakens with
-distance from the Sun. The figures for the four longer windows are Claude's, scaled to keep the
+distance from the Sun. The figures for the four longer windows are the AI assistant's, scaled to keep the
 same shape. Fast transit is a requirement of the Belt tier, so this reaches the headline."""
 nodes = ["D-high-power-solar-electric-propulsion-in-routine-use"]
 snapshot = "2026-10-02-estimates-ruled"
@@ -801,7 +801,7 @@ The step for an engine with both high thrust and high exhaust speed had required
 fusion-powered system since 2026-09-19, when the word was added so the criterion matched its
 link to the fusion power plant. On 2026-09-25 that link was replaced by one to a light power
 source reached by any route, fusion or fission, which left the criterion ruling out one of the
-two routes beneath it. On 2026-10-03, on Claude's proposal, I decided that the word goes: the
+two routes beneath it. On 2026-10-03, on the AI assistant's proposal, I decided that the word goes: the
 test is the hour-long firing at the stated exhaust speed and push, whatever powers it. No
 number moved, because a source that light is far likelier to be fusion anyway. The step feeds
 only the top tier, so the headline is untouched."""
@@ -818,7 +818,7 @@ The Belt tier needs a site beyond the Earth-Moon system occupied for a year. Its
 said farther from Earth than the Moon's orbit, and the far side of the Moon is itself slightly
 farther than that, so a lunar base could have been argued to count. The crewed round trip the
 step waits on already used five million kilometers, about thirteen times the Moon's distance.
-On 2026-10-03, on Claude's proposal, I decided that the site uses the same boundary. No number
+On 2026-10-03, on the AI assistant's proposal, I decided that the site uses the same boundary. No number
 moved: the estimates were always for a site at Mars, in the Belt or farther."""
 nodes = ["D-permanent-crewed-site-beyond-the-earth-moon-system"]
 snapshot = "2026-10-02-estimates-ruled"
@@ -890,7 +890,7 @@ reached the tier. On 2026-12-13, at the first review of the project's core ideas
 the question means what the name means: people living and working out there. The tier now
 requires a new step, a site at least 2.1 astronomical units from the Sun crewed without a break
 for a year, which waits on the Mars-or-farther site and on ships reaching the belt within a
-year. Its first numbers are Claude's estimates, which I accepted as drafted. I counted the
+year. Its first numbers are the AI assistant's estimates, which I accepted as drafted. I counted the
 review as the one a tier change needs. The Mars-or-farther site stays in the tree, one step
 before the new one."""
 snapshot = "2026-12-13-drift-review"
