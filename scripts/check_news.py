@@ -29,6 +29,11 @@ candidate) is about something newly found in the solar system, whether or not it
 names no record and no mission, so the check asks of it only what it asks of every post (a source, a
 link beside every figure).
 
+An explainer (the tenth kind, "explainer"; approved by John 2026-12-21, on data centers in orbit) explains
+something that bears on one or more steps when no number has changed. It must name those steps or
+entries (`records: [...]`), and they must exist, but they need show no recent change, because the
+post announces none.
+
 Until 2026-11-09 the check also required a mission news or discovery post to end on what the event
 does and does not change for the odds. John dropped that on 2026-11-09: these posts stick to the
 news, and speak of the odds only where the event bears on a step ("Not every article needs to
@@ -53,8 +58,9 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-KINDS = {"start-here", "rung-reached", "estimate-revised", "flagged-item-ruled", "claim", "headline-moved", "method-changed", "mission-news", "discovery"}
+KINDS = {"start-here", "rung-reached", "estimate-revised", "flagged-item-ruled", "claim", "headline-moved", "method-changed", "mission-news", "discovery", "explainer"}
 UNRECORDED = ("start-here", "mission-news", "discovery")  # the kinds that name no record
+UNCHANGED = UNRECORDED + ("explainer",)  # the kinds that announce no change to a record
 MISSION_POSTS_PER_WEEK = 2
 WINDOW_DAYS = 14
 NAME_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$")
@@ -249,7 +255,7 @@ def check(posts_dir: Path, records: dict, pictures_dir: Path | None = None) -> t
             problems.append(f"{name}: the frontmatter date {fm['date']} differs from the file name's {m.group(1)}")
         kind = fm.get("kind")
         if kind not in KINDS:
-            problems.append(f"{name}: kind {kind!r} is not one of the nine")
+            problems.append(f"{name}: kind {kind!r} is not one of the ten")
         if kind == "start-here":
             openers += 1
         recs = fm.get("records") or []
@@ -281,7 +287,7 @@ def check(posts_dir: Path, records: dict, pictures_dir: Path | None = None) -> t
                     problems.append(f"{name}: {mid} has no milestone marked done, moved or failed within {WINDOW_DAYS} days of {when}; a post cannot announce what the Missions page does not show")
             iso = when.isocalendar()
             mission_weeks.setdefault((iso[0], iso[1]), []).append(name)
-        if when and kind not in UNRECORDED:
+        if when and kind not in UNCHANGED:
             for rid in recs:
                 if rid in by_id and not record_changed_near(by_id[rid], when, readings):
                     problems.append(f"{name}: {rid} shows no dated change within {WINDOW_DAYS} days of {when}; a post cannot announce what the record does not show")
