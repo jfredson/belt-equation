@@ -9,7 +9,7 @@ name = "A single spacecraft generates and uses a megawatt of electricity in orbi
 factor = "E"
 kind = "world"
 description = """
-The space station, the largest thing ever flown, makes about a tenth of a megawatt. Orbital
+The space station, the largest thing ever flown, can generate about a fifth of a megawatt. Orbital
 data centers, large electric tugs, and any industrial process in space start at a megawatt.
 Several companies plan megawatt-class solar spacecraft within a few years, so this is the
 near-term marker that power in space is scaling."""
@@ -28,6 +28,7 @@ estimated_on = 2026-09-19
 rationale = "Several companies have megawatt-class vehicles funded for the late 2020s, and orbital computing gives the power a customer."
 revisions = [
   { date = 2026-09-19, field = "resolution", old = "'generates and consumes at least one megawatt ... continuously for thirty days'", new = "averaging at least one megawatt per orbit, delivered to the spacecraft's working loads, over thirty days; storage across eclipses allowed, preloaded energy and dump loads excluded", why = "Step 27 outside-model review, item 66 (docs/reviews/2026-09-19-rulings.md): a solar spacecraft in low orbit spends a third of every orbit in shadow, so 'continuously' excluded the very vehicles the description says are funded. Decided 2026-09-19." },
+  { date = 2026-12-21, field = "description", old = "The space station ... makes about a tenth of a megawatt", new = "The space station ... can generate about a fifth of a megawatt", why = "NASA finished adding new solar arrays to the station on 2026-11-05 and gives its generating capacity as about 215 kilowatts (https://www.nasa.gov/blogs/spacestation/2026/11/05/spacewalkers-install-final-roll-out-solar-array/). The estimate does not change." },
 ]
 notes = "Step 27, item 12 (2026-09-19): E-megawatt-heat-rejected-for-thirty-days-in-vacuum is a sibling that resolves first, not a dependency; a megawatt spacecraft that runs thirty days has by construction rejected the heat."
 

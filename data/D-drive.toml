@@ -100,9 +100,8 @@ description = """
 Electric thrusters push gently but use a tenth of the propellant of a chemical rocket, and
 fed by large enough solar arrays they can keep pushing for months. Missions today run on
 kilowatts to tens of kilowatts; at a megawatt of thruster power, a solar-electric ship could
-carry a useful payload to the asteroid belt in about a year without a reactor. Megawatt solar
-spacecraft are already being built for orbital computing, which is where the arrays could
-come from. This is the solar route to fast transit, beside nuclear propulsion."""
+carry a useful payload to the asteroid belt in about a year without a reactor. Companies plan
+megawatt solar spacecraft for computing in orbit, which is where the arrays could come from. This is the solar route to fast transit, beside nuclear propulsion."""
 resolution = """
 In one calendar year, at least three separate missions beyond low Earth orbit use
 solar-electric propulsion with at least one megawatt of electrical power delivered to the
@@ -119,6 +118,7 @@ rationale = "First estimate of 2026-09-25 raised when I checked the first estima
 verify = ["That a megawatt of solar-electric thruster power can carry a useful payload from Earth to the main asteroid belt in about a year is the AI assistant's rough estimate from memory, written 2026-09-25; it needs checking against published mission studies, and the megawatt threshold moves if they show a different figure."]
 revisions = [
   { date = 2026-10-02, field = "probability", old = "0.40 / 0.52 / 0.68 / 0.82 / 0.87", new = "0.50 / 0.60 / 0.73 / 0.84 / 0.88", why = "Checking the first estimates of the function-over-route pass. The AI assistant, reviewing the first estimate, proposed 0.50 by 2071 on the ground that solar-electric is further along than nuclear propulsion and needs no reactor approvals; I accepted on 2026-10-02. The figures for the four longer windows are the AI assistant's, scaled to keep the same shape." },
+  { date = 2026-12-21, field = "description", old = "Megawatt solar spacecraft are already being built for orbital computing", new = "Companies plan megawatt solar spacecraft for computing in orbit", why = "The earlier wording overstated it: the weekly check of 2026-12-20 found that the megawatt designs are still plans, and none has flown. The estimate does not change." },
 ]
 notes = "Added 2026-09-25 as a route under D-fast-transit-in-routine-use (candidate 6 of docs/proposal-function-over-route-2026-09-25.md, I approved 2026-09-25). Written to match D-nuclear-propulsion-in-routine-use (three missions beyond low Earth orbit in a year, main transfer defined the same way) so the two routes are like for like. E-megawatt-spacecraft-operates-in-orbit is a sibling rather than a dependency: a megawatt solar-electric ship running for a month resolves that step by construction."
 
