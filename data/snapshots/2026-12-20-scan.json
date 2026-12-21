@@ -1,0 +1,4304 @@
+{
+  "key": "2026-12-20-scan",
+  "date": "2026-12-20",
+  "label": "scan",
+  "note": null,
+  "review_status": "reviewed",
+  "headline_tier": "A2",
+  "run": {
+    "runs": 20000,
+    "seed": 2026,
+    "world_spread": 1.0,
+    "commit": "9b89bee",
+    "taken_on": "2026-12-20"
+  },
+  "scenarios": [
+    {
+      "key": "baseline",
+      "name": "Baseline, no extension beyond current trends",
+      "window_year": 2071,
+      "plus_or_minus": 8,
+      "refined_on": "2026-09-08"
+    },
+    {
+      "key": "moderate",
+      "name": "Moderate extension",
+      "window_year": 2080
+    },
+    {
+      "key": "strong",
+      "name": "Strong extension",
+      "window_year": 2095
+    },
+    {
+      "key": "radical",
+      "name": "Radical extension, a 150-year life",
+      "window_year": 2136
+    },
+    {
+      "key": "open",
+      "name": "Escape velocity, window open"
+    }
+  ],
+  "tiers": {
+    "T1": {
+      "baseline": 0.35595,
+      "moderate": 0.44125,
+      "strong": 0.5592,
+      "radical": 0.7001,
+      "open": 0.7421
+    },
+    "T2": {
+      "baseline": 0.06825,
+      "moderate": 0.1163,
+      "strong": 0.213,
+      "radical": 0.4303,
+      "open": 0.5404
+    },
+    "T3": {
+      "baseline": 0.005,
+      "moderate": 0.01455,
+      "strong": 0.0432,
+      "radical": 0.14095,
+      "open": 0.2146
+    },
+    "T4": {
+      "baseline": 0.0011,
+      "moderate": 0.0044,
+      "strong": 0.0163,
+      "radical": 0.0776,
+      "open": 0.1325
+    },
+    "A0": {
+      "baseline": 0.13825,
+      "moderate": 0.2106,
+      "strong": 0.3053,
+      "radical": 0.39085,
+      "open": 0.40835
+    },
+    "A1": {
+      "baseline": 0.3548,
+      "moderate": 0.48445,
+      "strong": 0.63475,
+      "radical": 0.7657,
+      "open": 0.82175
+    },
+    "A2": {
+      "baseline": 0.0032,
+      "moderate": 0.00945,
+      "strong": 0.03065,
+      "radical": 0.09555,
+      "open": 0.13695
+    },
+    "A3": {
+      "baseline": 0.00305,
+      "moderate": 0.00915,
+      "strong": 0.0294,
+      "radical": 0.0927,
+      "open": 0.13435
+    }
+  },
+  "nodes": {
+    "A-current-training-completed": {
+      "baseline": 0.8104,
+      "moderate": 0.8099,
+      "strong": 0.80265,
+      "radical": 0.811,
+      "open": 0.8111
+    },
+    "A-commercial-crew-emergency-training-industry-exists": {
+      "baseline": 0.4979,
+      "moderate": 0.57955,
+      "strong": 0.71235,
+      "radical": 0.84305,
+      "open": 0.88965
+    },
+    "A-someone-from-current-role-hired-into-spaceflight-training": {
+      "baseline": 0.6306,
+      "moderate": 0.7183,
+      "strong": 0.8071,
+      "radical": 0.88835,
+      "open": 0.91245
+    },
+    "A-orbital-seat-sold-under-one-million-dollars": {
+      "baseline": 0.32725,
+      "moderate": 0.4465,
+      "strong": 0.59185,
+      "radical": 0.73235,
+      "open": 0.795
+    },
+    "A-private-orbital-flight-by-someone-aged-65-or-over": {
+      "baseline": 1.0,
+      "moderate": 1.0,
+      "strong": 1.0,
+      "radical": 1.0,
+      "open": 1.0
+    },
+    "A-civilian-spaceflight-training-role-obtained": {
+      "baseline": 0.0,
+      "moderate": 0.0,
+      "strong": 0.0,
+      "radical": 0.0,
+      "open": 0.0
+    },
+    "A-current-career-role-with-off-earth-rotation-obtained": {
+      "baseline": 0.13825,
+      "moderate": 0.2106,
+      "strong": 0.3053,
+      "radical": 0.39085,
+      "open": 0.40835
+    },
+    "A-working-in-or-for-the-off-earth-industry": {
+      "baseline": 0.13825,
+      "moderate": 0.2106,
+      "strong": 0.3053,
+      "radical": 0.39085,
+      "open": 0.40835
+    },
+    "A-in-a-role-whose-holders-rotate-off-earth": {
+      "baseline": 0.08575,
+      "moderate": 0.1413,
+      "strong": 0.2334,
+      "radical": 0.31925,
+      "open": 0.3455
+    },
+    "A-first-spaceflight": {
+      "baseline": 0.3548,
+      "moderate": 0.48445,
+      "strong": 0.63475,
+      "radical": 0.7657,
+      "open": 0.82175
+    },
+    "A-stay-in-current-career": {
+      "baseline": 1.0,
+      "moderate": 1.0,
+      "strong": 1.0,
+      "radical": 1.0,
+      "open": 1.0
+    },
+    "A-leave-current-career-for-civilian-space-work": {
+      "baseline": 0.0,
+      "moderate": 0.0,
+      "strong": 0.0,
+      "radical": 0.0,
+      "open": 0.0
+    },
+    "A-tree-maintains-itself-with-human-approval-only": {
+      "baseline": 0.86565,
+      "moderate": 0.8882,
+      "strong": 0.91345,
+      "radical": 0.92475,
+      "open": 0.9312
+    },
+    "A-technical-publication-produced-with-ai-collaborators": {
+      "baseline": 0.4984,
+      "moderate": 0.58205,
+      "strong": 0.66685,
+      "radical": 0.75865,
+      "open": 0.80875
+    },
+    "B-mammal-born-and-weaned-in-partial-gravity": {
+      "baseline": 0.7575,
+      "moderate": 0.7822,
+      "strong": 0.81465,
+      "radical": 0.89145,
+      "open": 0.92975
+    },
+    "B-human-year-in-partial-gravity-without-disqualifying-harm": {
+      "baseline": 0.4046,
+      "moderate": 0.47505,
+      "strong": 0.5653,
+      "radical": 0.7239,
+      "open": 0.79315
+    },
+    "B-human-child-born-off-earth": {
+      "baseline": 0.1176,
+      "moderate": 0.1738,
+      "strong": 0.2809,
+      "radical": 0.5527,
+      "open": 0.6512
+    },
+    "B-crewed-spin-gravity-demonstration": {
+      "baseline": 0.66905,
+      "moderate": 0.71525,
+      "strong": 0.7569,
+      "radical": 0.86835,
+      "open": 0.8938
+    },
+    "B-earth-gravity-habitat-occupied-for-a-year": {
+      "baseline": 0.2014,
+      "moderate": 0.2695,
+      "strong": 0.3898,
+      "radical": 0.6119,
+      "open": 0.7005
+    },
+    "B-long-term-off-earth-living-by-some-route": {
+      "baseline": 0.4791,
+      "moderate": 0.56365,
+      "strong": 0.67645,
+      "radical": 0.84435,
+      "open": 0.89815
+    },
+    "B-shielding-halves-deep-space-radiation-dose": {
+      "baseline": 0.4913,
+      "moderate": 0.5439,
+      "strong": 0.62335,
+      "radical": 0.76215,
+      "open": 0.81375
+    },
+    "B-closed-loop-life-support-year-off-earth": {
+      "baseline": 0.2982,
+      "moderate": 0.38755,
+      "strong": 0.52505,
+      "radical": 0.75695,
+      "open": 0.84475
+    },
+    "B-radiation-resistance-treatment-for-humans": {
+      "baseline": 0.1083,
+      "moderate": 0.13385,
+      "strong": 0.192,
+      "radical": 0.37345,
+      "open": 0.455
+    },
+    "B-staple-crop-grown-from-seed-to-harvest-off-earth": {
+      "baseline": 0.70825,
+      "moderate": 0.78325,
+      "strong": 0.8655,
+      "radical": 0.9248,
+      "open": 0.94075
+    },
+    "B-major-operation-under-anaesthesia-performed-off-earth": {
+      "baseline": 0.4561,
+      "moderate": 0.5443,
+      "strong": 0.66945,
+      "radical": 0.8449,
+      "open": 0.8915
+    },
+    "C1": {
+      "baseline": 0.9306,
+      "moderate": 0.94265,
+      "strong": 0.95485,
+      "radical": 0.96875,
+      "open": 0.9687
+    },
+    "C2": {
+      "baseline": 0.7195,
+      "moderate": 0.8077,
+      "strong": 0.8638,
+      "radical": 0.91275,
+      "open": 0.9283
+    },
+    "C3": {
+      "baseline": 0.0317,
+      "moderate": 0.04525,
+      "strong": 0.07095,
+      "radical": 0.13275,
+      "open": 0.23475
+    },
+    "C4": {
+      "baseline": 0.004,
+      "moderate": 0.0066,
+      "strong": 0.0142,
+      "radical": 0.0406,
+      "open": 0.0933
+    },
+    "C5": {
+      "baseline": 0.03685,
+      "moderate": 0.06655,
+      "strong": 0.12285,
+      "radical": 0.22905,
+      "open": 0.3195
+    },
+    "D-nuclear-propulsion-changes-orbit-in-space": {
+      "baseline": 0.58765,
+      "moderate": 0.6869,
+      "strong": 0.8116,
+      "radical": 0.90255,
+      "open": 0.9284
+    },
+    "D-nuclear-propulsion-in-routine-use": {
+      "baseline": 0.28045,
+      "moderate": 0.38865,
+      "strong": 0.5531,
+      "radical": 0.7488,
+      "open": 0.8176
+    },
+    "D-fast-transit-in-routine-use": {
+      "baseline": 0.34955,
+      "moderate": 0.4642,
+      "strong": 0.623,
+      "radical": 0.77715,
+      "open": 0.8422
+    },
+    "D-high-power-solar-electric-propulsion-in-routine-use": {
+      "baseline": 0.49785,
+      "moderate": 0.58535,
+      "strong": 0.69065,
+      "radical": 0.7987,
+      "open": 0.84445
+    },
+    "D-crew-round-trip-to-mars": {
+      "baseline": 0.0,
+      "moderate": 0.0,
+      "strong": 0.0,
+      "radical": 0.0,
+      "open": 0.0
+    },
+    "D-crew-round-trip-beyond-the-earth-moon-system": {
+      "baseline": 0.3855,
+      "moderate": 0.5092,
+      "strong": 0.6549,
+      "radical": 0.80195,
+      "open": 0.8318
+    },
+    "D-constant-acceleration-drive-demonstrated": {
+      "baseline": 0.0483,
+      "moderate": 0.08625,
+      "strong": 0.1749,
+      "radical": 0.35775,
+      "open": 0.4807
+    },
+    "D-permanent-crewed-site-beyond-the-earth-moon-system": {
+      "baseline": 0.10195,
+      "moderate": 0.1742,
+      "strong": 0.31765,
+      "radical": 0.57465,
+      "open": 0.66385
+    },
+    "D-crewed-site-in-the-asteroid-belt-or-beyond": {
+      "baseline": 0.03395,
+      "moderate": 0.07265,
+      "strong": 0.1715,
+      "radical": 0.3738,
+      "open": 0.4892
+    },
+    "E-megawatt-spacecraft-operates-in-orbit": {
+      "baseline": 0.8122,
+      "moderate": 0.8648,
+      "strong": 0.90005,
+      "radical": 0.9249,
+      "open": 0.94095
+    },
+    "E-fission-reactor-runs-on-lunar-surface": {
+      "baseline": 0.6693,
+      "moderate": 0.76625,
+      "strong": 0.86635,
+      "radical": 0.92605,
+      "open": 0.93995
+    },
+    "E-power-through-the-lunar-night-at-a-surface-site": {
+      "baseline": 0.75175,
+      "moderate": 0.8348,
+      "strong": 0.89555,
+      "radical": 0.9445,
+      "open": 0.96025
+    },
+    "E-solar-with-storage-powers-a-lunar-polar-site-for-a-year": {
+      "baseline": 0.62855,
+      "moderate": 0.7193,
+      "strong": 0.8212,
+      "radical": 0.88815,
+      "open": 0.91335
+    },
+    "E-power-delivered-from-orbit-to-the-lunar-surface-for-a-year": {
+      "baseline": 0.10875,
+      "moderate": 0.15685,
+      "strong": 0.2572,
+      "radical": 0.397,
+      "open": 0.48195
+    },
+    "E-superconducting-wire-price-falls-tenfold": {
+      "baseline": 0.5422,
+      "moderate": 0.62775,
+      "strong": 0.7547,
+      "radical": 0.8658,
+      "open": 0.89085
+    },
+    "E-fusion-plant-delivers-net-electricity": {
+      "baseline": 0.5793,
+      "moderate": 0.67195,
+      "strong": 0.8067,
+      "radical": 0.90455,
+      "open": 0.92775
+    },
+    "E-compact-power-source-at-fast-drive-scale": {
+      "baseline": 0.0812,
+      "moderate": 0.1261,
+      "strong": 0.21285,
+      "radical": 0.39915,
+      "open": 0.5205
+    },
+    "E-fission-electric-space-power-system-reaches-a-hundred-megawatts": {
+      "baseline": 0.0598,
+      "moderate": 0.09795,
+      "strong": 0.17085,
+      "radical": 0.3085,
+      "open": 0.40005
+    },
+    "E-construction-begins-on-a-fusion-plant-meant-to-sell-electricity": {
+      "baseline": 1.0,
+      "moderate": 1.0,
+      "strong": 1.0,
+      "radical": 1.0,
+      "open": 1.0
+    },
+    "E-megawatt-heat-rejected-for-thirty-days-in-vacuum": {
+      "baseline": 0.7582,
+      "moderate": 0.8129,
+      "strong": 0.86595,
+      "radical": 0.9138,
+      "open": 0.9282
+    },
+    "L-heavy-launcher-100-per-year": {
+      "baseline": 0.7606,
+      "moderate": 0.8231,
+      "strong": 0.86275,
+      "radical": 0.90225,
+      "open": 0.9179
+    },
+    "L-fully-reusable-heavy-launcher-recovers-both-stages": {
+      "baseline": 0.92535,
+      "moderate": 0.9416,
+      "strong": 0.95595,
+      "radical": 0.9676,
+      "open": 0.97075
+    },
+    "L-orbital-propellant-transfer-at-scale": {
+      "baseline": 0.67445,
+      "moderate": 0.7481,
+      "strong": 0.8118,
+      "radical": 0.88835,
+      "open": 0.8971
+    },
+    "L-crew-lands-on-moon-in-reusable-lander": {
+      "baseline": 0.5766,
+      "moderate": 0.67045,
+      "strong": 0.74595,
+      "radical": 0.8314,
+      "open": 0.85
+    },
+    "L-launch-price-below-200-dollars-per-kg": {
+      "baseline": 0.48065,
+      "moderate": 0.5898,
+      "strong": 0.697,
+      "radical": 0.7961,
+      "open": 0.84865
+    },
+    "L-large-structure-assembled-in-orbit": {
+      "baseline": 0.58255,
+      "moderate": 0.66715,
+      "strong": 0.8145,
+      "radical": 0.9011,
+      "open": 0.9231
+    },
+    "L-lunar-material-delivered-to-orbit-at-scale": {
+      "baseline": 0.18095,
+      "moderate": 0.2798,
+      "strong": 0.4277,
+      "radical": 0.5978,
+      "open": 0.65785
+    },
+    "L-off-earth-material-delivered-at-scale": {
+      "baseline": 0.24925,
+      "moderate": 0.3702,
+      "strong": 0.54745,
+      "radical": 0.7305,
+      "open": 0.79635
+    },
+    "L-asteroid-material-delivered-to-orbit-at-scale": {
+      "baseline": 0.1062,
+      "moderate": 0.1671,
+      "strong": 0.28745,
+      "radical": 0.4561,
+      "open": 0.536
+    },
+    "L-cryogenic-propellant-stored-in-orbit-six-months-and-used": {
+      "baseline": 0.75915,
+      "moderate": 0.81805,
+      "strong": 0.8676,
+      "radical": 0.9285,
+      "open": 0.9385
+    },
+    "L-propellant-produced-off-earth-and-fired-in-a-thruster": {
+      "baseline": 0.50045,
+      "moderate": 0.59515,
+      "strong": 0.73975,
+      "radical": 0.8702,
+      "open": 0.90195
+    },
+    "M-paying-customer-for-work-done-in-orbit": {
+      "baseline": 0.8143,
+      "moderate": 0.86605,
+      "strong": 0.90135,
+      "radical": 0.9232,
+      "open": 0.94035
+    },
+    "M-power-beamed-from-orbit-to-ground-at-kilowatt-scale": {
+      "baseline": 0.4547,
+      "moderate": 0.54145,
+      "strong": 0.62205,
+      "radical": 0.73835,
+      "open": 0.78155
+    },
+    "M-hundred-people-working-off-earth-for-pay": {
+      "baseline": 0.35595,
+      "moderate": 0.44125,
+      "strong": 0.5592,
+      "radical": 0.7001,
+      "open": 0.7421
+    },
+    "M-off-earth-product-sold-at-a-profit": {
+      "baseline": 0.08135,
+      "moderate": 0.14505,
+      "strong": 0.27425,
+      "radical": 0.47565,
+      "open": 0.57975
+    },
+    "M-commercial-insurance-written-on-a-private-lunar-asset": {
+      "baseline": 0.6661,
+      "moderate": 0.74485,
+      "strong": 0.82135,
+      "radical": 0.88955,
+      "open": 0.91465
+    },
+    "R-crewed-lunar-program-outlives-two-changes-of-president": {
+      "baseline": 0.0,
+      "moderate": 0.0,
+      "strong": 0.0,
+      "radical": 0.0,
+      "open": 0.0
+    },
+    "R-crewed-lunar-program-outlives-two-changes-of-backer": {
+      "baseline": 0.7411,
+      "moderate": 0.78405,
+      "strong": 0.8297,
+      "radical": 0.87665,
+      "open": 0.9053
+    },
+    "R-space-funding-holds-through-a-recession": {
+      "baseline": 0.7617,
+      "moderate": 0.7821,
+      "strong": 0.80865,
+      "radical": 0.864,
+      "open": 0.86595
+    },
+    "R-binding-ban-on-debris-creating-anti-satellite-tests": {
+      "baseline": 0.32385,
+      "moderate": 0.41935,
+      "strong": 0.5409,
+      "radical": 0.70785,
+      "open": 0.75855
+    },
+    "R-off-earth-resource-rights-recognised-by-major-powers": {
+      "baseline": 0.4576,
+      "moderate": 0.54275,
+      "strong": 0.66915,
+      "radical": 0.8116,
+      "open": 0.8674
+    },
+    "R-off-earth-site-accepts-permanent-residents": {
+      "baseline": 0.3312,
+      "moderate": 0.42735,
+      "strong": 0.56845,
+      "radical": 0.76585,
+      "open": 0.84375
+    },
+    "R-us-and-china-recognise-keep-out-zones-around-off-earth-installations": {
+      "baseline": 0.5001,
+      "moderate": 0.57885,
+      "strong": 0.68095,
+      "radical": 0.81455,
+      "open": 0.8669
+    },
+    "R-space-traffic-management-authority-among-major-powers": {
+      "baseline": 0.37425,
+      "moderate": 0.45375,
+      "strong": 0.57655,
+      "radical": 0.7446,
+      "open": 0.8107
+    },
+    "W-dog-rapamycin-trial-reports-longer-life": {
+      "baseline": 0.45445,
+      "moderate": 0.45775,
+      "strong": 0.45665,
+      "radical": 0.4557,
+      "open": 0.46245
+    },
+    "W-regulator-accepts-aging-as-an-indication": {
+      "baseline": 0.54855,
+      "moderate": 0.58695,
+      "strong": 0.6651,
+      "radical": 0.80755,
+      "open": 0.86455
+    },
+    "W-composite-aging-trial-positive-in-humans": {
+      "baseline": 0.66955,
+      "moderate": 0.71675,
+      "strong": 0.76385,
+      "radical": 0.8668,
+      "open": 0.86825
+    },
+    "W-partial-reprogramming-reaches-human-trials": {
+      "baseline": 1.0,
+      "moderate": 1.0,
+      "strong": 1.0,
+      "radical": 1.0,
+      "open": 1.0
+    },
+    "W-first-drug-approved-to-slow-aging": {
+      "baseline": 0.2412,
+      "moderate": 0.2833,
+      "strong": 0.3853,
+      "radical": 0.60625,
+      "open": 0.69625
+    },
+    "W-human-therapy-cuts-death-rate-in-older-adults": {
+      "baseline": 0.2909,
+      "moderate": 0.33205,
+      "strong": 0.45575,
+      "radical": 0.7068,
+      "open": 0.8882
+    },
+    "W-verified-human-lifespan-passes-122": {
+      "baseline": 0.33015,
+      "moderate": 0.41855,
+      "strong": 0.5828,
+      "radical": 0.81345,
+      "open": 0.89065
+    },
+    "W-regulator-accepts-a-biological-measure-of-aging-as-a-trial-endpoint": {
+      "baseline": 0.5365,
+      "moderate": 0.5832,
+      "strong": 0.67295,
+      "radical": 0.8132,
+      "open": 0.8644
+    }
+  },
+  "chain": {
+    "L": {
+      "baseline": 0.12835,
+      "moderate": 0.21555,
+      "strong": 0.34485,
+      "radical": 0.5155,
+      "open": 0.5863
+    },
+    "E": {
+      "baseline": 0.75175,
+      "moderate": 0.8348,
+      "strong": 0.89555,
+      "radical": 0.9445,
+      "open": 0.96025
+    },
+    "D": {
+      "baseline": 0.03395,
+      "moderate": 0.07265,
+      "strong": 0.1715,
+      "radical": 0.3738,
+      "open": 0.4892
+    },
+    "B": {
+      "baseline": 0.0941,
+      "moderate": 0.14445,
+      "strong": 0.2479,
+      "radical": 0.4933,
+      "open": 0.6098
+    },
+    "M": {
+      "baseline": 0.05495,
+      "moderate": 0.10385,
+      "strong": 0.20825,
+      "radical": 0.38615,
+      "open": 0.47905
+    },
+    "R": {
+      "baseline": 0.20945,
+      "moderate": 0.291,
+      "strong": 0.42275,
+      "radical": 0.62865,
+      "open": 0.71815
+    },
+    "A": {
+      "baseline": 0.08575,
+      "moderate": 0.1413,
+      "strong": 0.2334,
+      "radical": 0.31925,
+      "open": 0.3455
+    }
+  },
+  "chain_nodes": {
+    "L": [
+      "L-launch-price-below-200-dollars-per-kg",
+      "L-lunar-material-delivered-to-orbit-at-scale"
+    ],
+    "E": [
+      "E-power-through-the-lunar-night-at-a-surface-site"
+    ],
+    "D": [
+      "D-crewed-site-in-the-asteroid-belt-or-beyond",
+      "D-fast-transit-in-routine-use"
+    ],
+    "B": [
+      "B-closed-loop-life-support-year-off-earth",
+      "B-long-term-off-earth-living-by-some-route",
+      "B-major-operation-under-anaesthesia-performed-off-earth",
+      "B-shielding-halves-deep-space-radiation-dose"
+    ],
+    "M": [
+      "M-hundred-people-working-off-earth-for-pay",
+      "M-off-earth-product-sold-at-a-profit"
+    ],
+    "R": [
+      "R-off-earth-resource-rights-recognised-by-major-powers",
+      "R-space-traffic-management-authority-among-major-powers"
+    ],
+    "A": [
+      "A-in-a-role-whose-holders-rotate-off-earth"
+    ]
+  },
+  "second": {
+    "a2_at_tier1": {
+      "baseline": 0.08575,
+      "moderate": 0.1413,
+      "strong": 0.2334,
+      "radical": 0.31925,
+      "open": 0.3455
+    }
+  },
+  "contact": {
+    "C1": {
+      "baseline": 0.9306,
+      "moderate": 0.94265,
+      "strong": 0.95485,
+      "radical": 0.96875,
+      "open": 0.9687
+    },
+    "C2": {
+      "baseline": 0.7195,
+      "moderate": 0.8077,
+      "strong": 0.8638,
+      "radical": 0.91275,
+      "open": 0.9283
+    },
+    "C3": {
+      "baseline": 0.0317,
+      "moderate": 0.04525,
+      "strong": 0.07095,
+      "radical": 0.13275,
+      "open": 0.23475
+    },
+    "C4": {
+      "baseline": 0.004,
+      "moderate": 0.0066,
+      "strong": 0.0142,
+      "radical": 0.0406,
+      "open": 0.0933
+    },
+    "C5": {
+      "baseline": 0.03685,
+      "moderate": 0.06655,
+      "strong": 0.12285,
+      "radical": 0.22905,
+      "open": 0.3195
+    }
+  },
+  "contact_branches": [
+    {
+      "top": "C4",
+      "name": "A message from elsewhere is understood",
+      "rungs": [
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "top": "C5",
+      "name": "A real exchange with a machine mind",
+      "rungs": [
+        "C1",
+        "C2",
+        "C5"
+      ]
+    }
+  ],
+  "decisions": {
+    "career-fork": {
+      "options": [
+        {
+          "id": "A-stay-in-current-career",
+          "name": "Stay in my current career when the first chance to leave comes",
+          "current_plan": true,
+          "headline": {
+            "baseline": 0.0032,
+            "moderate": 0.00945,
+            "strong": 0.03065,
+            "radical": 0.09555,
+            "open": 0.13695
+          }
+        },
+        {
+          "id": "A-leave-current-career-for-civilian-space-work",
+          "name": "Leave my current career for civilian work in or near the space industry",
+          "current_plan": false,
+          "headline": {
+            "baseline": 0.0033,
+            "moderate": 0.01005,
+            "strong": 0.0317,
+            "radical": 0.09885,
+            "open": 0.14405
+          }
+        }
+      ]
+    }
+  },
+  "worth": {
+    "headline": {
+      "baseline": 0.0032,
+      "moderate": 0.00945,
+      "strong": 0.03065,
+      "radical": 0.09555,
+      "open": 0.13695
+    },
+    "reaches_headline": [
+      "A-civilian-spaceflight-training-role-obtained",
+      "A-commercial-crew-emergency-training-industry-exists",
+      "A-current-career-role-with-off-earth-rotation-obtained",
+      "A-current-training-completed",
+      "A-in-a-role-whose-holders-rotate-off-earth",
+      "A-leave-current-career-for-civilian-space-work",
+      "A-stay-in-current-career",
+      "A-working-in-or-for-the-off-earth-industry",
+      "B-closed-loop-life-support-year-off-earth",
+      "B-crewed-spin-gravity-demonstration",
+      "B-earth-gravity-habitat-occupied-for-a-year",
+      "B-human-year-in-partial-gravity-without-disqualifying-harm",
+      "B-long-term-off-earth-living-by-some-route",
+      "B-major-operation-under-anaesthesia-performed-off-earth",
+      "B-shielding-halves-deep-space-radiation-dose",
+      "B-staple-crop-grown-from-seed-to-harvest-off-earth",
+      "D-crew-round-trip-beyond-the-earth-moon-system",
+      "D-crewed-site-in-the-asteroid-belt-or-beyond",
+      "D-fast-transit-in-routine-use",
+      "D-high-power-solar-electric-propulsion-in-routine-use",
+      "D-nuclear-propulsion-changes-orbit-in-space",
+      "D-nuclear-propulsion-in-routine-use",
+      "D-permanent-crewed-site-beyond-the-earth-moon-system",
+      "E-fission-reactor-runs-on-lunar-surface",
+      "E-power-delivered-from-orbit-to-the-lunar-surface-for-a-year",
+      "E-power-through-the-lunar-night-at-a-surface-site",
+      "E-solar-with-storage-powers-a-lunar-polar-site-for-a-year",
+      "L-asteroid-material-delivered-to-orbit-at-scale",
+      "L-crew-lands-on-moon-in-reusable-lander",
+      "L-cryogenic-propellant-stored-in-orbit-six-months-and-used",
+      "L-fully-reusable-heavy-launcher-recovers-both-stages",
+      "L-heavy-launcher-100-per-year",
+      "L-large-structure-assembled-in-orbit",
+      "L-launch-price-below-200-dollars-per-kg",
+      "L-lunar-material-delivered-to-orbit-at-scale",
+      "L-off-earth-material-delivered-at-scale",
+      "L-orbital-propellant-transfer-at-scale",
+      "L-propellant-produced-off-earth-and-fired-in-a-thruster",
+      "M-commercial-insurance-written-on-a-private-lunar-asset",
+      "M-hundred-people-working-off-earth-for-pay",
+      "M-off-earth-product-sold-at-a-profit",
+      "R-crewed-lunar-program-outlives-two-changes-of-backer",
+      "R-off-earth-resource-rights-recognised-by-major-powers",
+      "R-space-funding-holds-through-a-recession",
+      "R-space-traffic-management-authority-among-major-powers",
+      "R-us-and-china-recognise-keep-out-zones-around-off-earth-installations"
+    ],
+    "nodes": {
+      "A-current-training-completed": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "A-commercial-crew-emergency-training-industry-exists": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "A-someone-from-current-role-hired-into-spaceflight-training": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "A-orbital-seat-sold-under-one-million-dollars": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "A-civilian-spaceflight-training-role-obtained": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00475,
+          "moderate": 0.0135,
+          "strong": 0.03925,
+          "radical": 0.12645,
+          "open": 0.1928
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.00155,
+          "moderate": 0.00405,
+          "strong": 0.0086,
+          "radical": 0.0309,
+          "open": 0.05585
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "A-current-career-role-with-off-earth-rotation-obtained": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00475,
+          "moderate": 0.0135,
+          "strong": 0.03925,
+          "radical": 0.12645,
+          "open": 0.1928
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00155,
+          "moderate": 0.00405,
+          "strong": 0.0086,
+          "radical": 0.0309,
+          "open": 0.05585
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "A-working-in-or-for-the-off-earth-industry": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0046,
+          "moderate": 0.01185,
+          "strong": 0.039,
+          "radical": 0.12835,
+          "open": 0.1949
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0014,
+          "moderate": 0.0024,
+          "strong": 0.00835,
+          "radical": 0.0328,
+          "open": 0.05795
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "A-in-a-role-whose-holders-rotate-off-earth": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00565,
+          "moderate": 0.01505,
+          "strong": 0.04515,
+          "radical": 0.1412,
+          "open": 0.2133
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00245,
+          "moderate": 0.0056,
+          "strong": 0.0145,
+          "radical": 0.04565,
+          "open": 0.07635
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "A-first-spaceflight": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "A-tree-maintains-itself-with-human-approval-only": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "A-technical-publication-produced-with-ai-collaborators": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "B-mammal-born-and-weaned-in-partial-gravity": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "B-human-year-in-partial-gravity-without-disqualifying-harm": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00395,
+          "moderate": 0.00975,
+          "strong": 0.0325,
+          "radical": 0.0932,
+          "open": 0.13835
+        },
+        "headline_if_no": {
+          "baseline": 0.0023,
+          "moderate": 0.00765,
+          "strong": 0.02615,
+          "radical": 0.08215,
+          "open": 0.12275
+        },
+        "if_yes": {
+          "baseline": 0.00075,
+          "moderate": 0.0003,
+          "strong": 0.00185,
+          "radical": -0.00235,
+          "open": 0.0014
+        },
+        "if_no": {
+          "baseline": -0.0009,
+          "moderate": -0.0018,
+          "strong": -0.0045,
+          "radical": -0.0134,
+          "open": -0.0142
+        }
+      },
+      "B-human-child-born-off-earth": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "B-crewed-spin-gravity-demonstration": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.004,
+          "moderate": 0.00895,
+          "strong": 0.0314,
+          "radical": 0.09525,
+          "open": 0.1409
+        },
+        "headline_if_no": {
+          "baseline": 0.0033,
+          "moderate": 0.0071,
+          "strong": 0.028,
+          "radical": 0.0837,
+          "open": 0.12775
+        },
+        "if_yes": {
+          "baseline": 0.0008,
+          "moderate": -0.0005,
+          "strong": 0.00075,
+          "radical": -0.0003,
+          "open": 0.00395
+        },
+        "if_no": {
+          "baseline": 0.0001,
+          "moderate": -0.00235,
+          "strong": -0.00265,
+          "radical": -0.01185,
+          "open": -0.0092
+        }
+      },
+      "B-earth-gravity-habitat-occupied-for-a-year": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0037,
+          "moderate": 0.00975,
+          "strong": 0.03235,
+          "radical": 0.09805,
+          "open": 0.1392
+        },
+        "headline_if_no": {
+          "baseline": 0.00365,
+          "moderate": 0.00865,
+          "strong": 0.02785,
+          "radical": 0.0892,
+          "open": 0.13255
+        },
+        "if_yes": {
+          "baseline": 0.0005,
+          "moderate": 0.0003,
+          "strong": 0.0017,
+          "radical": 0.0025,
+          "open": 0.00225
+        },
+        "if_no": {
+          "baseline": 0.00045,
+          "moderate": -0.0008,
+          "strong": -0.0028,
+          "radical": -0.00635,
+          "open": -0.0044
+        }
+      },
+      "B-long-term-off-earth-living-by-some-route": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0033,
+          "moderate": 0.00955,
+          "strong": 0.0306,
+          "radical": 0.0952,
+          "open": 0.1413
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0001,
+          "moderate": 0.0001,
+          "strong": -5e-05,
+          "radical": -0.00035,
+          "open": 0.00435
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "B-shielding-halves-deep-space-radiation-dose": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00335,
+          "moderate": 0.01045,
+          "strong": 0.0342,
+          "radical": 0.1031,
+          "open": 0.1452
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00015,
+          "moderate": 0.001,
+          "strong": 0.00355,
+          "radical": 0.00755,
+          "open": 0.00825
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "B-closed-loop-life-support-year-off-earth": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00455,
+          "moderate": 0.0126,
+          "strong": 0.03565,
+          "radical": 0.10035,
+          "open": 0.1452
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00135,
+          "moderate": 0.00315,
+          "strong": 0.005,
+          "radical": 0.0048,
+          "open": 0.00825
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "B-radiation-resistance-treatment-for-humans": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "B-staple-crop-grown-from-seed-to-harvest-off-earth": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00345,
+          "moderate": 0.0084,
+          "strong": 0.0321,
+          "radical": 0.0918,
+          "open": 0.13805
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00025,
+          "moderate": -0.00105,
+          "strong": 0.00145,
+          "radical": -0.00375,
+          "open": 0.0011
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "B-major-operation-under-anaesthesia-performed-off-earth": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00375,
+          "moderate": 0.01065,
+          "strong": 0.03355,
+          "radical": 0.0999,
+          "open": 0.1413
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00055,
+          "moderate": 0.0012,
+          "strong": 0.0029,
+          "radical": 0.00435,
+          "open": 0.00435
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "C1": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "C2": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "C3": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "C4": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "C5": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "D-nuclear-propulsion-changes-orbit-in-space": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00325,
+          "moderate": 0.0089,
+          "strong": 0.03325,
+          "radical": 0.09255,
+          "open": 0.13585
+        },
+        "headline_if_no": {
+          "baseline": 0.0034,
+          "moderate": 0.0081,
+          "strong": 0.02695,
+          "radical": 0.0885,
+          "open": 0.1312
+        },
+        "if_yes": {
+          "baseline": 5e-05,
+          "moderate": -0.00055,
+          "strong": 0.0026,
+          "radical": -0.003,
+          "open": -0.0011
+        },
+        "if_no": {
+          "baseline": 0.0002,
+          "moderate": -0.00135,
+          "strong": -0.0037,
+          "radical": -0.00705,
+          "open": -0.00575
+        }
+      },
+      "D-nuclear-propulsion-in-routine-use": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0036,
+          "moderate": 0.0104,
+          "strong": 0.03155,
+          "radical": 0.0938,
+          "open": 0.1378
+        },
+        "headline_if_no": {
+          "baseline": 0.0026,
+          "moderate": 0.00935,
+          "strong": 0.02985,
+          "radical": 0.0884,
+          "open": 0.1293
+        },
+        "if_yes": {
+          "baseline": 0.0004,
+          "moderate": 0.00095,
+          "strong": 0.0009,
+          "radical": -0.00175,
+          "open": 0.00085
+        },
+        "if_no": {
+          "baseline": -0.0006,
+          "moderate": -0.0001,
+          "strong": -0.0008,
+          "radical": -0.00715,
+          "open": -0.00765
+        }
+      },
+      "D-fast-transit-in-routine-use": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00365,
+          "moderate": 0.01025,
+          "strong": 0.0353,
+          "radical": 0.10045,
+          "open": 0.1457
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00045,
+          "moderate": 0.0008,
+          "strong": 0.00465,
+          "radical": 0.0049,
+          "open": 0.00875
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "D-high-power-solar-electric-propulsion-in-routine-use": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0036,
+          "moderate": 0.0104,
+          "strong": 0.03155,
+          "radical": 0.0938,
+          "open": 0.1378
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.0088,
+          "strong": 0.0289,
+          "radical": 0.0869,
+          "open": 0.12815
+        },
+        "if_yes": {
+          "baseline": 0.0004,
+          "moderate": 0.00095,
+          "strong": 0.0009,
+          "radical": -0.00175,
+          "open": 0.00085
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": -0.00065,
+          "strong": -0.00175,
+          "radical": -0.00865,
+          "open": -0.0088
+        }
+      },
+      "D-crew-round-trip-beyond-the-earth-moon-system": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00385,
+          "moderate": 0.01015,
+          "strong": 0.03295,
+          "radical": 0.09655,
+          "open": 0.1398
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00065,
+          "moderate": 0.0007,
+          "strong": 0.0023,
+          "radical": 0.001,
+          "open": 0.00285
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "D-constant-acceleration-drive-demonstrated": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "D-permanent-crewed-site-beyond-the-earth-moon-system": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00505,
+          "moderate": 0.01085,
+          "strong": 0.03505,
+          "radical": 0.1048,
+          "open": 0.14525
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00185,
+          "moderate": 0.0014,
+          "strong": 0.0044,
+          "radical": 0.00925,
+          "open": 0.0083
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "D-crewed-site-in-the-asteroid-belt-or-beyond": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00615,
+          "moderate": 0.01555,
+          "strong": 0.04175,
+          "radical": 0.1159,
+          "open": 0.1592
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00295,
+          "moderate": 0.0061,
+          "strong": 0.0111,
+          "radical": 0.02035,
+          "open": 0.02225
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "E-megawatt-spacecraft-operates-in-orbit": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "E-fission-reactor-runs-on-lunar-surface": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00315,
+          "moderate": 0.01005,
+          "strong": 0.03295,
+          "radical": 0.0947,
+          "open": 0.1343
+        },
+        "headline_if_no": {
+          "baseline": 0.0034,
+          "moderate": 0.01085,
+          "strong": 0.02915,
+          "radical": 0.09295,
+          "open": 0.13635
+        },
+        "if_yes": {
+          "baseline": -5e-05,
+          "moderate": 0.0006,
+          "strong": 0.0023,
+          "radical": -0.00085,
+          "open": -0.00265
+        },
+        "if_no": {
+          "baseline": 0.0002,
+          "moderate": 0.0014,
+          "strong": -0.0015,
+          "radical": -0.0026,
+          "open": -0.0006
+        }
+      },
+      "E-power-through-the-lunar-night-at-a-surface-site": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0034,
+          "moderate": 0.0088,
+          "strong": 0.03145,
+          "radical": 0.09605,
+          "open": 0.1386
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0002,
+          "moderate": -0.00065,
+          "strong": 0.0008,
+          "radical": 0.0005,
+          "open": 0.00165
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "E-solar-with-storage-powers-a-lunar-polar-site-for-a-year": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00315,
+          "moderate": 0.01005,
+          "strong": 0.03295,
+          "radical": 0.0947,
+          "open": 0.1343
+        },
+        "headline_if_no": {
+          "baseline": 0.0036,
+          "moderate": 0.0092,
+          "strong": 0.0294,
+          "radical": 0.09335,
+          "open": 0.13445
+        },
+        "if_yes": {
+          "baseline": -5e-05,
+          "moderate": 0.0006,
+          "strong": 0.0023,
+          "radical": -0.00085,
+          "open": -0.00265
+        },
+        "if_no": {
+          "baseline": 0.0004,
+          "moderate": -0.00025,
+          "strong": -0.00125,
+          "radical": -0.0022,
+          "open": -0.0025
+        }
+      },
+      "E-power-delivered-from-orbit-to-the-lunar-surface-for-a-year": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00315,
+          "moderate": 0.01005,
+          "strong": 0.03295,
+          "radical": 0.0947,
+          "open": 0.1343
+        },
+        "headline_if_no": {
+          "baseline": 0.0028,
+          "moderate": 0.0099,
+          "strong": 0.0303,
+          "radical": 0.09555,
+          "open": 0.1362
+        },
+        "if_yes": {
+          "baseline": -5e-05,
+          "moderate": 0.0006,
+          "strong": 0.0023,
+          "radical": -0.00085,
+          "open": -0.00265
+        },
+        "if_no": {
+          "baseline": -0.0004,
+          "moderate": 0.00045,
+          "strong": -0.00035,
+          "radical": 0.0,
+          "open": -0.00075
+        }
+      },
+      "E-superconducting-wire-price-falls-tenfold": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "E-fusion-plant-delivers-net-electricity": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "E-compact-power-source-at-fast-drive-scale": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "E-fission-electric-space-power-system-reaches-a-hundred-megawatts": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "E-megawatt-heat-rejected-for-thirty-days-in-vacuum": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "L-heavy-launcher-100-per-year": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00315,
+          "moderate": 0.00875,
+          "strong": 0.0334,
+          "radical": 0.1004,
+          "open": 0.1414
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": -5e-05,
+          "moderate": -0.0007,
+          "strong": 0.00275,
+          "radical": 0.00485,
+          "open": 0.00445
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "L-fully-reusable-heavy-launcher-recovers-both-stages": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0027,
+          "moderate": 0.00965,
+          "strong": 0.03135,
+          "radical": 0.09285,
+          "open": 0.139
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": -0.0005,
+          "moderate": 0.0002,
+          "strong": 0.0007,
+          "radical": -0.0027,
+          "open": 0.00205
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "L-orbital-propellant-transfer-at-scale": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0035,
+          "moderate": 0.0093,
+          "strong": 0.03035,
+          "radical": 0.09555,
+          "open": 0.1439
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0003,
+          "moderate": -0.00015,
+          "strong": -0.0003,
+          "radical": 0.0,
+          "open": 0.00695
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "L-crew-lands-on-moon-in-reusable-lander": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00385,
+          "moderate": 0.01,
+          "strong": 0.03255,
+          "radical": 0.10035,
+          "open": 0.14205
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00065,
+          "moderate": 0.00055,
+          "strong": 0.0019,
+          "radical": 0.0048,
+          "open": 0.0051
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "L-launch-price-below-200-dollars-per-kg": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00375,
+          "moderate": 0.0101,
+          "strong": 0.03285,
+          "radical": 0.0975,
+          "open": 0.1388
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00055,
+          "moderate": 0.00065,
+          "strong": 0.0022,
+          "radical": 0.00195,
+          "open": 0.00185
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "L-large-structure-assembled-in-orbit": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0037,
+          "moderate": 0.0102,
+          "strong": 0.03265,
+          "radical": 0.09275,
+          "open": 0.1391
+        },
+        "headline_if_no": {
+          "baseline": 0.0031,
+          "moderate": 0.00765,
+          "strong": 0.0287,
+          "radical": 0.08755,
+          "open": 0.12805
+        },
+        "if_yes": {
+          "baseline": 0.0005,
+          "moderate": 0.00075,
+          "strong": 0.002,
+          "radical": -0.0028,
+          "open": 0.00215
+        },
+        "if_no": {
+          "baseline": -0.0001,
+          "moderate": -0.0018,
+          "strong": -0.00195,
+          "radical": -0.008,
+          "open": -0.0089
+        }
+      },
+      "L-lunar-material-delivered-to-orbit-at-scale": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0048,
+          "moderate": 0.0129,
+          "strong": 0.03645,
+          "radical": 0.10965,
+          "open": 0.1557
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0016,
+          "moderate": 0.00345,
+          "strong": 0.0058,
+          "radical": 0.0141,
+          "open": 0.01875
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "L-off-earth-material-delivered-at-scale": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0035,
+          "moderate": 0.00995,
+          "strong": 0.03085,
+          "radical": 0.09345,
+          "open": 0.13655
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0003,
+          "moderate": 0.0005,
+          "strong": 0.0002,
+          "radical": -0.0021,
+          "open": -0.0004
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "L-asteroid-material-delivered-to-orbit-at-scale": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0037,
+          "moderate": 0.01045,
+          "strong": 0.0309,
+          "radical": 0.09555,
+          "open": 0.1402
+        },
+        "headline_if_no": {
+          "baseline": 0.00355,
+          "moderate": 0.00975,
+          "strong": 0.0295,
+          "radical": 0.09605,
+          "open": 0.1354
+        },
+        "if_yes": {
+          "baseline": 0.0005,
+          "moderate": 0.001,
+          "strong": 0.00025,
+          "radical": 0.0,
+          "open": 0.00325
+        },
+        "if_no": {
+          "baseline": 0.00035,
+          "moderate": 0.0003,
+          "strong": -0.00115,
+          "radical": 0.0005,
+          "open": -0.00155
+        }
+      },
+      "L-cryogenic-propellant-stored-in-orbit-six-months-and-used": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0029,
+          "moderate": 0.00815,
+          "strong": 0.03335,
+          "radical": 0.0949,
+          "open": 0.1366
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": -0.0003,
+          "moderate": -0.0013,
+          "strong": 0.0027,
+          "radical": -0.00065,
+          "open": -0.00035
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "L-propellant-produced-off-earth-and-fired-in-a-thruster": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0036,
+          "moderate": 0.01055,
+          "strong": 0.0317,
+          "radical": 0.09955,
+          "open": 0.13915
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0004,
+          "moderate": 0.0011,
+          "strong": 0.00105,
+          "radical": 0.004,
+          "open": 0.0022
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "M-paying-customer-for-work-done-in-orbit": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "M-power-beamed-from-orbit-to-ground-at-kilowatt-scale": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "M-hundred-people-working-off-earth-for-pay": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00385,
+          "moderate": 0.0096,
+          "strong": 0.03545,
+          "radical": 0.0999,
+          "open": 0.146
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00065,
+          "moderate": 0.00015,
+          "strong": 0.0048,
+          "radical": 0.00435,
+          "open": 0.00905
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "M-off-earth-product-sold-at-a-profit": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.004,
+          "moderate": 0.01175,
+          "strong": 0.03635,
+          "radical": 0.108,
+          "open": 0.15135
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0008,
+          "moderate": 0.0023,
+          "strong": 0.0057,
+          "radical": 0.01245,
+          "open": 0.0144
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "M-commercial-insurance-written-on-a-private-lunar-asset": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00335,
+          "moderate": 0.0091,
+          "strong": 0.0328,
+          "radical": 0.0973,
+          "open": 0.1415
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00015,
+          "moderate": -0.00035,
+          "strong": 0.00215,
+          "radical": 0.00175,
+          "open": 0.00455
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "R-crewed-lunar-program-outlives-two-changes-of-backer": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0042,
+          "moderate": 0.01075,
+          "strong": 0.03215,
+          "radical": 0.09995,
+          "open": 0.13815
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.001,
+          "moderate": 0.0013,
+          "strong": 0.0015,
+          "radical": 0.0044,
+          "open": 0.0012
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "R-space-funding-holds-through-a-recession": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.0094,
+          "strong": 0.0323,
+          "radical": 0.09695,
+          "open": 0.14515
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": -5e-05,
+          "strong": 0.00165,
+          "radical": 0.0014,
+          "open": 0.0082
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "R-binding-ban-on-debris-creating-anti-satellite-tests": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "R-off-earth-resource-rights-recognised-by-major-powers": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0038,
+          "moderate": 0.01165,
+          "strong": 0.03405,
+          "radical": 0.1005,
+          "open": 0.1464
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0006,
+          "moderate": 0.0022,
+          "strong": 0.0034,
+          "radical": 0.00495,
+          "open": 0.00945
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "R-off-earth-site-accepts-permanent-residents": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "R-us-and-china-recognise-keep-out-zones-around-off-earth-installations": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0035,
+          "moderate": 0.0106,
+          "strong": 0.03345,
+          "radical": 0.1028,
+          "open": 0.1423
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.0003,
+          "moderate": 0.00115,
+          "strong": 0.0028,
+          "radical": 0.00725,
+          "open": 0.00535
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "R-space-traffic-management-authority-among-major-powers": {
+        "reaches_headline": true,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.00405,
+          "moderate": 0.0108,
+          "strong": 0.0346,
+          "radical": 0.10375,
+          "open": 0.14695
+        },
+        "headline_if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_yes": {
+          "baseline": 0.00085,
+          "moderate": 0.00135,
+          "strong": 0.00395,
+          "radical": 0.0082,
+          "open": 0.01
+        },
+        "if_no": {
+          "baseline": -0.0032,
+          "moderate": -0.00945,
+          "strong": -0.03065,
+          "radical": -0.09555,
+          "open": -0.13695
+        }
+      },
+      "W-dog-rapamycin-trial-reports-longer-life": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "W-regulator-accepts-aging-as-an-indication": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "W-composite-aging-trial-positive-in-humans": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "W-first-drug-approved-to-slow-aging": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "W-human-therapy-cuts-death-rate-in-older-adults": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "W-verified-human-lifespan-passes-122": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      },
+      "W-regulator-accepts-a-biological-measure-of-aging-as-a-trial-endpoint": {
+        "reaches_headline": false,
+        "headline": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_yes": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "headline_if_no": {
+          "baseline": 0.0032,
+          "moderate": 0.00945,
+          "strong": 0.03065,
+          "radical": 0.09555,
+          "open": 0.13695
+        },
+        "if_yes": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        },
+        "if_no": {
+          "baseline": 0.0,
+          "moderate": 0.0,
+          "strong": 0.0,
+          "radical": 0.0,
+          "open": 0.0
+        }
+      }
+    }
+  },
+  "next_steps": [
+    {
+      "id": "R-crewed-lunar-program-outlives-two-changes-of-backer",
+      "name": "A crewed lunar program, government or commercial, keeps flying across two changes of its principal backer",
+      "factor": "R",
+      "horizon": "mid",
+      "chance": {
+        "baseline": 0.7411,
+        "moderate": 0.78405,
+        "strong": 0.8297,
+        "radical": 0.87665,
+        "open": 0.9053
+      },
+      "if_yes": {
+        "baseline": 0.001,
+        "moderate": 0.0013,
+        "strong": 0.0015,
+        "radical": 0.0044,
+        "open": 0.0012
+      },
+      "headline_if_yes": {
+        "baseline": 0.0042,
+        "moderate": 0.01075,
+        "strong": 0.03215,
+        "radical": 0.09995,
+        "open": 0.13815
+      }
+    },
+    {
+      "id": "R-space-traffic-management-authority-among-major-powers",
+      "name": "A space traffic authority among the major powers can enforce rules on maneuvers and launch windows",
+      "factor": "R",
+      "horizon": "root",
+      "chance": {
+        "baseline": 0.37425,
+        "moderate": 0.45375,
+        "strong": 0.57655,
+        "radical": 0.7446,
+        "open": 0.8107
+      },
+      "if_yes": {
+        "baseline": 0.00085,
+        "moderate": 0.00135,
+        "strong": 0.00395,
+        "radical": 0.0082,
+        "open": 0.01
+      },
+      "headline_if_yes": {
+        "baseline": 0.00405,
+        "moderate": 0.0108,
+        "strong": 0.0346,
+        "radical": 0.10375,
+        "open": 0.14695
+      }
+    },
+    {
+      "id": "B-crewed-spin-gravity-demonstration",
+      "name": "A crew lives for a month in a spinning spacecraft that produces artificial gravity",
+      "factor": "B",
+      "horizon": "leaf",
+      "chance": {
+        "baseline": 0.66905,
+        "moderate": 0.71525,
+        "strong": 0.7569,
+        "radical": 0.86835,
+        "open": 0.8938
+      },
+      "if_yes": {
+        "baseline": 0.0008,
+        "moderate": -0.0005,
+        "strong": 0.00075,
+        "radical": -0.0003,
+        "open": 0.00395
+      },
+      "headline_if_yes": {
+        "baseline": 0.004,
+        "moderate": 0.00895,
+        "strong": 0.0314,
+        "radical": 0.09525,
+        "open": 0.1409
+      }
+    },
+    {
+      "id": "R-off-earth-resource-rights-recognised-by-major-powers",
+      "name": "The United States and China both recognize the same rules for owning what is mined off Earth",
+      "factor": "R",
+      "horizon": "root",
+      "chance": {
+        "baseline": 0.4576,
+        "moderate": 0.54275,
+        "strong": 0.66915,
+        "radical": 0.8116,
+        "open": 0.8674
+      },
+      "if_yes": {
+        "baseline": 0.0006,
+        "moderate": 0.0022,
+        "strong": 0.0034,
+        "radical": 0.00495,
+        "open": 0.00945
+      },
+      "headline_if_yes": {
+        "baseline": 0.0038,
+        "moderate": 0.01165,
+        "strong": 0.03405,
+        "radical": 0.1005,
+        "open": 0.1464
+      }
+    },
+    {
+      "id": "B-major-operation-under-anaesthesia-performed-off-earth",
+      "name": "A major operation under anesthesia is performed off Earth and the patient survives",
+      "factor": "B",
+      "horizon": "mid",
+      "chance": {
+        "baseline": 0.4561,
+        "moderate": 0.5443,
+        "strong": 0.66945,
+        "radical": 0.8449,
+        "open": 0.8915
+      },
+      "if_yes": {
+        "baseline": 0.00055,
+        "moderate": 0.0012,
+        "strong": 0.0029,
+        "radical": 0.00435,
+        "open": 0.00435
+      },
+      "headline_if_yes": {
+        "baseline": 0.00375,
+        "moderate": 0.01065,
+        "strong": 0.03355,
+        "radical": 0.0999,
+        "open": 0.1413
+      }
+    },
+    {
+      "id": "L-large-structure-assembled-in-orbit",
+      "name": "A structure more than a hundred meters across is assembled in orbit from separately launched parts",
+      "factor": "L",
+      "horizon": "mid",
+      "chance": {
+        "baseline": 0.58255,
+        "moderate": 0.66715,
+        "strong": 0.8145,
+        "radical": 0.9011,
+        "open": 0.9231
+      },
+      "if_yes": {
+        "baseline": 0.0005,
+        "moderate": 0.00075,
+        "strong": 0.002,
+        "radical": -0.0028,
+        "open": 0.00215
+      },
+      "headline_if_yes": {
+        "baseline": 0.0037,
+        "moderate": 0.0102,
+        "strong": 0.03265,
+        "radical": 0.09275,
+        "open": 0.1391
+      }
+    },
+    {
+      "id": "L-asteroid-material-delivered-to-orbit-at-scale",
+      "name": "A hundred tonnes of material from an asteroid are delivered to orbit around Earth or the Moon in one year",
+      "factor": "L",
+      "horizon": "root",
+      "chance": {
+        "baseline": 0.1062,
+        "moderate": 0.1671,
+        "strong": 0.28745,
+        "radical": 0.4561,
+        "open": 0.536
+      },
+      "if_yes": {
+        "baseline": 0.0005,
+        "moderate": 0.001,
+        "strong": 0.00025,
+        "radical": 0.0,
+        "open": 0.00325
+      },
+      "headline_if_yes": {
+        "baseline": 0.0037,
+        "moderate": 0.01045,
+        "strong": 0.0309,
+        "radical": 0.09555,
+        "open": 0.1402
+      }
+    },
+    {
+      "id": "D-high-power-solar-electric-propulsion-in-routine-use",
+      "name": "Megawatt solar-electric propulsion is used on several missions a year",
+      "factor": "D",
+      "horizon": "root",
+      "chance": {
+        "baseline": 0.49785,
+        "moderate": 0.58535,
+        "strong": 0.69065,
+        "radical": 0.7987,
+        "open": 0.84445
+      },
+      "if_yes": {
+        "baseline": 0.0004,
+        "moderate": 0.00095,
+        "strong": 0.0009,
+        "radical": -0.00175,
+        "open": 0.00085
+      },
+      "headline_if_yes": {
+        "baseline": 0.0036,
+        "moderate": 0.0104,
+        "strong": 0.03155,
+        "radical": 0.0938,
+        "open": 0.1378
+      }
+    },
+    {
+      "id": "L-propellant-produced-off-earth-and-fired-in-a-thruster",
+      "name": "A tonne of propellant made from off-Earth material is fired in a rocket engine",
+      "factor": "L",
+      "horizon": "mid",
+      "chance": {
+        "baseline": 0.50045,
+        "moderate": 0.59515,
+        "strong": 0.73975,
+        "radical": 0.8702,
+        "open": 0.90195
+      },
+      "if_yes": {
+        "baseline": 0.0004,
+        "moderate": 0.0011,
+        "strong": 0.00105,
+        "radical": 0.004,
+        "open": 0.0022
+      },
+      "headline_if_yes": {
+        "baseline": 0.0036,
+        "moderate": 0.01055,
+        "strong": 0.0317,
+        "radical": 0.09955,
+        "open": 0.13915
+      }
+    },
+    {
+      "id": "R-us-and-china-recognise-keep-out-zones-around-off-earth-installations",
+      "name": "The United States and China recognize each other's keep-out zones around off-Earth installations",
+      "factor": "R",
+      "horizon": "mid",
+      "chance": {
+        "baseline": 0.5001,
+        "moderate": 0.57885,
+        "strong": 0.68095,
+        "radical": 0.81455,
+        "open": 0.8669
+      },
+      "if_yes": {
+        "baseline": 0.0003,
+        "moderate": 0.00115,
+        "strong": 0.0028,
+        "radical": 0.00725,
+        "open": 0.00535
+      },
+      "headline_if_yes": {
+        "baseline": 0.0035,
+        "moderate": 0.0106,
+        "strong": 0.03345,
+        "radical": 0.1028,
+        "open": 0.1423
+      }
+    },
+    {
+      "id": "B-staple-crop-grown-from-seed-to-harvest-off-earth",
+      "name": "A staple crop is grown from seed to harvest off Earth",
+      "factor": "B",
+      "horizon": "leaf",
+      "chance": {
+        "baseline": 0.70825,
+        "moderate": 0.78325,
+        "strong": 0.8655,
+        "radical": 0.9248,
+        "open": 0.94075
+      },
+      "if_yes": {
+        "baseline": 0.00025,
+        "moderate": -0.00105,
+        "strong": 0.00145,
+        "radical": -0.00375,
+        "open": 0.0011
+      },
+      "headline_if_yes": {
+        "baseline": 0.00345,
+        "moderate": 0.0084,
+        "strong": 0.0321,
+        "radical": 0.0918,
+        "open": 0.13805
+      }
+    },
+    {
+      "id": "B-shielding-halves-deep-space-radiation-dose",
+      "name": "A shielding system flown in space cuts the deep-space radiation dose to a crew by half",
+      "factor": "B",
+      "horizon": "mid",
+      "chance": {
+        "baseline": 0.4913,
+        "moderate": 0.5439,
+        "strong": 0.62335,
+        "radical": 0.76215,
+        "open": 0.81375
+      },
+      "if_yes": {
+        "baseline": 0.00015,
+        "moderate": 0.001,
+        "strong": 0.00355,
+        "radical": 0.00755,
+        "open": 0.00825
+      },
+      "headline_if_yes": {
+        "baseline": 0.00335,
+        "moderate": 0.01045,
+        "strong": 0.0342,
+        "radical": 0.1031,
+        "open": 0.1452
+      }
+    },
+    {
+      "id": "M-commercial-insurance-written-on-a-private-lunar-asset",
+      "name": "A commercial syndicate insures a privately owned lunar asset for a million-dollar premium",
+      "factor": "M",
+      "horizon": "leaf",
+      "chance": {
+        "baseline": 0.6661,
+        "moderate": 0.74485,
+        "strong": 0.82135,
+        "radical": 0.88955,
+        "open": 0.91465
+      },
+      "if_yes": {
+        "baseline": 0.00015,
+        "moderate": -0.00035,
+        "strong": 0.00215,
+        "radical": 0.00175,
+        "open": 0.00455
+      },
+      "headline_if_yes": {
+        "baseline": 0.00335,
+        "moderate": 0.0091,
+        "strong": 0.0328,
+        "radical": 0.0973,
+        "open": 0.1415
+      }
+    },
+    {
+      "id": "D-nuclear-propulsion-changes-orbit-in-space",
+      "name": "A nuclear-powered engine produces a kilometer per second of velocity change in space",
+      "factor": "D",
+      "horizon": "mid",
+      "chance": {
+        "baseline": 0.58765,
+        "moderate": 0.6869,
+        "strong": 0.8116,
+        "radical": 0.90255,
+        "open": 0.9284
+      },
+      "if_yes": {
+        "baseline": 5e-05,
+        "moderate": -0.00055,
+        "strong": 0.0026,
+        "radical": -0.003,
+        "open": -0.0011
+      },
+      "headline_if_yes": {
+        "baseline": 0.00325,
+        "moderate": 0.0089,
+        "strong": 0.03325,
+        "radical": 0.09255,
+        "open": 0.13585
+      }
+    },
+    {
+      "id": "R-space-funding-holds-through-a-recession",
+      "name": "Space spending recovers within three years of the next recession",
+      "factor": "R",
+      "horizon": "mid",
+      "chance": {
+        "baseline": 0.7617,
+        "moderate": 0.7821,
+        "strong": 0.80865,
+        "radical": 0.864,
+        "open": 0.86595
+      },
+      "if_yes": {
+        "baseline": 0.0,
+        "moderate": -5e-05,
+        "strong": 0.00165,
+        "radical": 0.0014,
+        "open": 0.0082
+      },
+      "headline_if_yes": {
+        "baseline": 0.0032,
+        "moderate": 0.0094,
+        "strong": 0.0323,
+        "radical": 0.09695,
+        "open": 0.14515
+      }
+    },
+    {
+      "id": "E-fission-reactor-runs-on-lunar-surface",
+      "name": "A nuclear reactor runs on the lunar surface for a year",
+      "factor": "E",
+      "horizon": "mid",
+      "chance": {
+        "baseline": 0.6693,
+        "moderate": 0.76625,
+        "strong": 0.86635,
+        "radical": 0.92605,
+        "open": 0.93995
+      },
+      "if_yes": {
+        "baseline": -5e-05,
+        "moderate": 0.0006,
+        "strong": 0.0023,
+        "radical": -0.00085,
+        "open": -0.00265
+      },
+      "headline_if_yes": {
+        "baseline": 0.00315,
+        "moderate": 0.01005,
+        "strong": 0.03295,
+        "radical": 0.0947,
+        "open": 0.1343
+      }
+    },
+    {
+      "id": "E-solar-with-storage-powers-a-lunar-polar-site-for-a-year",
+      "name": "Solar panels with storage keep a lunar polar site powered through a whole year",
+      "factor": "E",
+      "horizon": "mid",
+      "chance": {
+        "baseline": 0.62855,
+        "moderate": 0.7193,
+        "strong": 0.8212,
+        "radical": 0.88815,
+        "open": 0.91335
+      },
+      "if_yes": {
+        "baseline": -5e-05,
+        "moderate": 0.0006,
+        "strong": 0.0023,
+        "radical": -0.00085,
+        "open": -0.00265
+      },
+      "headline_if_yes": {
+        "baseline": 0.00315,
+        "moderate": 0.01005,
+        "strong": 0.03295,
+        "radical": 0.0947,
+        "open": 0.1343
+      }
+    },
+    {
+      "id": "E-power-delivered-from-orbit-to-the-lunar-surface-for-a-year",
+      "name": "Power sent down from orbit keeps a site on the Moon running for a year",
+      "factor": "E",
+      "horizon": "root",
+      "chance": {
+        "baseline": 0.10875,
+        "moderate": 0.15685,
+        "strong": 0.2572,
+        "radical": 0.397,
+        "open": 0.48195
+      },
+      "if_yes": {
+        "baseline": -5e-05,
+        "moderate": 0.0006,
+        "strong": 0.0023,
+        "radical": -0.00085,
+        "open": -0.00265
+      },
+      "headline_if_yes": {
+        "baseline": 0.00315,
+        "moderate": 0.01005,
+        "strong": 0.03295,
+        "radical": 0.0947,
+        "open": 0.1343
+      }
+    },
+    {
+      "id": "L-cryogenic-propellant-stored-in-orbit-six-months-and-used",
+      "name": "Ten tonnes of cryogenic propellant are kept in orbit for six months and then burned",
+      "factor": "L",
+      "horizon": "leaf",
+      "chance": {
+        "baseline": 0.75915,
+        "moderate": 0.81805,
+        "strong": 0.8676,
+        "radical": 0.9285,
+        "open": 0.9385
+      },
+      "if_yes": {
+        "baseline": -0.0003,
+        "moderate": -0.0013,
+        "strong": 0.0027,
+        "radical": -0.00065,
+        "open": -0.00035
+      },
+      "headline_if_yes": {
+        "baseline": 0.0029,
+        "moderate": 0.00815,
+        "strong": 0.03335,
+        "radical": 0.0949,
+        "open": 0.1366
+      }
+    },
+    {
+      "id": "L-fully-reusable-heavy-launcher-recovers-both-stages",
+      "name": "A heavy launcher recovers both of its stages intact from one orbital flight",
+      "factor": "L",
+      "horizon": "leaf",
+      "chance": {
+        "baseline": 0.92535,
+        "moderate": 0.9416,
+        "strong": 0.95595,
+        "radical": 0.9676,
+        "open": 0.97075
+      },
+      "if_yes": {
+        "baseline": -0.0005,
+        "moderate": 0.0002,
+        "strong": 0.0007,
+        "radical": -0.0027,
+        "open": 0.00205
+      },
+      "headline_if_yes": {
+        "baseline": 0.0027,
+        "moderate": 0.00965,
+        "strong": 0.03135,
+        "radical": 0.09285,
+        "open": 0.139
+      }
+    }
+  ]
+}

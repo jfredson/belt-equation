@@ -1,0 +1,180 @@
+[scan]
+date = 2026-12-20
+ran_at = "2026-12-21T02:09:52Z"
+scope = "weekly"
+nodes_checked = 17
+searches = 44
+commit_before = "9b89bee"
+discovery_sources = 7
+note = "Weekly scope: the 17 eligible leaves read. Nothing moved. Starship Flight 16, which is to try to catch both stages, was stopped about 20 minutes before liftoff on 2026-12-20 and moved to no earlier than 2026-12-21, so no launch step changed this week. Science named the impact of AI on mathematics, including the Riemann hypothesis proof checked in the Lean language in November, its 2026 Breakthrough of the Year on 2026-12-17; that was read against the first Contact Clause rung and is in the ledger as a held-steady entry. The seven missions with milestones in the next sixty days were read with no change. The discovery watch read all seven sources."
+
+[[item]]
+node = "B-mammal-born-and-weaned-in-partial-gravity"
+verdict = "quiet"
+queries = ["mice born in space partial gravity centrifuge reproduction study December 2026", "JAXA Kibo mouse habitat unit lunar gravity offspring peer-reviewed"]
+found = "No report of a mammal conceived, born and weaned at sustained partial gravity. JAXA's partial-gravity mouse studies, MHU-8 included, use adult males whose offspring are born on Earth, and no offspring result has been published."
+
+[[item]]
+node = "B-crewed-spin-gravity-demonstration"
+verdict = "quiet"
+queries = ["Vast Haven-1 launch date artificial gravity spinning station news December 2026", "crewed rotating spacecraft artificial gravity month-long crew demonstration announced"]
+found = "No crewed rotating spacecraft has flown or been given a flight date. Haven-1 is still listed for early 2027, uncrewed at launch and not spinning, and the larger spinning designs remain proposals."
+
+[[item]]
+node = "B-staple-crop-grown-from-seed-to-harvest-off-earth"
+verdict = "quiet"
+queries = ["wheat rice potato grown in space harvest kilogram Tiangong ISS crop December 2026", "space station staple crop seed-to-seed harvest results agency report 2026"]
+found = "Nothing new between 2026-12-13 and 2026-12-20. The Tiangong rice harvests of August and October 2026 have no published weight, and nothing near a one-kilogram harvest has been reported."
+
+[[item]]
+node = "C1"
+verdict = "noted"
+queries = ["AI discovered proof peer-reviewed journal mathematics breakthrough December 2026", "Riemann hypothesis Lean proof Alpöge Claude reaction mathematicians December 2026", "AlphaEvolve mathematical discoveries paper journal publication accepted", "Erdős unit distance conjecture disproof OpenAI journal published arXiv 2605.20695", "AlphaTensor Nature 2022 47 multiplications 4x4 matrices modulo 2"]
+found = "On 2026-12-17 Science named the impact of AI on mathematics its 2026 Breakthrough of the Year, citing the Riemann hypothesis proof that Levent Alpöge released with Claude on 2026-11-20 and Lean's checkers certified on 2026-11-21; it says no account a person can read exists yet, and neither that proof nor the other AI results it names has been through peer review, so the criterion is not met and nothing moves. On the verify list: AlphaEvolve's mathematics paper (arXiv 2511.02864, last revised 2025-12-22) and the remarks on the Erdős unit-distance disproof (arXiv 2605.20695, posted 2026-05-20) still carry no journal reference; AlphaTensor's facts hold as stated (Nature, 2022-10-05, 47 multiplications for four-by-four matrices modulo 2); no journal has published the Riemann proof; FunSearch is left until after 2026-12-31 as the list says."
+sources = ["https://www.science.org/content/article/breakthrough-2026", "https://www.yahoo.com/news/science/articles/science-journal-hails-ai-revolution-200336690.html", "https://arxiv.org/abs/2511.02864", "https://arxiv.org/abs/2605.20695"]
+
+[[item]]
+node = "E-megawatt-spacecraft-operates-in-orbit"
+verdict = "quiet"
+queries = ["megawatt spacecraft power in orbit launched December 2026", "orbital data center high-power satellite 1 MW solar array operating results"]
+found = "No spacecraft near a megawatt flew between 2026-12-13 and 2026-12-20. The largest designs reported, such as SpaceX's AI1 at about 150 kilowatts and Cowboy Space's one-megawatt data center, are still plans."
+
+[[item]]
+node = "E-megawatt-heat-rejected-for-thirty-days-in-vacuum"
+verdict = "quiet"
+queries = ["space radiator megawatt heat rejection flight test 2026", "NASA fission surface power radiator thermal rejection in-space test December 2026"]
+found = "No megawatt radiator has flown. NASA's MARVL radiator, sized for about four megawatts, is still a design study, and its 2026 papers note that the high-emissivity coatings it needs have not yet been demonstrated in flight."
+
+[[item]]
+node = "L-heavy-launcher-100-per-year"
+verdict = "quiet"
+queries = ["Starship Flight 16 launch December 2026", "Starship launches 2026 total orbital flights count year"]
+found = "No Starship flew between 2026-12-13 and 2026-12-20: Flight 16 was stopped about 20 minutes before liftoff on 2026-12-20 and moved to no earlier than 2026-12-21. The 2026 total stays at a handful of flights, far from a hundred."
+
+[[item]]
+node = "L-fully-reusable-heavy-launcher-recovers-both-stages"
+verdict = "quiet"
+queries = ["SpaceX Starship booster ship catch both stages recovered flight 16 result", "Starship Flight 16 launches double catch booster ship tower Starbase", "\"Flight 16\" Starship liftoff booster caught December 20"]
+found = "Flight 16 (Booster 23, Ship 43), which is to try to catch both stages, did not fly on 2026-12-20: Space.com reported the attempt stopped about 20 minutes before liftoff and the next try set for no earlier than 2026-12-21. No flight has yet brought both stages home."
+
+[[item]]
+node = "L-orbital-propellant-transfer-at-scale"
+verdict = "quiet"
+queries = ["Starship ship-to-ship propellant transfer test NASA HLS December 2026", "orbital refueling Starship tanker depot first transfer date 2027 SpaceX statement"]
+found = "No ship-to-ship propellant transfer has happened. NASA's October 2026 schedule and SpaceX's own statement of 2026-10-20 both place the first transfer in early 2027."
+
+[[item]]
+node = "L-crew-lands-on-moon-in-reusable-lander"
+verdict = "quiet"
+queries = ["Artemis IV crewed lunar landing lander Starship Blue Moon NASA update December 2026", "astronauts land on Moon reusable lander news"]
+found = "No change: Artemis III remains a docking test in Earth orbit planned for 2027, and the first crewed landing is Artemis IV in early 2028, with both SpaceX and Blue Origin still in the running for the lander."
+
+[[item]]
+node = "L-cryogenic-propellant-stored-in-orbit-six-months-and-used"
+verdict = "quiet"
+queries = ["cryogenic propellant long-duration storage orbit boil-off demonstration LOXSAT Eta Space 2026", "liquid oxygen methane depot in orbit months zero boil-off flight results"]
+found = "No in-orbit storage result. LOXSAT, a small liquid oxygen storage test, has reported no flight results, and no flight has held tonnes of cryogenic propellant for months."
+
+[[item]]
+node = "M-paying-customer-for-work-done-in-orbit"
+verdict = "quiet"
+queries = ["in-space manufacturing orbital compute revenue commercial customer 10-K filing 2026", "Varda Space revenue private customer pharmaceutical in-orbit processing December 2026"]
+found = "No filing or audited statement reports ten million dollars of earned revenue from an unaffiliated private customer for computing, manufacturing or processing in orbit. Varda's deal with United Therapeutics, announced in May 2026, has no published revenue."
+
+[[item]]
+node = "M-power-beamed-from-orbit-to-ground-at-kilowatt-scale"
+verdict = "quiet"
+queries = ["space-based solar power beamed from orbit to ground kilowatt demonstration 2026", "Aetherflux Cowboy Space Reason-1 power beaming results ground receiver watts"]
+found = "No orbit-to-ground kilowatt result has been published. The kilowatt-scale demonstrations reported are from aircraft or on the ground, and the orbital pilots (Virtus Solis, Overview Energy) are planned for 2027 and 2028."
+
+[[item]]
+node = "M-commercial-insurance-written-on-a-private-lunar-asset"
+verdict = "quiet"
+queries = ["lunar lander insurance policy premium underwriter 2026 private Moon mission", "space insurance market lunar asset coverage syndicate Lloyd's December 2026"]
+found = "No insurer or insured has disclosed a policy on a private lunar asset with a premium of a million dollars or more. Only market commentary on growing capacity turned up, with no named policy or premium."
+
+[[item]]
+node = "W-dog-rapamycin-trial-reports-longer-life"
+verdict = "quiet"
+queries = ["Dog Aging Project TRIAD rapamycin trial results lifespan", "rapamycin dogs lifespan study published December 2026 news"]
+found = "No lifespan result. TRIAD is still described as in progress, and its only peer-reviewed paper is the 2025 design and rationale in GeroScience."
+
+[[item]]
+node = "W-regulator-accepts-aging-as-an-indication"
+verdict = "quiet"
+queries = ["FDA aging indication guidance approval pathway December 2026", "EMA FDA epigenetic clock biomarker of aging primary endpoint accepted trial 2026"]
+found = "Neither the FDA nor the EMA has issued guidance, made a pathway decision or approved a label naming aging as an indication. The July 2026 Reagan-Udall meeting summary says no such pathway exists, and the FDA's planned regulatory science document on aging has not appeared."
+reused = ["EMA FDA epigenetic clock biomarker of aging primary endpoint accepted trial 2026: first run for W-regulator-accepts-a-biological-measure-of-aging-as-a-trial-endpoint; it also returned the regulators' current statements on aging as a target of approval, which is this step's criterion."]
+
+[[item]]
+node = "W-regulator-accepts-a-biological-measure-of-aging-as-a-trial-endpoint"
+verdict = "quiet"
+queries = ["EMA FDA epigenetic clock biomarker of aging primary endpoint accepted trial 2026", "FDA aging indication guidance approval pathway December 2026"]
+found = "No regulator has accepted an aging clock as a primary endpoint. The July 2026 Reagan-Udall summary says no aging biomarker has reached validated or reasonably-likely surrogate status, and clocks appear in registered trials only as exploratory measures."
+reused = ["FDA aging indication guidance approval pathway December 2026: first run for W-regulator-accepts-aging-as-an-indication; it returned the July 2026 Reagan-Udall summary, which reports the status of aging biomarkers as endpoints, this step's criterion."]
+
+[[mission]]
+mission = "astroforge"
+milestone = "Its second spacecraft, DeepSpace-2, launches"
+change = "checked"
+queries = ["AstroForge DeepSpace-2 launch date update", "AstroForge March 2027 launch DeepSpace-2 IM-3 Falcon 9"]
+found = "Still between late 2026 and 2027: AstroForge's DeepSpace-2 page, read on 2026-12-20, says both \"Launching 2027\" and \"the fourth quarter of 2026\". The company's home page now says \"Launching March 2027\" without naming the spacecraft, so the listed dates are left as they are until the mission's own page agrees."
+
+[[mission]]
+mission = "tianwen-2"
+milestone = "Goes on taking samples and studying the asteroid, as long as the spacecraft stays safe"
+change = "checked"
+queries = ["Tianwen-2 second sampling asteroid Kamoʻoalewa December 2026"]
+found = "No second sampling reported by 2026-12-20. The Planetary Society expects a second attempt by a new anchor-and-attach method, with departure from the asteroid on 2027-04-24."
+
+[[mission]]
+mission = "artemis"
+milestone = "Artemis III: a crew tests docking with one or both Moon landers in orbit around Earth"
+change = "checked"
+queries = ["Artemis III 2027 Orion docking test launch date NASA update December 2026", "Artemis IV crewed lunar landing lander Starship Blue Moon NASA update December 2026"]
+found = "Still 2027. Reports give mid-2027 and late 2027, and NASA has set no launch date."
+
+[[mission]]
+mission = "starship"
+milestone = "One Starship refuels another in orbit, the first time"
+change = "checked"
+queries = ["Starship ship-to-ship propellant transfer test NASA HLS December 2026", "orbital refueling Starship tanker depot first transfer date 2027 SpaceX statement"]
+found = "Still early 2027, from NASA's October 2026 schedule and SpaceX's statement of 2026-10-20. Flight 16 was stopped before liftoff on 2026-12-20 and is set for no earlier than 2026-12-21."
+
+[[mission]]
+mission = "change-7-8"
+milestone = "Chang'e 7 launches to look for ice in the south pole's shadowed craters"
+change = "checked"
+queries = ["Chang'e-7 launch date 2027 CNSA south pole"]
+found = "Still 2027, with no new date given since the launch was put off on 2026-08-23."
+
+[[mission]]
+mission = "hera"
+milestone = "Releases its two small satellites, Milani and Juventas"
+change = "checked"
+queries = ["ESA Hera Milani Juventas cubesat release January 2027", "Hera spacecraft Didymos December 2026 news closer orbit cubesats"]
+found = "Still January 2027: ESA's release of 2026-12-17 says the two CubeSats will be deployed during January."
+sources = ["https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion"]
+
+[[mission]]
+mission = "haven-1"
+milestone = "Launches"
+change = "checked"
+queries = ["Vast Haven-1 Vast-1 crew launch schedule site:vastspace.com", "Vast Haven-1 launch date artificial gravity spinning station news December 2026"]
+found = "Still 2027, with the first crew, Vast-1, to follow no earlier than 2027; no new date between 2026-12-13 and 2026-12-20."
+
+[[discovery]]
+title = "A new comet, C/2026 X2 (Liao-Gao), found from China, and a second piece of it"
+date = 2026-12-15
+source = "https://www.minorplanetcenter.net/mpec/K26/K26XP8.html"
+found = "The Minor Planet Center announced on 2026-12-15 a comet first reported on 2026-12-07 by X. Liao at Xingming Observatory, due closest to the Sun on 2027-01-15 at about 0.67 of Earth's distance, and on 2026-12-18 gave a second piece of it its own designation, C/2026 X2-B."
+node = "none"
+via = "Minor Planet Center, recent circulars"
+
+[[discovery]]
+title = "Hera's closest view yet of Didymos and Dimorphos, from 17 kilometers"
+date = 2026-12-17
+source = "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion"
+found = "ESA released on 2026-12-17 an image Hera took on 2026-12-13 from about 17 kilometers, at about 1.7 meters a pixel, the most detailed view yet of the pair, as the spacecraft began its detailed survey 13 to 25 kilometers out."
+node = "none"
+via = "ESA, top news"

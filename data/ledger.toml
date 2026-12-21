@@ -925,3 +925,22 @@ source = "https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person
 checked_against = ["W-verified-human-lifespan-passes-122"]
 author = "scan"
 snapshot = "2026-12-13-scan"
+
+[[entry]]
+id = "2026-12-20-science-breakthrough-ai-mathematics"
+date = 2026-12-20
+occurred_on = 2026-12-17
+kind = "held-steady"
+title = "Science named AI's impact on mathematics its 2026 Breakthrough of the Year, but none of the results it names is peer reviewed yet, so the first Contact Clause rung stays where it was"
+body = """
+On 2026-12-17 the journal Science named the impact of AI on mathematics its 2026 Breakthrough of the
+Year, citing among other results the proof of the Riemann hypothesis that Levent Alpöge released with
+Claude on 2026-11-20, which the Lean language's checkers certified the next day. It was widely reported.
+The first Contact Clause rung asks for a result whose key idea came from the system, verified, and
+acknowledged as beyond human work in the peer-reviewed record. Science notes that no account of the
+Riemann proof a person can read exists yet and that these proofs have not been through peer review,
+so the criterion is not met and no number moved."""
+source = "https://www.science.org/content/article/breakthrough-2026"
+checked_against = ["C1"]
+author = "scan"
+snapshot = "2026-12-20-scan"
