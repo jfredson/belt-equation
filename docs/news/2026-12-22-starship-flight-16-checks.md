@@ -98,3 +98,18 @@ uses no coined phrase, and does not open like the site's recent titles.
 
 Every link in the post was requested again on the evening of 2026-12-22; Spaceflight Now, SpaceX and the two Space.com
 reports were read in a browser.
+
+## Revised the same evening: how soon a hundred flights a year
+
+John, 2026-12-22, after publishing: giving the 2071 chance for the hundred-flight year is "a little out of focus for this article"; the post
+should say "how soon it is likely to happen now" and what the ramp-up looks like. Sources, read that evening:
+
+- SpaceX's call of 2026-10-20 (The Motley Fool): Musk, "We expect Starship to fly weekly at some point in the first half next year", "twice
+  weekly or maybe even more frequently than that by the end of next year", "a little bit of refurbishment that's needed between each flight".
+- SpaceQ, 2026-10-14: 25 launches a year from Starbase now, 100 in the first phase of the request under review; 44 from Launch Complex 39A;
+  76 from Space Launch Complex 37, approved by the Air Force, pending an FAA airspace review.
+- Space.com, 2026-12-22: the first Florida flight is expected in late January 2027; SpaceX wants about 100,000 of its newest satellites.
+- Wikipedia's Falcon list: first booster landing December 2015; 96 Falcon launches in 2023 (91 Falcon 9), 132 Falcon 9 launches in 2024.
+- Worked out here: November 13th to December 21st is 38 days, so about ten flights a year. One a week from mid-year at the latest, rising to two a week
+  by December, comes to fewer than a hundred in 2027.
+- "2029 or 2030" is a judgment, proposed by the session for John to approve. It changes no probability in the tree.
