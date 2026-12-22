@@ -2,6 +2,10 @@
 
 Every change to the tree, the definitions, or the headline numbers, with absolute dates. Newest first.
 
+## 2026-12-21
+
+- The About page says what the site asks in one plain sentence, and the step on a year in partial gravity says why it matters for settling the Moon or Mars. Wording only; no test, probability or headline changes.
+
 ## 2026-12-20
 
 - Weekly scan (scheduled task, 2026-12-20): 17 nodes read, 0 moved, 0 resolved, 0 flagged for John; record at data/scans/2026-12-20.toml. Science's naming of AI's impact on mathematics as its 2026 Breakthrough of the Year (2026-12-17) was read against the first Contact Clause rung and is in the ledger as a held-steady entry; no number moved. Starship Flight 16 was stopped before liftoff on 2026-12-20. 2 discoveries in the solar system: a new comet, C/2026 X2 (Liao-Gao), and a second piece of it (Minor Planet Center, 2026-12-15 and 2026-12-18), and Hera's closest view yet of Didymos and Dimorphos, from 17 kilometers (ESA, 2026-12-17).
