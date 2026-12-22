@@ -5,7 +5,7 @@ Every change to the tree, the definitions, or the headline numbers, with absolut
 ## 2026-12-22
 
 - Missions: Starship's Flight 16 is added. The launch tower caught its booster on 2026-12-21 and its upper stage on 2026-12-22, the first flight to bring both parts home. No test, probability or headline changes.
-- News (draft, not yet published): a mission news post on Starship's Flight 16 (docs/news/2026-12-22-starship-flight-16-checks.md).
+- News: a mission news post, "For the first time, SpaceX catches both halves of Starship after one flight to orbit". No test, probability or headline changes; the post says why.
 - **The home page and every news post have an email signup.** News from this site goes out in the Sentient Horizons newsletter, along with new essays and news from the sister sites. No test, probability or headline changes.
 
 ## 2026-12-21
