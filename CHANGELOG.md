@@ -2,6 +2,10 @@
 
 Every change to the tree, the definitions, or the headline numbers, with absolute dates. Newest first.
 
+## 2026-12-22
+
+- **The home page and every news post have an email signup.** News from this site goes out in the Sentient Horizons newsletter, along with new essays and news from the sister sites. No test, probability or headline changes.
+
 ## 2026-12-21
 
 - The About page says what the site asks in one plain sentence, and the step on a year in partial gravity says why it matters for settling the Moon or Mars. Wording only; no test, probability or headline changes.
