@@ -755,3 +755,6 @@ a.dim:hover { color: var(--accent); }
 .footer-follow { margin: 4px 0 0; font-size: 12.5px; }
 .footer-follow a { color: var(--muted); }
 .news-follow { font-family: var(--sans); font-size: 13.5px; color: var(--muted); max-width: 760px; margin-top: 22px; border-top: 1px solid var(--line); padding-top: 10px; }
+
+/* The line under each home page's first screen that says which larger question this site serves (2026-12-22). */
+.fits-line { margin: 20px 0 0; max-width: 62ch; font-size: 15px; line-height: 1.6; color: var(--muted); }
