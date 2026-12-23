@@ -112,4 +112,4 @@ should say "how soon it is likely to happen now" and what the ramp-up looks like
 - Wikipedia's Falcon list: first booster landing December 2015; 96 Falcon launches in 2023 (91 Falcon 9), 132 Falcon 9 launches in 2024.
 - Worked out here: November 13th to December 21st is 38 days, so about ten flights a year. One a week from mid-year at the latest, rising to two a week
   by December, comes to fewer than a hundred in 2027.
-- "2029 or 2030" is a judgment, proposed by the session for John to approve. It changes no probability in the tree.
+- "2029 or 2030" is a judgment, proposed by the session and approved by John on 2026-12-22 ("Publish it"). It changes no probability in the tree.
