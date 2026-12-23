@@ -80,6 +80,13 @@ sources:
     url: https://en.wikipedia.org/wiki/AstroForge
   - label: The Missions page, the dated events of the missions I follow
     url: https://beltequation.com/missions/
+photos:
+  - file: 2026-12-23-solar-system-map-47-working-spacecraft.png
+    source: https://ssd.jpl.nasa.gov/horizons/
+    credit: "The Belt Equation; positions from NASA/JPL Horizons"
+    licence: "Creative Commons Attribution 4.0 International, as for the rest of this site's data"
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    read_on: 2026-12-22
 ---
 
 [SpaceX](https://www.spacex.com/)'s giant rocket [Starship](https://www.spacex.com/vehicles/starship/) reached orbit for the first time in September 2026, and in December SpaceX [caught both halves of it](https://beltequation.com/news/2026-12-22-spacex-catches-both-halves-of-starship/) after a single flight, the first time that has been done. Four astronauts flew around the Moon, NASA and SpaceX both turned their plans toward a base on the Moon that people would keep going back to, and China took its first sample from an asteroid.
@@ -109,6 +116,13 @@ The events fall into seven links of a chain, each a thing that has to go right, 
 Of the year's news, Starship's sixteenth flight came nearest to meeting an event's test: it met the first of the test's two parts. No event's test was met in full this year. The Belt Equation asks what it would take for people to make a living in the asteroid belt. This year the world made plans to stay on the Moon, and nobody yet lives farther from Earth than the space stations in low orbit.
 
 ## Coming up in 2027
+
+Here is where everything is as the year turns. The map shows the [47 spacecraft I could confirm are working beyond Earth orbit](https://beltequation.com/news/2026-12-23-solar-system-map-47-working-spacecraft/), each where it will be on December 31st, 2026. The missions I follow are in orange, each with the next thing it is due to do.
+
+<figure>
+<a href="/news/2026-12-23-solar-system-map-47-working-spacecraft.png"><img src="/news/2026-12-23-solar-system-map-47-working-spacecraft.png" alt="A map of the solar system seen from above, with the Sun in the middle, the asteroid belt as a glowing ring, and 47 working spacecraft marked. Eleven spacecraft from ten missions I follow are in orange with their next step, four of them in a magnified circle near Earth. Panels list the spacecraft at the Moon, at Mars and 1.5 million kilometers from Earth, and six launches to come." width="2160" height="2700"></a>
+<figcaption>The solar system on December 31st, 2026. Select the picture to see it full size, or read <a href="/news/2026-12-23-solar-system-map-47-working-spacecraft/">the same information in words</a>. Distances are to scale out to the edge of the asteroid belt, then squeezed to fit. Picture: The Belt Equation, with positions from <a href="https://ssd.jpl.nasa.gov/horizons/" rel="noopener">NASA's Horizons system</a>. Free to share under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">Creative Commons Attribution 4.0 license</a>.</figcaption>
+</figure>
 
 None of the missions below is itself an event in the tree. Only two items below could change my estimates: my yearly review, and SpaceX showing that both halves of a Starship can fly again without being rebuilt, which would meet an event's test. The rest are steps toward events further in the future. The [Missions page](https://beltequation.com/missions/) lists the dated events of these missions and of the others I follow.
 

@@ -619,3 +619,4 @@ wording that used "odds".
 - 404 checks to December 13th is now 421 to December 20th (the Radar page). 0.5, 0.32, 3.4 and 5.5 percent match the live home page.
 - `year-in-review` is now the eleventh kind of post, because main took the tenth for `explainer`.
 - Held for John to see before publishing. The date 2026-12-29 is a placeholder.
+- John asked for the map of the solar system (post of 2026-12-23) to be in the review. It opens "Coming up in 2027", using the same picture file, with a link to the post that gives it in words.
