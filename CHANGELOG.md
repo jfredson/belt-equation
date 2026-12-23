@@ -4,6 +4,9 @@ Every change to the tree, the definitions, or the headline numbers, with absolut
 
 ## 2026-12-22
 
+- News: "A map of the solar system at the end of 2026: 47 working spacecraft, and what comes next", with one picture of every spacecraft confirmed working beyond Earth orbit. The missions followed here are picked out, each with its next step. No test, probability or headline changes.
+- Missions: Hayabusa2 can no longer reach the asteroid 1998 KY26, because its ion engines are failing; its new target is the asteroid 2015 BM510, which it is to fly past around April 2028. The two swings past Earth planned for the old route are taken out, and the note keeps the old plan. OSIRIS-APEX gains its next swing past Earth, in March 2027. The launch of AstroForge's DeepSpace-2 moves from late 2026 to 2027.
+
 - Missions: Starship's Flight 16 is added. The launch tower caught its booster on 2026-12-21 and its upper stage on 2026-12-22, the first flight to bring both parts home. No test, probability or headline changes.
 - News: a mission news post, "For the first time, SpaceX catches both halves of Starship after one flight to orbit". No test, probability or headline changes; the post says why.
 - News: the Starship Flight 16 post now says how soon a hundred flights in one year could happen and what it depends on, in place of the chance by 2071. No test, probability or headline changes.
