@@ -136,7 +136,7 @@ class Discovery(unittest.TestCase):
 
 
 class YearInReview(unittest.TestCase):
-    """A year in review, the tenth kind (John's ruling of 2026-11-15, the same on all five trackers): at most
+    """A year in review, the eleventh kind (John's ruling of 2026-11-15, the same on all five trackers): at most
     one a calendar year, and a record it names must show a dated change in the post's own calendar year."""
 
     RECORDS = {"nodes": [{"id": "early-leaf", "revisions": [{"date": "2026-02-03"}], "resolved_on": None},
@@ -183,6 +183,33 @@ class YearInReview(unittest.TestCase):
     def test_it_may_not_name_a_mission(self):
         bad = self.GOOD.replace("sources:", "missions: [hera]\nsources:")
         self.assertTrue(any("only a mission news post names missions" in p for p in self.run_check({"2026-12-29-the-year.md": bad})))
+
+
+class Explainer(unittest.TestCase):
+    """An explainer, the tenth kind (approved by John 2026-12-21): names a record, which need show no change."""
+
+    RECORDS = NewsPosts.RECORDS
+    GOOD = NewsPosts.GOOD.replace("kind: rung-reached", "kind: explainer")
+    run_check = NewsPosts.run_check
+
+    def test_a_record_with_no_recent_change_passes(self):
+        far = self.GOOD.replace("date: 2026-10-18", "date: 2026-12-30")
+        self.assertEqual(self.run_check(far, name="2026-12-30-a-leaf-moves.md"), [])
+
+    def test_it_must_name_a_record(self):
+        bare = self.GOOD.replace("records: [a-leaf]\n", "")
+        self.assertTrue(any("names no record" in p for p in self.run_check(bare)))
+
+    def test_the_record_must_exist(self):
+        self.assertTrue(any("does not exist" in p for p in self.run_check(self.GOOD.replace("[a-leaf]", "[no-such-leaf]"))))
+
+    def test_a_figure_without_a_link_is_refused(self):
+        bad = self.GOOD.replace("[published it](https://example.org/paper)", "published it")
+        self.assertTrue(any("states a figure with no link" in p for p in self.run_check(bad)))
+
+    def test_it_may_not_name_a_mission(self):
+        bad = self.GOOD.replace("sources:", "missions: [hera]\nsources:")
+        self.assertTrue(any("only a mission news post names missions" in p for p in self.run_check(bad)))
 
 
 class MissionsFile(unittest.TestCase):

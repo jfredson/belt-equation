@@ -2,6 +2,23 @@
 
 Every change to the tree, the definitions, or the headline numbers, with absolute dates. Newest first.
 
+## 2026-12-22
+
+- Missions: Starship's Flight 16 is added. The launch tower caught its booster on 2026-12-21 and its upper stage on 2026-12-22, the first flight to bring both parts home. No test, probability or headline changes.
+- News: a mission news post, "For the first time, SpaceX catches both halves of Starship after one flight to orbit". No test, probability or headline changes; the post says why.
+- News: the Starship Flight 16 post now says how soon a hundred flights in one year could happen and what it depends on, in place of the chance by 2071. No test, probability or headline changes.
+- **The home page and every news post have an email signup.** News from this site goes out in the Sentient Horizons newsletter, along with new essays and news from the sister sites. No test, probability or headline changes.
+
+## 2026-12-21
+
+- The About page says what the site asks in one plain sentence, and the step on a year in partial gravity says why it matters for settling the Moon or Mars. Wording only; no test, probability or headline changes.
+
+## 2026-12-20
+
+- Weekly scan (scheduled task, 2026-12-20): 17 nodes read, 0 moved, 0 resolved, 0 flagged for John; record at data/scans/2026-12-20.toml. Science's naming of AI's impact on mathematics as its 2026 Breakthrough of the Year (2026-12-17) was read against the first Contact Clause rung and is in the ledger as a held-steady entry; no number moved. Starship Flight 16 was stopped before liftoff on 2026-12-20. 2 discoveries in the solar system: a new comet, C/2026 X2 (Liao-Gao), and a second piece of it (Minor Planet Center, 2026-12-15 and 2026-12-18), and Hera's closest view yet of Didymos and Dimorphos, from 17 kilometers (ESA, 2026-12-17).
+- The step "A non-human mind produces knowledge beyond us" gets a fourth claim to check: Levent Alpöge's Lean proof of the Riemann hypothesis, released on 2026-11-20 and found, by his own account, working with Claude. The Lean FRO and the Mathlib Initiative certified the statement and the proof on 2026-11-21. It does not settle the step: there is no peer-reviewed record yet, and so far the record says Alpöge and Claude found the key ideas together. The weekly scan of 2026-12-06 had flagged it, but that scan's record was lost when it could not be saved to the site, which is why no record for 2026-12-06 exists. The weekly scan now keeps its record in a second place when that happens. **No number moved.**
+- The method notes name no tools (John, 2026-12-20: "Yes, on all three", for this site, The Upgrade Tree and Outrunning Ageing). The About page says the numbers were first drafted "by an AI assistant", and the reasons, notes and dated changes on the events and in the ledger that said a number or a wording was proposed or drafted by the assistant now call it "the AI assistant" instead of naming it (68 places). Who proposed and who decided is unchanged, and no number, test, date or source moved. Where an AI model is what a weekly scan reports on, it is still named.
+
 ## 2026-12-19
 
 - The site now carries information for the reader rather than the project's working notes (asked for by John). Removed from reader pages: the "since the last run" line on each of the seven home page cards and on each link page; the record box of ids and file names on every event page, its pointer to the data file, its working notes and its list of the weekly check's search terms; raw event ids under every step on the link pages; the run names (such as 2026-12-13-scan) wherever a date says the same thing; pointers to the project's own files inside quoted text, and any sentence that rested on one; the weekly check's search terms on the Radar page; and the home page's second status line, the formula line, the letter before each link name and the footer line about the run. On the link pages, "What would move this" now gives each event's yes and no figure plainly, with one sentence about the margin of error in place of a caveat on every row. The definition of the "lives off Earth" rung is reworded without the internal label A2; its meaning is unchanged. Chart dates no longer print on top of each other. No number moved.

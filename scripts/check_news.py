@@ -29,7 +29,12 @@ candidate) is about something newly found in the solar system, whether or not it
 names no record and no mission, so the check asks of it only what it asks of every post (a source, a
 link beside every figure).
 
-A year in review (the tenth kind, "year-in-review"; asked for by John 2026-11-15, for a post at the end of
+An explainer (the tenth kind, "explainer"; approved by John 2026-12-21, on data centers in orbit) explains
+something that bears on one or more steps when no number has changed. It must name those steps or
+entries (`records: [...]`), and they must exist, but they need show no recent change, because the
+post announces none.
+
+A year in review (the eleventh kind, "year-in-review"; asked for by John 2026-11-15, for a post at the end of
 each year) gathers the year's findings and the dated events of the year ahead. It names no record and
 no mission. It is checked like every post, with two rules of its own (John's ruling of 2026-11-15, the
 same on all five trackers): at most one such post in a calendar year, and every record it does name must
@@ -60,8 +65,9 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-KINDS = {"start-here", "rung-reached", "estimate-revised", "flagged-item-ruled", "claim", "headline-moved", "method-changed", "mission-news", "discovery", "year-in-review"}
+KINDS = {"start-here", "rung-reached", "estimate-revised", "flagged-item-ruled", "claim", "headline-moved", "method-changed", "mission-news", "discovery", "explainer", "year-in-review"}
 UNRECORDED = ("start-here", "mission-news", "discovery", "year-in-review")  # the kinds that name no record
+UNCHANGED = UNRECORDED + ("explainer",)  # the kinds that announce no change to a record
 MISSION_POSTS_PER_WEEK = 2
 WINDOW_DAYS = 14
 NAME_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$")
@@ -299,7 +305,7 @@ def check(posts_dir: Path, records: dict, pictures_dir: Path | None = None) -> t
             for rid in recs:
                 if rid in by_id and not record_changed_between(by_id[rid], date(when.year, 1, 1), date(when.year, 12, 31), readings):
                     problems.append(f"{name}: {rid} shows no dated change in {when.year}; a post cannot announce what the record does not show")
-        if when and kind not in UNRECORDED:
+        if when and kind not in UNCHANGED:
             for rid in recs:
                 if rid in by_id and not record_changed_near(by_id[rid], when, readings):
                     problems.append(f"{name}: {rid} shows no dated change within {WINDOW_DAYS} days of {when}; a post cannot announce what the record does not show")

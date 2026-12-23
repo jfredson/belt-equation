@@ -611,3 +611,11 @@ struck" (now "deliberately crashed a spacecraft into"); "recovered from orbit" (
 Starship ... brought back from orbit", which is what CBS says); "Third, a fresh estimate for" (now "of
 the chance of"). Not taken: a gloss on low orbit ("a few hundred miles up"), which would add a fact, and
 wording that used "odds".
+
+## Re-check after Starship Flight 16 (2026-12-22)
+
+- Both halves were caught (booster 2026-12-21, upper stage 2026-12-22). The event's test also needs SpaceX to confirm that both can fly again without being rebuilt, and it has not, so nothing on the tree changed. This follows the post on the flight, published 2026-12-22.
+- Rewritten: the summary's first sentence, the opening, the Starship bullet, the paragraph under the list, the line on what could change an estimate in 2027, and the 2027 Starship item. No estimate changed.
+- 404 checks to December 13th is now 421 to December 20th (the Radar page). 0.5, 0.32, 3.4 and 5.5 percent match the live home page.
+- `year-in-review` is now the eleventh kind of post, because main took the tenth for `explainer`.
+- Held for John to see before publishing. The date 2026-12-29 is a placeholder.

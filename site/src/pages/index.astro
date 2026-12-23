@@ -3,6 +3,7 @@
 // never heard of the project can take in the first screen without knowing what a factor is.
 // Every figure comes from tree.json (scripts/export.py); the copy for the seven links is here.
 import Base from '../layouts/Base.astro';
+import Follow from '../components/Follow.astro';
 import { tree, percent, factorByLetter, snapshots, ledger, direction, movePoints } from '../lib/tree';
 import { latestScan, scanSummary } from '../lib/scans';
 import { longDate } from '../lib/dates';
@@ -133,6 +134,8 @@ const contact = factorByLetter('C');
         <a class="btn" href="#chain">Why so low?</a>
         <a class="btn ghost" href="#who">Who is asking</a>
       </div>
+      <div class="first-signup"><Follow /></div>
+      <p class="fits-line">One of several projects by John Andrew Fredrickson on one question: which minds exist in the universe today, how far can they go, and how should we act as new ones appear? This one asks how much farther from Earth people could be living and working in my lifetime. <a href="/about/#fits">See how the projects fit together.</a></p>
     </div>
 
     <div class="home-hero-side">
