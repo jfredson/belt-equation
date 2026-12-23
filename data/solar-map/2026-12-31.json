@@ -1,0 +1,431 @@
+{
+ "title": "The solar system at the end of 2026",
+ "subtitle": [
+  "47 working spacecraft beyond Earth orbit, shown where they will be on December 31st, 2026."
+ ],
+ "legend": [
+  "Missions I'm following, and what each does next",
+  "Everything else I could confirm is working",
+  "Tails show the last four months"
+ ],
+ "planets": [
+  {
+   "name": "Mercury",
+   "orbit": 0.387,
+   "r": 0.461,
+   "lon": 275.8,
+   "size": 6,
+   "color": "#a79c8e",
+   "label": [
+    -2,
+    -11,
+    "middle"
+   ]
+  },
+  {
+   "name": "Venus",
+   "orbit": 0.723,
+   "r": 0.719,
+   "lon": 139.9,
+   "size": 6,
+   "color": "#e0c58f",
+   "label": [
+    8,
+    -9
+   ]
+  },
+  {
+   "name": "Earth",
+   "orbit": 1.0,
+   "r": 0.983,
+   "lon": 98.9,
+   "size": 7,
+   "color": "#6fa8dc",
+   "label": [
+    -11,
+    12,
+    "end"
+   ]
+  },
+  {
+   "name": "Mars",
+   "orbit": 1.524,
+   "r": 1.646,
+   "lon": 128.0,
+   "size": 6,
+   "color": "#c9603c",
+   "label": [
+    0,
+    -12,
+    "middle"
+   ]
+  },
+  {
+   "name": "Jupiter",
+   "orbit": 5.203,
+   "r": 5.335,
+   "lon": 138.3,
+   "size": 12,
+   "color": "#d8b48a",
+   "label": [
+    0,
+    -20,
+    "middle"
+   ]
+  },
+  {
+   "name": "Saturn",
+   "orbit": 9.58,
+   "r": 9.407,
+   "lon": 13.9,
+   "size": 10,
+   "color": "#dcc48f",
+   "label": [
+    32,
+    8
+   ]
+  },
+  {
+   "name": "Uranus",
+   "orbit": 19.2,
+   "r": 19.425,
+   "lon": 63.7,
+   "size": 8,
+   "color": "#9fd0d6",
+   "label": [
+    14,
+    5
+   ]
+  },
+  {
+   "name": "Neptune",
+   "orbit": 30.1,
+   "r": 29.876,
+   "lon": 3.2,
+   "size": 8,
+   "color": "#5f86d6",
+   "label": [
+    -14,
+    5,
+    "end"
+   ]
+  }
+ ],
+ "craft": [
+  {
+   "name": "JUICE",
+   "follow": true,
+   "r": 1.058,
+   "lon": 129.8,
+   "at": [
+    800,
+    612
+   ],
+   "next": [
+    "Reaches Jupiter, July 2031"
+   ],
+   "icon": "cross"
+  },
+  {
+   "name": "Psyche",
+   "follow": true,
+   "r": 2.05,
+   "lon": 129.6,
+   "at": [
+    800,
+    500
+   ],
+   "next": [
+    "Reaches its asteroid by August 2029"
+   ],
+   "icon": "cross"
+  },
+  {
+   "name": "Juno",
+   "r": 5.326,
+   "lon": 138.3,
+   "at": [
+    800,
+    440
+   ],
+   "next": [
+    "In orbit around Jupiter"
+   ]
+  },
+  {
+   "name": "Tianwen-2",
+   "follow": true,
+   "r": 1.003,
+   "lon": 106.6,
+   "at": [
+    862,
+    196
+   ],
+   "next": [
+    "Leaves its asteroid for home,",
+    "April 24th, 2027"
+   ],
+   "icon": "round",
+   "inset": true
+  },
+  {
+   "name": "Europa Clipper",
+   "follow": true,
+   "r": 1.166,
+   "lon": 101.2,
+   "at": [
+    862,
+    354
+   ],
+   "next": [
+    "Reaches Jupiter, April 2030"
+   ],
+   "icon": "long",
+   "inset": true
+  },
+  {
+   "name": "MMX",
+   "follow": true,
+   "r": 1.091,
+   "lon": 101.6,
+   "at": [
+    862,
+    258
+   ],
+   "next": [
+    "Reaches Mars, August 2027"
+   ],
+   "icon": "wings",
+   "inset": true
+  },
+  {
+   "name": "ESCAPADE (two)",
+   "follow": true,
+   "r": 1.082,
+   "lon": 100.1,
+   "at": [
+    862,
+    306
+   ],
+   "next": [
+    "Reach Mars, September 2027"
+   ],
+   "icon": "small",
+   "inset": true,
+   "path": "ESCAPADE"
+  },
+  {
+   "name": "OSIRIS-APEX",
+   "follow": true,
+   "r": 0.826,
+   "lon": 77.8,
+   "at": [
+    800,
+    676
+   ],
+   "next": [
+    "Swings past Earth, March 2027"
+   ],
+   "icon": "square"
+  },
+  {
+   "name": "Hayabusa2",
+   "follow": true,
+   "r": 1.01,
+   "lon": 58.8,
+   "at": [
+    800,
+    740
+   ],
+   "next": [
+    "Flies past an asteroid, April 2028"
+   ],
+   "icon": "wings"
+  },
+  {
+   "name": "Hera",
+   "follow": true,
+   "r": 1.016,
+   "lon": 24.9,
+   "at": [
+    800,
+    804
+   ],
+   "next": [
+    "Sends out two small satellites,",
+    "January 2027"
+   ],
+   "icon": "wings"
+  },
+  {
+   "name": "Lucy",
+   "follow": true,
+   "r": 5.326,
+   "lon": 227.3,
+   "at": [
+    372,
+    228
+   ],
+   "next": [
+    "Flies past Eurybates, August 11th, 2027"
+   ],
+   "icon": "round"
+  },
+  {
+   "name": "STEREO-A",
+   "r": 0.964,
+   "lon": 171.9,
+   "at": [
+    40,
+    392
+   ]
+  },
+  {
+   "name": "Solar Orbiter",
+   "r": 0.672,
+   "lon": 137.6,
+   "at": [
+    40,
+    424
+   ]
+  },
+  {
+   "name": "Parker Solar Probe",
+   "r": 0.673,
+   "lon": 316.4,
+   "at": [
+    40,
+    668
+   ]
+  },
+  {
+   "name": "BepiColombo (two)",
+   "r": 0.461,
+   "lon": 275.8,
+   "at": [
+    40,
+    596
+   ],
+   "next": [
+    "Two orbiters, at Mercury",
+    "since November"
+   ],
+   "path": "BepiColombo"
+  },
+  {
+   "name": "New Horizons",
+   "r": 66.424,
+   "lon": 288.6,
+   "at": [
+    40,
+    536
+   ]
+  },
+  {
+   "name": "Voyager 2",
+   "r": 144.876,
+   "lon": 290.7,
+   "at": [
+    40,
+    466
+   ]
+  },
+  {
+   "name": "Voyager 1",
+   "r": 172.804,
+   "lon": 256.8,
+   "at": [
+    40,
+    318
+   ],
+   "next": [
+    "More than a light-day",
+    "from Earth"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "title": "At the Moon: 8",
+   "x": 40,
+   "w": 322,
+   "lines": [
+    "Lunar Reconnaissance Orbiter,",
+    "ARTEMIS P1 and P2, Danuri,",
+    "Chandrayaan-2, Queqiao-2,",
+    "CAPSTONE, DRO-A"
+   ],
+   "globe": "moon"
+  },
+  {
+   "title": "At Mars: 7",
+   "x": 372,
+   "w": 328,
+   "lines": [
+    "Rovers: Curiosity, Perseverance",
+    "Orbiters: Mars Reconnaissance,",
+    "Mars Express, Trace Gas,",
+    "Hope, Tianwen-1"
+   ],
+   "globe": "mars"
+  },
+  {
+   "title": "1.5 million km from Earth: 12",
+   "x": 710,
+   "w": 330,
+   "lines": [
+    "Sunward: SOHO, ACE, Wind,",
+    "DSCOVR, Aditya-L1, IMAP,",
+    "Carruthers, SOLAR-1. Far side:",
+    "Webb, Euclid, Roman, Spektr-RG"
+   ],
+   "globe": "earth"
+  }
+ ],
+ "waiting": {
+  "title": "Next to launch from my list",
+  "items": [
+   {
+    "name": "Starship",
+    "next": "First refueling in orbit, early 2027"
+   },
+   {
+    "name": "Artemis III",
+    "next": "Crew tests docking with landers, 2027"
+   },
+   {
+    "name": "Haven-1",
+    "next": "Private space station, 2027"
+   },
+   {
+    "name": "Chang'e 7",
+    "next": "Looks for ice on the Moon, 2027"
+   },
+   {
+    "name": "AstroForge DeepSpace-2",
+    "next": "To a metal-rich asteroid, 2027"
+   },
+   {
+    "name": "SR-1 Freedom",
+    "next": "Nuclear-powered, to Mars, late 2028"
+   }
+  ]
+ },
+ "foot": [
+  "Directions are real. Distances are to scale out to the edge of the asteroid belt, then squeezed to fit. Planets are not to scale.",
+  "Positions: NASA's Horizons system. Status checked December 22nd, 2026. Future dates are plans."
+ ],
+ "notes": [
+  {
+   "x": 445,
+   "y": 806,
+   "text": "The asteroid belt",
+   "a": "middle"
+  },
+  {
+   "x": 505,
+   "y": 884,
+   "text": "Trojan asteroids, on Jupiter's orbit"
+  }
+ ]
+}
