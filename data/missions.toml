@@ -522,6 +522,12 @@ state = "done"
 sources = [{ label = "NASA, OSIRIS-APEX", url = "https://science.nasa.gov/mission/osiris-apex/" }]
 
 [[mission.milestone]]
+what = "Swings past Earth again"
+when = "2027-03"
+state = "plan"
+sources = [{ label = "University of Arizona, October 12th, 2026", url = "https://news.arizona.edu/news/three-years-its-second-mission-nasas-osiris-apex-sets-its-sights-2029" }]
+
+[[mission.milestone]]
 what = "Apophis passes close to Earth"
 when = "2029-04-13"
 state = "plan"
@@ -600,33 +606,35 @@ why = "It already did the hard thing, bringing a piece of an asteroid home, and 
 why_draft = true
 steps = []
 step_note = "Its next visits are science; no step turns on them."
-checked = "2026-12-13"
+notes = "The plan until November 2026 was to swing past Earth in December 2027 and June 2028 and to reach the asteroid 1998 KY26 in July 2031. The last ion engine it relied on failed in August 2026, so that asteroid is now out of reach, and Japan's space agency chose a nearer one."
+checked = "2026-12-22"
 
 [[mission.milestone]]
 what = "Flies past the asteroid Torifune"
-when = "2026-07"
+when = "2026-07-05"
 state = "done"
-note = "Wikipedia gives the month. JAXA's page would not open on 21 October 2026."
-sources = [{ label = "Wikipedia, Hayabusa2", url = "https://en.wikipedia.org/wiki/Hayabusa2" }]
+sources = [{ label = "JAXA, July 30th, 2026", url = "https://global.jaxa.jp/press/2026/07/20260730-2_e.html" }]
 
 [[mission.milestone]]
-what = "Swings past Earth"
-when = "2027-12"
-state = "plan"
-sources = [{ label = "Wikipedia, Hayabusa2", url = "https://en.wikipedia.org/wiki/Hayabusa2" }]
+what = "Its trip to the asteroid 1998 KY26, due in July 2031, is given up after its ion engines fail"
+when = "2026-11"
+state = "failed"
+sources = [
+  { label = "Japan's education and science ministry, November 26th, 2026 (in Japanese)", url = "https://www.mext.go.jp/content/20261126-mxt_uchukai01-000053487_009.pdf" },
+  { label = "AstroArts, on JAXA's briefing (in Japanese)", url = "https://www.astroarts.co.jp/article/hl/a/14778_hayabusa2" },
+  { label = "Wikipedia, Hayabusa2", url = "https://en.wikipedia.org/wiki/Hayabusa2" },
+]
 
 [[mission.milestone]]
-what = "Swings past Earth again"
-when = "2028-06"
-state = "plan"
-sources = [{ label = "Wikipedia, Hayabusa2", url = "https://en.wikipedia.org/wiki/Hayabusa2" }]
-
-[[mission.milestone]]
-what = "Reaches the asteroid 1998 KY26"
-when = "2031-07"
+what = "Flies past the asteroid 2015 BM510, its new target"
+when = "2028-04"
 state = "plan"
 main = true
-sources = [{ label = "Wikipedia, Hayabusa2", url = "https://en.wikipedia.org/wiki/Hayabusa2" }]
+sources = [
+  { label = "Japan's education and science ministry, November 26th, 2026 (in Japanese)", url = "https://www.mext.go.jp/content/20261126-mxt_uchukai01-000053487_009.pdf" },
+  { label = "AstroArts, on JAXA's briefing (in Japanese)", url = "https://www.astroarts.co.jp/article/hl/a/14778_hayabusa2" },
+  { label = "Wikipedia, Hayabusa2", url = "https://en.wikipedia.org/wiki/Hayabusa2" },
+]
 
 [[mission]]
 id = "astroforge"
@@ -649,13 +657,15 @@ sources = [{ label = "Wikipedia, AstroForge", url = "https://en.wikipedia.org/wi
 
 [[mission.milestone]]
 what = "Its second spacecraft, DeepSpace-2, launches"
-from = "late 2026"
-to = "2027"
-label = "late 2026 or 2027 (its own pages say both)"
+when = "2027"
 state = "plan"
 main = true
-note = "AstroForge's pages say both \"the fourth quarter of 2026\" and \"2027\"; Wikipedia says the second half of 2026."
+was = "late 2026"
+moved_on = "2026-12-22"
+note = "AstroForge's home page says March 2027. It shares a rocket with the Moon lander IM-3, which is planned for early 2027."
 sources = [
+  { label = "AstroForge", url = "https://www.astroforge.com/" },
+  { label = "Wikipedia, IM-3", url = "https://en.wikipedia.org/wiki/IM-3" },
   { label = "AstroForge, DeepSpace-2", url = "https://www.astroforge.com/deepspace-2" },
   { label = "Wikipedia, AstroForge", url = "https://en.wikipedia.org/wiki/AstroForge" },
 ]
