@@ -4,6 +4,7 @@ Every change to the tree, the definitions, or the headline numbers, with absolut
 
 ## 2026-12-22
 
+- News: the year in review for 2026, "The year in review: spaceflight in 2026, and what to watch in 2027", with the map of the solar system in it (docs/news/2026-12-23-year-in-review-checks.md). News posts gain an eleventh kind, "the year in review", the same on all five trackers: at most one a calendar year, and any record it names must show a dated change in that year. No number moved.
 - News: "A map of the solar system at the end of 2026: 47 working spacecraft, and what comes next", with one picture of every spacecraft confirmed working beyond Earth orbit. The missions followed here are picked out, each with its next step. No test, probability or headline changes.
 - Missions: Hayabusa2 can no longer reach the asteroid 1998 KY26, because its ion engines are failing; its new target is the asteroid 2015 BM510, which it is to fly past around April 2028. The two swings past Earth planned for the old route are taken out, and the note keeps the old plan. OSIRIS-APEX gains its next swing past Earth, in March 2027. The launch of AstroForge's DeepSpace-2 moves from late 2026 to 2027.
 
@@ -52,7 +53,6 @@ Every change to the tree, the definitions, or the headline numbers, with absolut
 
 - Weekly scan (scheduled task, 2026-11-15): 17 nodes read, 0 moved, 0 resolved, 0 flagged for John; record at data/scans/2026-11-15.toml. Starship's Flight 15, whose upper stage was caught from orbit on 2026-11-14 while its booster was lost, was read against the two launch steps and is in the ledger as a held-steady entry; no number moved. 2 discoveries in the solar system: Hera's arrival at Didymos and Dimorphos (ESA, 2026-11-11), and the OGLE survey's archive detections of the dwarf planet candidate 2026 ED138 (preprint, 2026-11-11).
 - The deploy's check for working notes on public pages (`scripts/check_site.py`) now also stops notes that talk about the author in the third person or tell how a page was opened (decided 2026-11-15). Until now it stopped only notes addressed to me. Five phrase patterns are added, the same five The Quiet Galaxy added the same day, with tests in `scripts/test_check_site.py`. A name followed by a surname still passes. The built site passed the wider check as it stood, so no page's wording changed. No number moved.
-- News (draft, held until the week of 2026-12-28): the year-end post for 2026, "SpaceX's Starship reached orbit and astronauts flew around the Moon. Did 2026 make it any likelier that people will work in the asteroid belt by 2071?" (retitled 2026-12-16; first titled "What 2026 did to my odds of working out past Mars, and what to watch in 2027") (docs/news/2026-12-29-year-in-review-checks.md). News posts gain a tenth kind, "the year in review", the same on all five trackers: at most one a calendar year, and any record it names must show a dated change in that year. No number moved.
 
 ## 2026-11-14
 

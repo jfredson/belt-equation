@@ -1,6 +1,6 @@
 # The year-end post for 2026: sources and checks
 
-The post: `site/src/content/news/2026-12-29-spaceflight-in-2026-and-what-to-watch-in-2027.md`, kind
+The post: `site/src/content/news/2026-12-23-spaceflight-in-2026-and-what-to-watch-in-2027.md`, kind
 `year-in-review` (new; see below). Drafted 2026-11-15 by Claude, asked for by John the same day: an
 end-of-year post on each of the five trackers with the year's most important findings and the events to
 watch in 2027, published in the week of 2026-12-28. It is held: merging it deploys it, and its date is
@@ -620,3 +620,7 @@ wording that used "odds".
 - `year-in-review` is now the eleventh kind of post, because main took the tenth for `explainer`.
 - Held for John to see before publishing. The date 2026-12-29 is a placeholder.
 - John asked for the map of the solar system (post of 2026-12-23) to be in the review. It opens "Coming up in 2027", using the same picture file, with a link to the post that gives it in words.
+
+## Published
+
+Published on the evening of 2026-12-22 on John's word ("Publish it now"), dated 2026-12-23 like the map post it links to. The changes from the last held version are in the section above.

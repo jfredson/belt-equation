@@ -1,6 +1,6 @@
 ---
 title: "The year in review: spaceflight in 2026, and what to watch in 2027"
-date: 2026-12-29
+date: 2026-12-23
 kind: year-in-review
 summary: SpaceX's Starship reached orbit, and by December its launch tower had caught both halves of the rocket after a single flight. Four astronauts flew around the Moon, NASA and SpaceX turned toward a lasting base on the Moon, and China took its first sample from an asteroid. None of it moved my estimate of the chance that, by 2071, human industry reaches beyond Earth and Mars, with people living and working in the asteroid belt or farther out. That chance stands at 0.5 percent, and every change to it since September came from rethinking my own reasoning. Here is why a year of big space news left it alone, and the dated events of 2027 to watch, starting on January 3rd, when I check every estimate again.
 sources:
