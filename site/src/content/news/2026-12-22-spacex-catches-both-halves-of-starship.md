@@ -23,6 +23,10 @@ sources:
     url: https://www.spacex.com/launches/starship-flight-16
   - label: The transcript of SpaceX's earnings call of October 20th, 2026, published by The Motley Fool
     url: https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/
+  - label: SpaceQ on the yearly limits on Starship launches, October 14th, 2026
+    url: https://spaceq.ca/starship-launches-456-a-year-starbase-faa-review/
+  - label: Wikipedia's list of Falcon 9 launches, for its first landing and its launches each year
+    url: https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches
   - label: Wikipedia's list of Starship launches, for the number of flights in 2026
     url: https://en.wikipedia.org/wiki/List_of_Starship_launches
 ---
@@ -43,9 +47,19 @@ The upper stage went on to orbit, [released 24 of SpaceX's newest](https://space
 
 The test has two parts. The first is that both halves are recovered from one flight, and that has now happened. The second is that SpaceX confirms both can fly again without being rebuilt. [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) wrote after the landing that ["both ship and booster are in good shape and will be reflown"](https://www.foxweather.com/earth-space/spacex-makes-history-first-ever-double-catch-starship-super-heavy-booster). SpaceX's page for the flight now says that ["humanity now has a fully reusable rocket"](https://www.spacex.com/launches/starship-flight-16). So Musk says these two halves will fly again, and SpaceX calls the rocket fully reusable. Neither says whether either half must be rebuilt first, and that is what the second part of the test asks. So the event is not marked as having happened yet. The 95 percent stays where it is too, because it was already high before the flight and two good catches add little to it.
 
-The next event in line is [a fully reusable heavy rocket that flies a hundred times to orbit in one year](https://beltequation.com/tree/launch/L-heavy-launcher-100-per-year/). I put that at 85 percent by 2071, if the first event has already happened. That is still a long way off: this was only Starship's [fifth flight of 2026](https://en.wikipedia.org/wiki/List_of_Starship_launches), and the third Starship flight ever to reach orbit.
-
 These events matter because the later ones wait on them. A rocket that flies often, with both halves used again, is how carrying people and cargo to orbit could become [cheap enough](https://beltequation.com/tree/launch/L-launch-price-below-200-dollars-per-kg/) for many people to work far from Earth.
+
+## How soon could Starship fly a hundred times a year?
+
+The next event in line is [a fully reusable heavy rocket that flies a hundred times to orbit in one year](https://beltequation.com/tree/launch/L-heavy-launcher-100-per-year/). Now that SpaceX has caught both halves, the question is how fast it can go from here. Starship flew [five times in 2026](https://en.wikipedia.org/wiki/List_of_Starship_launches), and the last two flights were a little over five weeks apart. At that pace it would fly about ten times a year.
+
+SpaceX plans to go much faster. In October 2026, Musk said he expected [a flight every week at some point in the first half of 2027, and two a week or more by the end of that year](https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/). Even if SpaceX met both targets, 2027 would probably end with fewer than a hundred flights, because the pace would still be climbing for most of the year. So 2028 is the first year with a realistic chance, and three things would have to go right by then:
+
+- **Flying the same rocket again quickly.** No upper stage has flown twice yet, and Musk expects [a little refurbishment between flights](https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/) at first.
+- **More places to launch from.** All sixteen flights have left from Texas. The first launch from Florida is [expected in late January 2027](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success).
+- **Permission to fly that often.** Starship is cleared for [25 launches a year from Texas and 44 from Kennedy Space Center in Florida](https://spaceq.ca/starship-launches-456-a-year-starbase-faa-review/), which makes 69. Getting to a hundred depends on reviews that are not finished, [one to allow a hundred a year from Texas and one for a second site in Florida](https://spaceq.ca/starship-launches-456-a-year-starbase-faa-review/).
+
+The best guide to how long this takes is SpaceX's own [Falcon 9](https://en.wikipedia.org/wiki/Falcon_9), which reuses only its booster. It first landed one [in December 2015](https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches), and 2024 was the first year it flew [more than a hundred times](https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches). That took about nine years. Starship should get there faster, because SpaceX already knows how to run a fleet of reused rockets, and it has work waiting for the rocket: it wants to launch [about 100,000 satellites of its own](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success). I expect the first hundred-flight year in 2029 or 2030.
 
 ## What to watch for
 
