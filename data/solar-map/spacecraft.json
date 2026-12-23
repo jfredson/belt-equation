@@ -1,0 +1,289 @@
+{
+ "_about": "The spacecraft on the interactive map of the Missions page. Kept by hand; docs/solar-map.md says how. 'checked' is the day the working status of everything here was last read.",
+ "checked": "2026-12-22",
+ "start": "2026-12-01",
+ "end": "2031-12-31",
+ "craft": [
+  {
+   "name": "MMX",
+   "mission": "mmx",
+   "path": "MMX",
+   "stay": {
+    "body": "Mars",
+    "from": "Goes into orbit around Mars",
+    "until": "Leaves Mars for home",
+    "after": "It is planned to be on its way home by now, and no path for that trip has been published."
+   }
+  },
+  {
+   "name": "ESCAPADE",
+   "mission": "escapade",
+   "path": "ESCAPADE Blue",
+   "count": 2,
+   "stay": {
+    "body": "Mars",
+    "from": "Both spacecraft go into orbit around Mars"
+   }
+  },
+  {
+   "name": "Hera",
+   "mission": "hera",
+   "path": "Hera",
+   "stay": {
+    "body": "Didymos",
+    "at": "the asteroid Didymos",
+    "from": "Arrives at Didymos",
+    "until": "2027-06-30",
+    "after": "Its main work at the asteroid is planned to end in the middle of 2027, so I stop showing it there."
+   }
+  },
+  {
+   "name": "Tianwen-2",
+   "mission": "tianwen-2",
+   "path": null,
+   "stay": {
+    "body": "Kamoʻoalewa",
+    "at": "the asteroid Kamoʻoalewa",
+    "from": "Arrives at the small asteroid",
+    "until": "Leaves the asteroid",
+    "after": "It is planned to have left its asteroid by now, and I know of no published path for the trip."
+   }
+  },
+  {
+   "name": "Psyche",
+   "mission": "psyche",
+   "path": "Psyche",
+   "stay": {
+    "body": "Psyche (asteroid)",
+    "at": "the asteroid Psyche",
+    "from": "Arrives at the asteroid Psyche",
+    "until": "2031-08-01",
+    "after": "Its time at the asteroid is planned to last about two years, so I stop showing it there."
+   }
+  },
+  {
+   "name": "OSIRIS-APEX",
+   "mission": "osiris-apex",
+   "path": "OSIRIS-APEX"
+  },
+  {
+   "name": "Lucy",
+   "mission": "lucy",
+   "path": "Lucy"
+  },
+  {
+   "name": "Hayabusa2",
+   "mission": "hayabusa2",
+   "path": "Hayabusa2"
+  },
+  {
+   "name": "Europa Clipper",
+   "mission": "europa-clipper",
+   "path": "Europa Clipper",
+   "stay": {
+    "body": "Jupiter",
+    "from": "Reaches Jupiter"
+   }
+  },
+  {
+   "name": "JUICE",
+   "mission": "juice",
+   "path": "JUICE",
+   "stay": {
+    "body": "Jupiter",
+    "from": "Reaches Jupiter"
+   }
+  },
+  {
+   "name": "Parker Solar Probe",
+   "url": "https://science.nasa.gov/mission/parker-solar-probe/",
+   "path": "Parker Solar Probe",
+   "note": "Flies closer to the Sun than any other spacecraft."
+  },
+  {
+   "name": "Solar Orbiter",
+   "url": "https://www.cosmos.esa.int/web/solar-orbiter",
+   "path": "Solar Orbiter",
+   "note": "Photographs the Sun, and tilts its orbit to see the Sun's poles."
+  },
+  {
+   "name": "STEREO-A",
+   "url": "https://science.nasa.gov/mission/stereo/",
+   "path": "STEREO-A",
+   "note": "Watches the Sun from its own orbit, close to Earth's."
+  },
+  {
+   "name": "BepiColombo",
+   "url": "https://en.wikipedia.org/wiki/BepiColombo",
+   "path": "BepiColombo",
+   "note": "Two orbiters, one European and one Japanese, at Mercury since November 2026.",
+   "count": 2,
+   "stay": {
+    "body": "Mercury",
+    "from": "2026-12-01"
+   }
+  },
+  {
+   "name": "Juno",
+   "url": "https://science.nasa.gov/mission/juno/",
+   "path": "Juno",
+   "note": "In orbit around Jupiter since 2016.",
+   "stay": {
+    "body": "Jupiter",
+    "from": "2026-12-01",
+    "until": "2028-08-30"
+   }
+  },
+  {
+   "name": "New Horizons",
+   "url": "https://science.nasa.gov/mission/new-horizons/",
+   "path": "New Horizons",
+   "note": "Flew past Pluto in 2015, and is still heading out."
+  },
+  {
+   "name": "Voyager 2",
+   "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/",
+   "path": "Voyager 2",
+   "note": "Launched in 1977, and past the edge of the Sun's wind."
+  },
+  {
+   "name": "Voyager 1",
+   "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/",
+   "path": "Voyager 1",
+   "note": "Launched in 1977, and farther from home than anything else people have made."
+  }
+ ],
+ "places": [
+  {
+   "name": "The Moon",
+   "near": "Earth",
+   "list": [
+    {
+     "name": "Lunar Reconnaissance Orbiter",
+     "url": "https://science.nasa.gov/mission/lro/"
+    },
+    {
+     "name": "ARTEMIS P1 and P2",
+     "url": "https://science.nasa.gov/mission/themis-artemis/",
+     "count": 2
+    },
+    {
+     "name": "Danuri",
+     "url": "https://en.wikipedia.org/wiki/Danuri"
+    },
+    {
+     "name": "Chandrayaan-2",
+     "url": "https://en.wikipedia.org/wiki/Chandrayaan-2"
+    },
+    {
+     "name": "Queqiao-2",
+     "url": "https://en.wikipedia.org/wiki/Queqiao-2"
+    },
+    {
+     "name": "CAPSTONE",
+     "url": "https://www.nasa.gov/technology/space-comms/nasas-capstone-completes-extended-mission-testing-lunar-technologies/"
+    },
+    {
+     "name": "DRO-A",
+     "url": "https://jatan.space/moon-monday-issue-291/"
+    }
+   ]
+  },
+  {
+   "name": "Sunward of Earth",
+   "near": "Earth",
+   "note": "About 1.5 million kilometers from Earth, on the Sun's side.",
+   "list": [
+    {
+     "name": "SOHO",
+     "url": "https://soho.nascom.nasa.gov/"
+    },
+    {
+     "name": "ACE",
+     "url": "https://science.nasa.gov/mission/ace/"
+    },
+    {
+     "name": "Wind",
+     "url": "https://science.nasa.gov/mission/wind/"
+    },
+    {
+     "name": "DSCOVR",
+     "url": "https://epic.gsfc.nasa.gov/"
+    },
+    {
+     "name": "Aditya-L1",
+     "url": "https://en.wikipedia.org/wiki/Aditya-L1"
+    },
+    {
+     "name": "IMAP",
+     "url": "https://science.nasa.gov/mission/imap/"
+    },
+    {
+     "name": "Carruthers",
+     "url": "https://en.wikipedia.org/wiki/Carruthers_Geocorona_Observatory"
+    },
+    {
+     "name": "SOLAR-1",
+     "url": "https://en.wikipedia.org/wiki/Space_weather_Observations_at_L1_to_Advance_Readiness_-_1"
+    }
+   ]
+  },
+  {
+   "name": "Far side of Earth",
+   "near": "Earth",
+   "note": "About 1.5 million kilometers from Earth, on the side away from the Sun.",
+   "list": [
+    {
+     "name": "Webb",
+     "url": "https://science.nasa.gov/mission/webb/"
+    },
+    {
+     "name": "Euclid",
+     "url": "https://www.esa.int/missions/about-us/directorates/science/euclid"
+    },
+    {
+     "name": "Roman",
+     "url": "https://science.nasa.gov/mission/roman-space-telescope/"
+    },
+    {
+     "name": "Spektr-RG",
+     "url": "https://en.wikipedia.org/wiki/Spektr-RG"
+    }
+   ]
+  },
+  {
+   "name": "Mars",
+   "near": "Mars",
+   "list": [
+    {
+     "name": "Curiosity",
+     "url": "https://science.nasa.gov/mission/msl-curiosity/"
+    },
+    {
+     "name": "Perseverance",
+     "url": "https://science.nasa.gov/mission/mars-2020-perseverance/"
+    },
+    {
+     "name": "Mars Reconnaissance Orbiter",
+     "url": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/"
+    },
+    {
+     "name": "Mars Express",
+     "url": "https://www.esa.int/missions/about-us/directorates/science/mars-express"
+    },
+    {
+     "name": "Trace Gas Orbiter",
+     "url": "https://en.wikipedia.org/wiki/Trace_Gas_Orbiter"
+    },
+    {
+     "name": "Hope",
+     "url": "https://en.wikipedia.org/wiki/Emirates_Mars_Mission"
+    },
+    {
+     "name": "Tianwen-1",
+     "url": "https://en.wikipedia.org/wiki/Tianwen-1"
+    }
+   ]
+  }
+ ]
+}

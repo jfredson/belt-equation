@@ -6,6 +6,7 @@
 // through scripts/export.py; the page never feeds the number.
 import Base from '../layouts/Base.astro';
 import MissionTimeline from '../components/MissionTimeline.astro';
+import SolarMap from '../components/SolarMap.astro';
 import { longDate } from '../lib/dates';
 import { missions, watching, ended, linked, plain, STATE_WORD, type Mission } from '../lib/missions';
 import { postsAboutMission, postPath } from '../lib/news';
@@ -61,6 +62,7 @@ const comingUp = missions.coming_up;
     <section class="section narrow"><p class="empty-note">No missions yet.</p></section>
   ) : (
   <>
+  <SolarMap />
   <section class="section">
     <div class="shead"><h2>Coming up</h2><span>the next {missions.coming_up_days} days, from {longDate(missions.checked)}</span></div>
     {comingUp.length === 0 ? (
