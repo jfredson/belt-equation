@@ -4,6 +4,7 @@ Every change to the tree, the definitions, or the headline numbers, with absolut
 
 ## 2026-12-22
 
+- News: the year in review for 2026, "The year in review: spaceflight in 2026, and what to watch in 2027", with the map of the solar system in it (docs/news/2026-12-23-year-in-review-checks.md). News posts gain an eleventh kind, "the year in review", the same on all five trackers: at most one a calendar year, and any record it names must show a dated change in that year. No number moved.
 - News: "A map of the solar system at the end of 2026: 47 working spacecraft, and what comes next", with one picture of every spacecraft confirmed working beyond Earth orbit. The missions followed here are picked out, each with its next step. No test, probability or headline changes.
 - Missions: Hayabusa2 can no longer reach the asteroid 1998 KY26, because its ion engines are failing; its new target is the asteroid 2015 BM510, which it is to fly past around April 2028. The two swings past Earth planned for the old route are taken out, and the note keeps the old plan. OSIRIS-APEX gains its next swing past Earth, in March 2027. The launch of AstroForge's DeepSpace-2 moves from late 2026 to 2027.
 

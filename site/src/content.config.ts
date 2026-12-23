@@ -15,7 +15,9 @@ import { glob } from 'astro/loaders';
 // 'explainer' is the tenth kind (approved by John 2026-12-21, on data centers in orbit): a post that explains
 // something bearing on one or more steps when no number has changed. It names those steps (`records`), which need
 // show no recent change, and carries its sources.
-export const NEWS_KINDS = ['start-here', 'rung-reached', 'estimate-revised', 'flagged-item-ruled', 'claim', 'headline-moved', 'method-changed', 'mission-news', 'discovery', 'explainer'] as const;
+// 'year-in-review' is the eleventh kind (asked for by John 2026-11-15, for an end-of-year post on each tracker): the year's
+// findings and the dated events of the next year. Like a discovery it names no record and no mission and carries its sources.
+export const NEWS_KINDS = ['start-here', 'rung-reached', 'estimate-revised', 'flagged-item-ruled', 'claim', 'headline-moved', 'method-changed', 'mission-news', 'discovery', 'explainer', 'year-in-review'] as const;
 
 // YAML reads a bare 2026-10-18 as a date; the site keeps dates as YYYY-MM-DD strings.
 const isoDate = z.union([z.string().regex(/^\d{4}-\d{2}-\d{2}$/), z.date().transform((d) => d.toISOString().slice(0, 10))]);
