@@ -4,6 +4,7 @@ Every change to the tree, the definitions, or the headline numbers, with absolut
 
 ## 2026-12-24
 
+- The home page and the About page now say the projects work on three questions, where they said one question and then asked three. Wording only; no test, probability or headline changes.
 - The question is reworded, with its meaning unchanged: "What is the probability that, before I die, I get to work in space, in a solar system where human industry reaches beyond Earth and Mars?" The old wording, "I live and work in a solar system where", could be read as met by someone who never leaves Earth. The number has always counted a work rotation off Earth, and the question now says so. Posts already published keep the wording they were written with. Wording only; no test, probability or headline changes.
 
 ## 2026-12-22
