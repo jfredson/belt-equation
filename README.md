@@ -1,6 +1,6 @@
 # The Belt Equation
 
-What is the probability that, before I die, I live and work in a solar system where human industry reaches beyond Earth and Mars? And how does that number move year over year?
+What is the probability that, before I die, I get to work in space, in a solar system where human industry reaches beyond Earth and Mars? And how does that number move year over year?
 
 The name comes from the Belters of The Expanse, the people who live and work in its asteroid belt.
 

@@ -6,7 +6,7 @@ Roadmap step 15. Drafted 2026-09-08 by Claude for John's voice with placeholder 
 
 I've started keeping a number, and I'd like you to argue with it.
 
-The number is the probability that I get to live and work off Earth before I die. Not "humanity," me, with my actual age and my actual life expectancy. The project's name comes from The Expanse, where the people who live out in the asteroid belt are called Belters. The question, exactly as I've written it down, is: what is the probability that, before I die, I live and work in a solar system where human industry reaches beyond Earth and Mars?
+The number is the probability that I get to live and work off Earth before I die. Not "humanity," me, with my actual age and my actual life expectancy. The project's name comes from The Expanse, where the people who live out in the asteroid belt are called Belters. The question, exactly as I've written it down, is: what is the probability that, before I die, I get to work in space, in a solar system where human industry reaches beyond Earth and Mars?
 
 The way I'm answering it is borrowed from a 1961 astronomer named Frank Drake, who wanted to estimate how many alien civilizations might be out there and realized nobody could answer that, but everybody could argue about seven smaller numbers, and if you multiply them together you get your answer. That's the Drake Equation, and the reason it's famous has nothing to do with the estimate: it turned an impossible question into a dinner argument.
 

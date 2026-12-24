@@ -81,7 +81,7 @@ function buildBelt() {
 ${stars}
 ${nameLine({ name: 'The Belt Equation', x: 72, y: 96, fill: accent })}
 ${textBlock({
-    lines: ['The chance that, before I die, I live', 'and work in a solar system where', 'human industry reaches beyond', 'Earth and Mars.'],
+    lines: ['The chance that, before I die, I get', 'to work in space, in a solar system', 'where human industry reaches', 'beyond Earth and Mars.'],
     x: 72, y: 198, size: 58, lead: 72, fill: text,
   })}
 ${domainLine({ domain: 'beltequation.com', x: 72, y: 560, fill: muted })}`);

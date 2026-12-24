@@ -2,6 +2,10 @@
 
 Every change to the tree, the definitions, or the headline numbers, with absolute dates. Newest first.
 
+## 2026-12-24
+
+- The question is reworded, with its meaning unchanged: "What is the probability that, before I die, I get to work in space, in a solar system where human industry reaches beyond Earth and Mars?" The old wording, "I live and work in a solar system where", could be read as met by someone who never leaves Earth. The number has always counted a work rotation off Earth, and the question now says so. Posts already published keep the wording they were written with. Wording only; no test, probability or headline changes.
+
 ## 2026-12-22
 
 - Missions: the page opens with an interactive map of the 47 spacecraft confirmed working beyond Earth orbit. A slider moves it through the plans up to the end of 2031, and each spacecraft says what it is, where it is and what it does next. Where no path has been published, the map says so and draws nothing. The description of Hayabusa2 no longer says it is on its way to its old target. No test, probability or headline changes.

@@ -4,15 +4,15 @@ Started 2026-09-08. This document records what the project's terms mean and the 
 
 ## The question
 
-DECIDED 2026-09-08; wording AMENDED 2026-09-25, meaning unchanged (ruled by John; see the decision log). The question, which goes on the front page and is quoted in every post:
+DECIDED 2026-09-08; wording AMENDED 2026-09-25 and again 2026-12-24, meaning unchanged both times (ruled by John; see the decision log). The question, which goes on the front page and is quoted in every post:
 
-> What is the probability that, before I die, I live and work in a solar system where human industry reaches beyond Earth and Mars?
+> What is the probability that, before I die, I get to work in space, in a solar system where human industry reaches beyond Earth and Mars?
 
 The subtitle, which states the method:
 
 > And how does that number move year over year?
 
-"Before I die" was chosen over "in my lifetime" on purpose: the bluntness is the point. "Live and work" is the plain form of the rung the headline counts (A2, working off Earth on rotation), and "a solar system where human industry reaches beyond Earth and Mars" is the plain form of the bar it is counted against (the third tier, below). The method clause was moved out of the question so the question alone is the hook, the way the Drake Equation's question is.
+"Before I die" was chosen over "in my lifetime" on purpose: the bluntness is the point. "Get to work in space" is the plain form of the rung the headline counts (A2, working off Earth on rotation), and "a solar system where human industry reaches beyond Earth and Mars" is the plain form of the bar it is counted against (the third tier, below). The method clause was moved out of the question so the question alone is the hook, the way the Drake Equation's question is.
 
 ## Where the name comes from
 
@@ -188,3 +188,4 @@ Near-term commitment: John intends to spend a significant share of his free time
 - 2026-12-13. At the first Drift Review sitting on the project, Tier 3 changed: its crewed outer site must now be in the asteroid belt or farther out (at least 2.1 astronomical units from the Sun), not merely five million kilometers from Earth, so that a site at Mars no longer meets the bar the question calls "beyond Earth and Mars". A new step tests it, first estimated at 0.2 / 0.3 / 0.5 / 0.7 / 0.8, and the Mars-or-farther site stays as its parent. The sitting counted as the review a tier change needs, and the change landed the same day (John chose the reading "people working out there" over "industry including robots" and accepted the draft numbers; proposed by Claude).
 - 2026-12-13. The step A2 requires on the personal side is corrected so that it resolves only on John's own rotation, not on any holder of the same role; the number is re-estimated unchanged, because it was estimated for that reading (proposed by Claude, agreed by John).
 - 2026-12-21. The news section gains a tenth kind of post, "explainer": a post that explains something bearing on one or more steps when no number has changed. It must name those steps, and scripts/check_news.py does not ask them to show a recent change (proposed by Claude, approved by John: "Add explainer").
+- 2026-12-24. The question reworded, meaning unchanged: "What is the probability that, before I die, I get to work in space, in a solar system where human industry reaches beyond Earth and Mars?" It replaces the wording of 2026-09-25, "I live and work in a solar system where human industry reaches beyond Earth and Mars", which was stark and could be read as met by a person who never leaves Earth, since everyone already lives and works in the solar system. "Get to" carries the hope, and "work in space" names what the headline counts, a rotation off Earth (A2). No test, tier or probability changed. Dated posts and records keep the wording they were written with (proposed by Claude, approved by John).
